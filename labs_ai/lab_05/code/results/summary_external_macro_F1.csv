@@ -1,0 +1,10 @@
+﻿набор;logreg;knn;tree
+deepseek/doc_wordforms;1,0000;0,9238;0,5810
+deepseek/doc_lemmas;1,0000;1,0000;0,6381
+qwen/doc_wordforms;0,9238;0,9238;0,6905
+qwen/doc_lemmas;1,0000;1,0000;0,4524
+gigachat/doc_wordforms;0,9238;0,8524;0,6905
+gigachat/doc_lemmas;0,9238;1,0000;0,4524
+korolev-ai/doc_wordforms;0,9238;0,9238;0,6905
+korolev-ai/doc_lemmas;0,9238;1,0000;0,3492
+bge-m3;0,9238;0,8571;0,4381

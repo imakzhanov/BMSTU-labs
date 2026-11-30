@@ -1,0 +1,49 @@
+\ssr{ПРИЛОЖЕНИЕ А}
+\begin{center}
+Исходный код программы
+\end{center}
+\renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+В листинге~\ref{lst:stats} приведён расчёт статистики по входным JSON, а в листинге~\ref{lst:prepare}~--- подготовка векторов.
+
+\lstfile[breakbefore={[},breakafter={,}]{Расчёт характеристик}{lst:stats}{../code/stats_analysis.py}
+\lstfile[breakbefore={[},breakafter={,}]{Подготовка векторов}{lst:prepare}{../code/prepare_vectors.py}
+
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ Б}
+\begin{center}
+Контрольный пример
+\end{center}
+
+В таблицах~\ref{tab:example} и~\ref{tab:percentiles} приведены характеристики вектора словоформ документа «анамнез\_01.docx», полученного реализацией DeepSeek. Значения взяты из выходного файла статистики по этому документу.
+\begingroup
+\renewcommand{\thetable}{Б.\arabic{table}}
+\renewcommand{\theHtable}{appendix.B.\arabic{table}}
+\setcounter{table}{0}
+\begin{table}[H]
+  \caption{Статистические характеристики контрольного вектора}
+  \label{tab:example}
+  \small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+    \toprule
+    Показатель & Значение \\
+    \midrule
+    \LabTwoExampleRows
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\begin{table}[H]
+  \caption{Перцентили частот контрольного вектора}
+  \label{tab:percentiles}
+  \small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l*{11}{r}@{}}
+    \toprule
+    Уровень, \% & 0 & 1 & 5 & 10 & 25 & 50 & 75 & 90 & 95 & 99 & 100 \\
+    \midrule
+    \LabTwoPercentilesRows
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\endgroup

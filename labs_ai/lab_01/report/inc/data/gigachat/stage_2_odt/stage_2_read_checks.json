@@ -1,0 +1,66 @@
+{
+  "expected_documents": 50,
+  "parsed_documents": 50,
+  "by_extension": {
+    ".docx": 14,
+    ".odt": 14,
+    ".txt": 14,
+    ".html": 8
+  },
+  "missing_documents": [],
+  "reader_errors": [],
+  "fixture_errors": [
+    "topic/broken.docx: PackageNotFoundError: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-giga-stage-2-u6rhy2x6\\mixed_formats\\topic\\broken.docx'"
+  ],
+  "fixture_docx": "before\ninside\nafter",
+  "fixture_odt_actual": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+  "fixture_odt_expected": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+  "fixture_html_actual": "understanding\nsecond",
+  "fixture_html_expected": "understanding\nsecond",
+  "fixtures_read": [
+    "topic/cp1251.HTML",
+    "topic/cp1251.txt",
+    "topic/nested.odt",
+    "topic/sample.DOCX",
+    "topic/sample.ODT",
+    "topic/split.HTML",
+    "topic/utf8.TXT"
+  ],
+  "corpus_output_files": [
+    "dep_pair_ctx.json",
+    "dep_pmi.json",
+    "dep_word_ctx.json",
+    "lemma_freq.json",
+    "lemma_tfidf.json",
+    "ngram_bigram_ctx.json",
+    "ngram_pmi.json",
+    "ngram_word_ctx.json",
+    "wordform_freq.json",
+    "wordform_tfidf.json"
+  ],
+  "all_documents_in_frequency_and_tfidf": true,
+  "odt_exact_match": true,
+  "nested_odt_actual": "inside\nprefixed after\noutside",
+  "nested_odt_exact_match": true,
+  "html_exact_match": true,
+  "syntax": {
+    "corpus": {
+      "selected": 2447,
+      "vectors": 2447,
+      "nonempty": 2443
+    },
+    "syntax_fixture": {
+      "selected": 4,
+      "vectors": 4,
+      "nonempty": 4,
+      "expected_pair": "ловить_nsubj_кошка",
+      "expected_pair_context": {
+        ">|obj|мышь": 3,
+        ">|punct|.": 3
+      }
+    }
+  },
+  "cli_warns_about_broken_document": true,
+  "cli_ignores_office_lock_file": true,
+  "response_sha256": "8696f3dbfa0976daa3f48812847efd2236887572e34f54186300058324943fac"
+}

@@ -1,0 +1,7 @@
+{
+  "script": "vec_syntax.py",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\pymorphy2\\analyzer.py:114: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\nTraceback (most recent call last):\n  File \"C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\models\\korolev\\src\\vec_syntax.py\", line 72, in <module>\n    main()\n  File \"C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\models\\korolev\\src\\vec_syntax.py\", line 27, in main\n    doc = segmenter.segment(text)\n          ^^^^^^^^^^^^^^^^^\nAttributeError: 'Segmenter' object has no attribute 'segment'\n",
+  "environment": "setuptools 80.10.2"
+}

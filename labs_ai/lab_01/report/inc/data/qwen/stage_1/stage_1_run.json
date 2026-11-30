@@ -1,0 +1,26 @@
+[
+  {
+    "script": "script1_wordforms.py",
+    "exit_code": 0,
+    "stdout": "Результаты сохранены в C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_1/wordforms_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "script2_lemmas.py",
+    "exit_code": 0,
+    "stdout": "Результаты сохранены в C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_1/lemmas_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "script3_ngrams.py",
+    "exit_code": 0,
+    "stdout": "Найдено словосочетаний: 840\nРезультаты сохранены в C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_1/ngrams_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "script4_syntax.py",
+    "exit_code": 0,
+    "stdout": "Найдено словосочетаний: 330\nРезультаты сохранены в C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_1/syntax_vectors.json\n",
+    "stderr": ""
+  }
+]

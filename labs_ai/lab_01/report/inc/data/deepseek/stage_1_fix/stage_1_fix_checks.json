@@ -1,0 +1,22 @@
+{
+  "documents": 14,
+  "ngram_words": 1883,
+  "bigram_vectors": 333,
+  "syntax_words": 1939,
+  "syntax_pairs_selected": 286,
+  "syntax_empty_vectors": 0,
+  "reciprocal_syntax_edge_occurrences": 4787,
+  "heads_with_multiple_phrases": 54,
+  "heads_with_distinct_phrase_vectors": 54,
+  "unchanged_document_json": [
+    "wordform_vectors.json",
+    "lemma_vectors.json"
+  ],
+  "tiny_corpus_with_two_two_token_documents": {
+    "min_bigram_frequency": 1,
+    "pmi_threshold": 0,
+    "selected_positive_pmi_by_formula": 2,
+    "saved_bigram_vectors": 0
+  },
+  "response_sha256": "49fee62ef6f9f7031d9830d514f15b783d71d175235404806594ec1073a94c1b"
+}

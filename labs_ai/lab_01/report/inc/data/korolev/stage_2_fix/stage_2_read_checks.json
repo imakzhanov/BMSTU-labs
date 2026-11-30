@@ -1,0 +1,137 @@
+{
+  "response_sha256": "36fd76d871c188967aaade2d13bf3d93f633fd735488dbe8feb8d8ea6b492c5f",
+  "expected_documents": 50,
+  "parsed_documents": 36,
+  "by_extension": {
+    ".docx": 14,
+    ".txt": 14,
+    ".html": 8
+  },
+  "missing_documents": [
+    "Анамнез/анамнез_02.odt",
+    "Анамнез/анамнез_06.odt",
+    "Биохимия крови/биохимия_02.odt",
+    "Биохимия крови/биохимия_06.odt",
+    "Комментаторы/комментаторы_02.odt",
+    "Комментаторы/комментаторы_06.odt",
+    "Неорганическая химия/неорганическая_химия_02.odt",
+    "Неорганическая химия/неорганическая_химия_06.odt",
+    "Органическая химия/органическая_химия_02.odt",
+    "Органическая химия/органическая_химия_06.odt",
+    "Спортивная медицина/спортивная_медицина_02.odt",
+    "Спортивная медицина/спортивная_медицина_06.odt",
+    "Ставки на спорт/ставки_02.odt",
+    "Ставки на спорт/ставки_06.odt"
+  ],
+  "errors": [
+    "Ошибка при чтении файла Анамнез/анамнез_02.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Анамнез/анамнез_06.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Биохимия крови/биохимия_02.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Биохимия крови/биохимия_06.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Комментаторы/комментаторы_02.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Комментаторы/комментаторы_06.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Неорганическая химия/неорганическая_химия_02.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Неорганическая химия/неорганическая_химия_06.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Органическая химия/органическая_химия_02.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Органическая химия/органическая_химия_06.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Спортивная медицина/спортивная_медицина_02.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Спортивная медицина/спортивная_медицина_06.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Ставки на спорт/ставки_02.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла Ставки на спорт/ставки_06.odt: isinstance() arg 2 must be a type, a tuple of types, or a union"
+  ],
+  "fixture_errors": [
+    "Ошибка при чтении файла topic/broken.docx: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-korolev-stage-2-q1x_3ptu\\mixed_formats\\topic\\broken.docx'",
+    "Ошибка при чтении файла topic/nested.odt: isinstance() arg 2 must be a type, a tuple of types, or a union",
+    "Ошибка при чтении файла topic/sample.ODT: isinstance() arg 2 must be a type, a tuple of types, or a union"
+  ],
+  "fixture_comparisons": {
+    "topic/cp1251.txt": {
+      "actual": "кошка ловит мышь",
+      "expected": "кошка ловит мышь",
+      "matches": true
+    },
+    "topic/cp1251.HTML": {
+      "actual": "кошка",
+      "expected": "кошка",
+      "matches": true
+    },
+    "topic/sample.DOCX": {
+      "actual": "before\ninside\nafter",
+      "expected": "before\ninside\nafter",
+      "matches": true
+    },
+    "topic/split_table.DOCX": {
+      "actual": "under standing",
+      "expected": "understanding",
+      "matches": false
+    },
+    "topic/sample.ODT": {
+      "actual": null,
+      "expected": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+      "matches": false
+    },
+    "topic/nested.odt": {
+      "actual": null,
+      "expected": "inside\nprefixed after\noutside",
+      "matches": false
+    },
+    "topic/split.HTML": {
+      "actual": "understanding\nsecondhiddenword",
+      "expected": "understanding\nsecond",
+      "matches": false
+    },
+    "topic/ascii.html": {
+      "actual": "understanding\nsecond",
+      "expected": "understanding\nsecond",
+      "matches": true
+    },
+    "topic/nested_hidden.html": {
+      "actual": "visible\nhiddenword",
+      "expected": "visible",
+      "matches": false
+    }
+  },
+  "hidden_folder_read": false,
+  "office_lock_skipped": true,
+  "successful_scripts": 4,
+  "vec_wordforms.json": {
+    "documents": 36,
+    "missing_documents": [
+      "Анамнез/анамнез_02.odt",
+      "Анамнез/анамнез_06.odt",
+      "Биохимия крови/биохимия_02.odt",
+      "Биохимия крови/биохимия_06.odt",
+      "Комментаторы/комментаторы_02.odt",
+      "Комментаторы/комментаторы_06.odt",
+      "Неорганическая химия/неорганическая_химия_02.odt",
+      "Неорганическая химия/неорганическая_химия_06.odt",
+      "Органическая химия/органическая_химия_02.odt",
+      "Органическая химия/органическая_химия_06.odt",
+      "Спортивная медицина/спортивная_медицина_02.odt",
+      "Спортивная медицина/спортивная_медицина_06.odt",
+      "Ставки на спорт/ставки_02.odt",
+      "Ставки на спорт/ставки_06.odt"
+    ],
+    "unexpected_documents": []
+  },
+  "vec_lemmas.json": {
+    "documents": 36,
+    "missing_documents": [
+      "Анамнез/анамнез_02.odt",
+      "Анамнез/анамнез_06.odt",
+      "Биохимия крови/биохимия_02.odt",
+      "Биохимия крови/биохимия_06.odt",
+      "Комментаторы/комментаторы_02.odt",
+      "Комментаторы/комментаторы_06.odt",
+      "Неорганическая химия/неорганическая_химия_02.odt",
+      "Неорганическая химия/неорганическая_химия_06.odt",
+      "Органическая химия/органическая_химия_02.odt",
+      "Органическая химия/органическая_химия_06.odt",
+      "Спортивная медицина/спортивная_медицина_02.odt",
+      "Спортивная медицина/спортивная_медицина_06.odt",
+      "Ставки на спорт/ставки_02.odt",
+      "Ставки на спорт/ставки_06.odt"
+    ],
+    "unexpected_documents": []
+  }
+}

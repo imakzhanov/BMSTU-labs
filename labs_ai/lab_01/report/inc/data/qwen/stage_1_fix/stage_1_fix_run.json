@@ -1,0 +1,42 @@
+[
+  {
+    "script": "script1_wordforms.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 1 готов: C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-qwen-fix-q73gvrnr\\script1_wordforms\\nested\\output/wordforms_vectors.json",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "wordforms_vectors.json"
+    ]
+  },
+  {
+    "script": "script2_lemmas.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 2 готов: C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-qwen-fix-q73gvrnr\\script2_lemmas\\nested\\output/lemmas_vectors.json",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "lemmas_vectors.json"
+    ]
+  },
+  {
+    "script": "script3_ngrams.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 3 готов: словосочетаний 655",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "ngrams_vectors.json"
+    ]
+  },
+  {
+    "script": "script4_syntax.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 4 готов: пар отобрано 315",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "syntax_vectors.json"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+В последнем ответе GigaChat остался дефект чтения ODT. Исправь только ODT-часть src/lab_core.py и пришли весь файл.
+
+Для контрольного ODT в теле документа идут: заголовок heading, абзац из фрагментов 'alpha ', <text:span>split</text:span>, <text:span>word</text:span>, <text:s text:c="2"/>, 'bravo', <text:tab/>, 'charlie', <text:line-break/>, 'delta', заголовок later, абзац echo.
+
+Фактический результат сейчас: "splitwordalpha  bravo\tcharlie\ndelta\necho\nheading\nlater".
+Ожидается точное равенство строке: "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho".
+
+Причины видны в коде:
+- _read_odt сначала собирает все P, потом все H. Вместо этого выполни один рекурсивный обход дерева doc.text в порядке childNodes и обрабатывай блоки text:p и text:h в порядке появления.
+- _iter_odt_nodes накапливает обычный текст в buf, а вложенный текст выдаёт через yield from сразу. Вместо этого выдавай каждый текстовый узел сразу, рекурсивно обрабатывай вложенный узел на его позиции и не вставляй пробел между соседними фрагментами разметки.
+- Для определения специального узла используй qname с полным пространством имён odf.namespaces.TEXTNS. Для text:s читай c через getAttribute("c") или attributes[(TEXTNS, "c")] с умолчанием 1. Явно сохраняй text:tab и text:line-break.
+
+Сохрани рабочие части TXT, DOCX, HTML, контракт read_corpus(Path) -> dict[str, str], stderr, CLI и JSON. Добавь к примеру с настоящим ODT проверку точного равенства строки, включая порядок заголовков, два пробела, табуляцию и перевод строки.

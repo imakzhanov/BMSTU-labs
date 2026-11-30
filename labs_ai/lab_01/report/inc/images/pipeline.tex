@@ -1,0 +1,12 @@
+\begin{tikzpicture}[
+  box/.style={draw,align=center,text width=6.8cm,minimum height=8mm,inner sep=4pt},
+  node distance=3mm,>=Stealth
+]
+\node[box] (input) {Документы корпуса};
+\node[box,below=of input] (parser) {Общий модуль чтения текста};
+\node[box,below=of parser] (vectors) {Четыре реализации векторизации};
+\node[box,below=of vectors] (out) {Сохранение JSON и сравнение векторов};
+\draw[->] (input) -- (parser);
+\draw[->] (parser) -- (vectors);
+\draw[->] (vectors) -- (out);
+\end{tikzpicture}

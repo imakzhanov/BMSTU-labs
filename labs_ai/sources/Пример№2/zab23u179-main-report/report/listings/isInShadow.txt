@@ -1,0 +1,18 @@
+bool Scene::isInShadow(const Light& light, const QVector3D& hitPoint, const QVector3D& normal, const QVector3D& toLight, const double dist) const {
+    const QVector3D shadowOrigin = hitPoint + normal * constants::eps::shadowOrigin;
+    const Ray shadowRay(shadowOrigin, toLight);
+
+    HitRecord hr;
+    if (findIntersection(shadowRay, constants::eps::shadowOrigin, dist - constants::eps::shadowOrigin, hr)) {
+        if (hr.cube != nullptr && hr.cube->flatColor) {
+            const QVector3D center = (hr.cube->min + hr.cube->max) * 0.5f;
+            const double centerDist2 = QVector3D::dotProduct(center - light.pos, center - light.pos);
+            if (centerDist2 <= constants::eps::helperRadiusSq)
+                return false;
+            return true;
+        }
+        return true;
+    }
+
+    return false;
+}

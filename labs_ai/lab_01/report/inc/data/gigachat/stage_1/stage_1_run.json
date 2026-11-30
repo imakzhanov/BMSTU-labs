@@ -1,0 +1,26 @@
+[
+  {
+    "script": "vec_wordform.py",
+    "exit_code": 0,
+    "stdout": "OK: 14 документов -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1/wordform_freq.json, C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1/wordform_tfidf.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "vec_lemma.py",
+    "exit_code": 0,
+    "stdout": "OK: 14 документов -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1/lemma_freq.json, C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1/lemma_tfidf.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "vec_ngram.py",
+    "exit_code": 0,
+    "stdout": "OK: 1883 слов, 324 биграмм -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1/ngram_*.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "vec_dep.py",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\models\\gigachat\\src\\vec_dep.py\", line 122, in <module>\n    main()\n  File \"C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\models\\gigachat\\src\\vec_dep.py\", line 90, in main\n    nlp = load_nlp()\n          ^^^^^^^^^^\n  File \"C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\models\\gigachat\\src\\vec_dep.py\", line 19, in load_nlp\n    nlp = spacy.load(\"ru_core_news_md\", disable=[\"ner\", \"lemmatizer\", \"textcat\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\spacy\\__init__.py\", line 74, in load\n    return util.load_model(\n           ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\spacy\\util.py\", line 531, in load_model\n    raise IOError(Errors.E050.format(name=name))\nOSError: [E050] Can't find model 'ru_core_news_md'. It doesn't seem to be a Python package or a valid path to a data directory.\n"
+  }
+]

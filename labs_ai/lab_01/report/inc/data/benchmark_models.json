@@ -1,0 +1,318 @@
+{
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.6",
+  "runs": [
+    {
+      "documents": 10,
+      "model": "deepseek",
+      "steps": [
+        {
+          "script": "wordform_vectors.py",
+          "seconds": 1.0961857000002055,
+          "peak_working_set_mib": 66.390625
+        },
+        {
+          "script": "lemma_vectors.py",
+          "seconds": 1.2771166999991692,
+          "peak_working_set_mib": 66.37890625
+        },
+        {
+          "script": "ngram_context_vectors.py",
+          "seconds": 1.3555984999984503,
+          "peak_working_set_mib": 75.125
+        },
+        {
+          "script": "syntax_context_vectors.py",
+          "seconds": 5.172515099999146,
+          "peak_working_set_mib": 329.5546875
+        }
+      ]
+    },
+    {
+      "documents": 10,
+      "model": "qwen",
+      "steps": [
+        {
+          "script": "script1_wordforms.py",
+          "seconds": 1.0626454000012018,
+          "peak_working_set_mib": 55.61328125
+        },
+        {
+          "script": "script2_lemmas.py",
+          "seconds": 1.2280914999973902,
+          "peak_working_set_mib": 55.67578125
+        },
+        {
+          "script": "script3_ngrams.py",
+          "seconds": 1.2582437999990361,
+          "peak_working_set_mib": 57.42578125
+        },
+        {
+          "script": "script4_syntax.py",
+          "seconds": 6.712073399998189,
+          "peak_working_set_mib": 317.69921875
+        }
+      ]
+    },
+    {
+      "documents": 10,
+      "model": "gigachat",
+      "steps": [
+        {
+          "script": "vec_wordform.py",
+          "seconds": 0.9119052999994892,
+          "peak_working_set_mib": 68.859375
+        },
+        {
+          "script": "vec_lemma.py",
+          "seconds": 1.3096396000000823,
+          "peak_working_set_mib": 68.05859375
+        },
+        {
+          "script": "vec_ngram.py",
+          "seconds": 1.2780922000019928,
+          "peak_working_set_mib": 69.1796875
+        },
+        {
+          "script": "vec_dep.py",
+          "seconds": 6.614771500000643,
+          "peak_working_set_mib": 485.36328125
+        }
+      ]
+    },
+    {
+      "documents": 10,
+      "model": "korolev",
+      "steps": [
+        {
+          "script": "vec_wordforms.py",
+          "seconds": 5.013980599997012,
+          "peak_working_set_mib": 178.73046875
+        },
+        {
+          "script": "vec_lemmas.py",
+          "seconds": 5.3705674999982875,
+          "peak_working_set_mib": 178.1484375
+        },
+        {
+          "script": "vec_ngram.py",
+          "seconds": 2.7626036000001477,
+          "peak_working_set_mib": 77.48828125
+        },
+        {
+          "script": "vec_syntax.py",
+          "seconds": 5.281121099997108,
+          "peak_working_set_mib": 258.1171875
+        }
+      ]
+    },
+    {
+      "documents": 30,
+      "model": "deepseek",
+      "steps": [
+        {
+          "script": "wordform_vectors.py",
+          "seconds": 1.6384588000000804,
+          "peak_working_set_mib": 73.28515625
+        },
+        {
+          "script": "lemma_vectors.py",
+          "seconds": 2.217463199998747,
+          "peak_working_set_mib": 72.41796875
+        },
+        {
+          "script": "ngram_context_vectors.py",
+          "seconds": 2.4273536000000604,
+          "peak_working_set_mib": 110.51953125
+        },
+        {
+          "script": "syntax_context_vectors.py",
+          "seconds": 9.108534099999815,
+          "peak_working_set_mib": 330.3125
+        }
+      ]
+    },
+    {
+      "documents": 30,
+      "model": "qwen",
+      "steps": [
+        {
+          "script": "script1_wordforms.py",
+          "seconds": 1.9989739000011468,
+          "peak_working_set_mib": 59.6640625
+        },
+        {
+          "script": "script2_lemmas.py",
+          "seconds": 1.9521501999988686,
+          "peak_working_set_mib": 58.50390625
+        },
+        {
+          "script": "script3_ngrams.py",
+          "seconds": 2.0303300999985368,
+          "peak_working_set_mib": 60.03125
+        },
+        {
+          "script": "script4_syntax.py",
+          "seconds": 13.64647899999909,
+          "peak_working_set_mib": 318.86328125
+        }
+      ]
+    },
+    {
+      "documents": 30,
+      "model": "gigachat",
+      "steps": [
+        {
+          "script": "vec_wordform.py",
+          "seconds": 1.1117601999976614,
+          "peak_working_set_mib": 73.70703125
+        },
+        {
+          "script": "vec_lemma.py",
+          "seconds": 2.2892938000004506,
+          "peak_working_set_mib": 73.63671875
+        },
+        {
+          "script": "vec_ngram.py",
+          "seconds": 2.2728146000008564,
+          "peak_working_set_mib": 73.80859375
+        },
+        {
+          "script": "vec_dep.py",
+          "seconds": 12.222663299999112,
+          "peak_working_set_mib": 480.234375
+        }
+      ]
+    },
+    {
+      "documents": 30,
+      "model": "korolev",
+      "steps": [
+        {
+          "script": "vec_wordforms.py",
+          "seconds": 6.972605200000544,
+          "peak_working_set_mib": 180.828125
+        },
+        {
+          "script": "vec_lemmas.py",
+          "seconds": 7.956992100000207,
+          "peak_working_set_mib": 179.95703125
+        },
+        {
+          "script": "vec_ngram.py",
+          "seconds": 5.462511099998665,
+          "peak_working_set_mib": 83.5390625
+        },
+        {
+          "script": "vec_syntax.py",
+          "seconds": 14.532542100001592,
+          "peak_working_set_mib": 273.8046875
+        }
+      ]
+    },
+    {
+      "documents": 50,
+      "model": "deepseek",
+      "steps": [
+        {
+          "script": "wordform_vectors.py",
+          "seconds": 2.1649174000012863,
+          "peak_working_set_mib": 81.5703125
+        },
+        {
+          "script": "lemma_vectors.py",
+          "seconds": 3.1700607999991917,
+          "peak_working_set_mib": 81.00390625
+        },
+        {
+          "script": "ngram_context_vectors.py",
+          "seconds": 3.5052302000003692,
+          "peak_working_set_mib": 134.50390625
+        },
+        {
+          "script": "syntax_context_vectors.py",
+          "seconds": 13.05490220000138,
+          "peak_working_set_mib": 346.703125
+        }
+      ]
+    },
+    {
+      "documents": 50,
+      "model": "qwen",
+      "steps": [
+        {
+          "script": "script1_wordforms.py",
+          "seconds": 2.892431899999792,
+          "peak_working_set_mib": 65.4140625
+        },
+        {
+          "script": "script2_lemmas.py",
+          "seconds": 2.7915837000000465,
+          "peak_working_set_mib": 65.6953125
+        },
+        {
+          "script": "script3_ngrams.py",
+          "seconds": 3.061554399999295,
+          "peak_working_set_mib": 64.98828125
+        },
+        {
+          "script": "script4_syntax.py",
+          "seconds": 21.230352200000198,
+          "peak_working_set_mib": 322.9296875
+        }
+      ]
+    },
+    {
+      "documents": 50,
+      "model": "gigachat",
+      "steps": [
+        {
+          "script": "vec_wordform.py",
+          "seconds": 1.2619620999976178,
+          "peak_working_set_mib": 78.6328125
+        },
+        {
+          "script": "vec_lemma.py",
+          "seconds": 3.2466306000023906,
+          "peak_working_set_mib": 78.19921875
+        },
+        {
+          "script": "vec_ngram.py",
+          "seconds": 3.2336598000001686,
+          "peak_working_set_mib": 78.8046875
+        },
+        {
+          "script": "vec_dep.py",
+          "seconds": 18.562716600001295,
+          "peak_working_set_mib": 490.15625
+        }
+      ]
+    },
+    {
+      "documents": 50,
+      "model": "korolev",
+      "steps": [
+        {
+          "script": "vec_wordforms.py",
+          "seconds": 9.47690639999928,
+          "peak_working_set_mib": 183.98046875
+        },
+        {
+          "script": "vec_lemmas.py",
+          "seconds": 10.999296699999832,
+          "peak_working_set_mib": 184.08984375
+        },
+        {
+          "script": "vec_ngram.py",
+          "seconds": 8.628135099999781,
+          "peak_working_set_mib": 88.21484375
+        },
+        {
+          "script": "vec_syntax.py",
+          "seconds": 21.927075200001127,
+          "peak_working_set_mib": 277.58984375
+        }
+      ]
+    }
+  ]
+}

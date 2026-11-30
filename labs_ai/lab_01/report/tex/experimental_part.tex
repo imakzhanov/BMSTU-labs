@@ -1,0 +1,127 @@
+\chapter{Исследовательская часть}
+
+\section{Условия проведения замеров}
+
+Измерения проводились в Windows с Python 3.12.6 в общей среде. Использованы spaCy 3.8.18, модели \texttt{ru\_core\_news\_sm} и \texttt{ru\_core\_news\_md} 3.8.0, Natasha 1.6.0 и \texttt{pymorphy3} 2.0.6. Установка заявленных каждой моделью версий в отдельных средах не измерялась.
+
+Для каждого размера использованы первые 10, 30 и 50 документов одного отсортированного списка. Четыре скрипта запускаются последовательно, каждый в отдельном процессе. Время измерено от старта процесса до завершения, включая импорт библиотек, загрузку модели, чтение и запись JSON. Замер выполнен один раз на комбинацию объёма и прототипа, поэтому различия следует интерпретировать в пределах этого прогона.
+
+\section{Трудоёмкость и проверка промежуточных результатов}
+
+В таблице \ref{tab:replies} приведено число сохранённых ответов. Второй этап занял от двух до трёх ответов на модель. Для GigaChat уточнение второго этапа также исправляло синтаксические контексты.
+
+\begin{table}[H]
+\caption{Число сохранённых ответов моделей}\label{tab:replies}
+\centering
+\begin{tabular}{lrrr}
+\hline
+Модель & Этап 1 & Этап 2 & Всего \\
+\hline
+DeepSeek & 3 & 2 & 5 \\
+Qwen & 3 & 2 & 5 \\
+GigaChat & 3 & 3 & 6 \\
+Королёв-ИИ & 3 & 3 & 6 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar stacked, width=.88\linewidth, height=5.5cm,
+  symbolic x coords={DeepSeek,Qwen,GigaChat,Королёв-ИИ},
+  xtick=data, ymin=0, ymax=7, ylabel={Число ответов},
+  legend style={at={(0.5,-0.2)},anchor=north,legend columns=2,font=\small}]
+\addplot[draw=black,fill=gray!35] coordinates {(DeepSeek,3) (Qwen,3) (GigaChat,3) (Королёв-ИИ,3)};
+\addplot[draw=black,fill=gray!70] coordinates {(DeepSeek,2) (Qwen,2) (GigaChat,3) (Королёв-ИИ,3)};
+\legend{Этап 1,Этап 2}
+\end{axis}
+\end{tikzpicture}
+\caption{Число сохранённых ответов по этапам}
+\end{figure}
+
+Таблица \ref{tab:read} показывает границы проверки по числу прочитанных документов. К примеру, первый модуль чтения DeepSeek формально обработал весь корпус, но разбивал слово на части при переходе между тегами HTML. У первого модуля GigaChat чтение всех файлов подтверждено отдельным вызовом. Три скрипта падали из-за возвращённого кортежа. Поэтому итоговая проверка включала протокол запуска и контроль содержимого.
+
+\begin{table}[H]
+\caption{Полнота чтения корпуса второго этапа}\label{tab:read}
+\centering
+\begin{tabular}{lrrr}
+\hline
+Модель & Первый ответ & После уточнения & Итог \\
+\hline
+DeepSeek & 50 & 50 & 50 \\
+Qwen & 42 & 50 & 50 \\
+GigaChat & 50 & 50 & 50 \\
+Королёв-ИИ & 36 & 36 & 50 \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Сравнение результатов прототипов}
+
+Для документных векторов размер словаря равен числу различных координат ненулевой частоты по всему корпусу. Для контекстных векторов учитываются слова и пары, сохранённые в соответствующем JSON. Числа представлены в таблице \ref{tab:dimensions}.
+
+\begin{table}[H]
+\caption{Число признаков и контекстных векторов}\label{tab:dimensions}
+\centering\small
+\begin{tabular}{lrrrrrr}
+\hline
+& \multicolumn{2}{c}{Словарь} & \multicolumn{2}{c}{N-граммы} & \multicolumn{2}{c}{Синтаксис}\\
+Модель & Формы & Леммы & Слова & Пары & Слова & Пары\\
+\hline
+\VectorRows
+\hline
+\end{tabular}
+\end{table}
+
+Множества коллокаций сравнивались по коэффициенту Жаккара $J(A,B)=|A\cap B|/|A\cup B|$. Учитывались неупорядоченные пары лемм с буквенными компонентами. Метка зависимости исключалась, слова через дефис сохранялись. Такой расчёт сопоставляет состав выделенных пар при разных способах кодирования ключей. Полученные значения приведены в таблице \ref{tab:jaccard}.
+
+\begin{table}[H]
+\caption{Коэффициенты Жаккара для наборов коллокаций}\label{tab:jaccard}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\hline
+Первая модель & Вторая модель & N-граммы & Синтаксис\\
+\hline
+\SimilarityRows
+\hline
+\end{tabular*}
+\end{table}
+
+\section{Время работы и затраты памяти}
+
+На рисунке \ref{fig:times} показано суммарное время запуска четырёх скриптов. Значения для составляющих измерений приведены в приложении Г. На меньших поднаборах корпуса заметна постоянная составляющая запуска, особенно загрузка синтаксического анализатора. Документы различаются по объёму, поэтому число файлов не заменяет число токенов как меру нагрузки.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.88\linewidth,height=6cm, xlabel={Число документов},
+ ylabel={Время, с}, xmin=8,xmax=52,ymin=0,xtick={10,30,50},
+ legend style={at={(0.5,-0.36)},anchor=north,legend columns=2,font=\small}]
+\addplot[black,solid,mark=*] coordinates {\TimeSeriesA};
+\addplot[black,dashed,mark=square*] coordinates {\TimeSeriesB};
+\addplot[black,dotted,mark=triangle*] coordinates {\TimeSeriesC};
+\addplot[black,dashdotted,mark=diamond*] coordinates {\TimeSeriesD};
+\legend{DeepSeek,Qwen,GigaChat,Королёв-ИИ}
+\end{axis}
+\end{tikzpicture}
+\caption{Время обработки корпуса}\label{fig:times}
+\end{figure}
+
+Для каждого процесса фиксировался пиковый рабочий набор Windows в МиБ. Измерение включает резидентные страницы процесса Python, в том числе библиотеки и данные модели. В сводных результатах используется максимум по четырём последовательным скриптам.
+
+В таблице \ref{tab:performance} представлены результаты прогона на 50 документах. Для оценки трудоёмкости эти замеры рассматриваются вместе с числом ответов и числом корректно прочитанных документов.
+
+Суммарное время на полном корпусе составило от 21,90 до 51,03~с. Максимальный рабочий набор среди скриптов каждого прототипа находился в диапазоне от 277,6 до 490,2~МиБ.
+
+\begin{table}[H]
+\caption{Производительность на корпусе из 50 документов}\label{tab:performance}
+\centering
+\begin{tabular}{lrr}
+\hline
+Модель & Суммарное время, с & Пиковая память, МиБ\\
+\hline
+\PerformanceRows
+\hline
+\end{tabular}
+\end{table}

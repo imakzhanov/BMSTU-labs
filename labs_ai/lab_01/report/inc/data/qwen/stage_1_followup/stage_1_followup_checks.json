@@ -1,0 +1,11 @@
+{
+  "documents": 14,
+  "response_sha256": "5eba637a50481eaafc6ee85d06f237e8a6c7e0d33eedd6b2389117909a99f174",
+  "successful_scripts": 4,
+  "pair_vectors": 278,
+  "empty_pairs": 2,
+  "root_keys": 0,
+  "root_features": 0,
+  "pair_features": 1441,
+  "directional_pair_features": 1441
+}

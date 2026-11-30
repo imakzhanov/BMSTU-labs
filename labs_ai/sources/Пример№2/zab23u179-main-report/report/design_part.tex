@@ -1,0 +1,115 @@
+\chapter{Конструкторская часть}
+
+\section{Функциональная модель программы}
+Функциональная модель программы в нотации IDEF0 представлена на рисунке~\ref{A0}.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/A0.png}
+	\caption{Функциональная модель программы}
+	\label{A0}
+\end{figure}
+
+\section{Требования к программному обеспечению}
+Программа должна предоставлять следующие возможности:
+\begin{itemize}
+	\item визуализация сцены:
+	\begin{itemize}[label=---]
+		\item отображение тетрамино с освещением и тенями;
+		\item отображение нижний границы игрового поля в виде сетчатой плоскости;
+		\item визуализация источников света.
+	\end{itemize}\item управление тетрамино:
+	\begin{itemize}[label=---]
+		\item перемещение вдоль осей X, Y;
+		\item вращение блоков вокруг осей X, Y, Z;
+		\item автоматическое падение блоков вниз.
+	\end{itemize}
+	\item управление камерой:
+	\begin{itemize}[label=---]
+		\item вращение камеры вокруг центра сцены;
+		\item изменение расстояния от камеры до центра сцены.
+	\end{itemize}
+	\item игровая механика:
+	\begin{itemize}[label=---]
+		\item проверка и обработка столкновений блоков;
+		\item удаление заполненных слоёв;
+		\item генерация новых блоков тетрамино.
+	\end{itemize}
+	\item настройка освещения: изменение характеристик источников света через JSON-файл.
+\end{itemize}
+
+\section{Выбор алгоритмов и методов}
+В рамках разработки системы визуализации трёхмерной сцены на основе трассировки лучей для игры <<Тетрис>> был выбран соответствующий названию работы алгоритм трассировки лучей. Для описания геометрических моделей используется объёмное представление, оптимально подходящее для кубических блоков сцены, где каждый объект задаётся двумя точками в пространстве. Для расчёта освещения и закраски поверхностей применяется модель Фонга, которая органично интегрируется с трассировкой лучей и обеспечивает реалистичное отображение бликов и световых эффектов от нескольких источников света.
+
+\section{Разработка алгоритмов}
+На рисунках~\ref{d:rendering}--\ref{d:isInShadow} представлены схемы основных алгоритмов, участвующих в создании кадра сцены.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.6\linewidth]{images/rendering.pdf}
+	\caption{Схема алгоритма рендеринга сцены}
+	\label{d:rendering}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/shadePixel.pdf}
+	\caption{Схема алгоритма вычисления цвета пикселя}
+	\label{d:shadePixel}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/traceRay.pdf}
+	\caption{Схема алгоритма трассировки луча}
+	\label{d:traceRay}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/findIntersection.pdf}
+	\caption{Схема алгоритма поиска пересечения}
+	\label{d:findIntersection}
+\end{figure}
+\clearpage
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/intersectAABB01.pdf}
+	\caption{Схема алгоритма поиска пересечения с кубом (часть 1)}
+	\label{d:intersectAABB01}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/intersectAABB02.pdf}
+	\caption{Схема алгоритма поиска пересечения с кубом (часть 2)}
+	\label{d:intersectAABB02}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.8\linewidth]{images/phongShading.pdf}
+	\caption{Схема алгоритма расчёта освещения Фонга}
+	\label{d:phongShading}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/phongLighting.pdf}
+	\caption{Схема алгоритма расчёта освещения от источника}
+	\label{d:phongLighting}
+\end{figure}
+\clearpage
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=1\linewidth]{images/isInShadow.pdf}
+	\caption{Схема алгоритма проверки расположения точки в тени}
+	\label{d:isInShadow}
+\end{figure}
+
+\section*{Вывод}
+В конструкторской части были разработаны основные компоненты системы визуализации: определена функциональная модель программы, сформулированы требования к программному обеспечению, обоснован выбор алгоритмов, а также разработаны схемы ключевых алгоритмов, обеспечивающих формирование изображения.
+
+\clearpage

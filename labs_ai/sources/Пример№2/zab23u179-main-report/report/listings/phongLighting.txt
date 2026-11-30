@@ -1,0 +1,24 @@
+QVector3D Scene::phongLighting(const Light& light, const HitRecord& hr, const QVector3D& viewDir) const {
+    const QVector3D toLightVec = light.pos - hr.point;
+    const double dist2f = QVector3D::dotProduct(toLightVec, toLightVec);
+    if (dist2f <= 0.0)
+        return {0.0f, 0.0f, 0.0f};
+
+    const double dist = sqrt(dist2f);
+    const QVector3D toLight = toLightVec / static_cast<float>(dist);
+
+    if (isInShadow(light, hr.point, hr.normal, toLight, dist))
+        return {0.0f, 0.0f, 0.0f};
+
+    const double lambert = max(0.0, static_cast<double>(QVector3D::dotProduct(hr.normal, toLight)));
+    const double attenuation = light.intensity / (dist2f + constants::lighting::attenuationBias);
+
+    const QVector3D diffuse = hr.faceColor * static_cast<float>(lambert * attenuation);
+
+    const QVector3D reflectDir = reflect(-toLight, hr.normal).normalized();
+    const double specAngle = max(0.0, static_cast<double>(QVector3D::dotProduct(reflectDir, viewDir)));
+    const double specFactor = pow(specAngle, constants::lighting::shininess);
+    const QVector3D specular = light.color * static_cast<float>(constants::lighting::specular * specFactor * attenuation);
+
+    return diffuse + specular;
+}

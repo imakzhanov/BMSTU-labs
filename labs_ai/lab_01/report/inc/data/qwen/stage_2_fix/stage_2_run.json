@@ -1,0 +1,26 @@
+[
+  {
+    "script": "script1_wordforms.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 1 готов: C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_2_fix\\corpus/wordforms_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "script2_lemmas.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 2 готов: C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_2_fix\\corpus/lemmas_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "script3_ngrams.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 3 готов: словосочетаний 3776\n",
+    "stderr": ""
+  },
+  {
+    "script": "script4_syntax.py",
+    "exit_code": 0,
+    "stdout": "Скрипт 4 готов: пар отобрано 1514\n",
+    "stderr": ""
+  }
+]

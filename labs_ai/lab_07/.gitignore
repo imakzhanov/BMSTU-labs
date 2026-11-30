@@ -1,3 +1,4 @@
 .deps/
 node_modules/
 __pycache__/
+/code/data/MNIST/raw/*-ubyte

@@ -1,0 +1,74 @@
+bool Scene::intersectAABB(const AABB& box, const Ray& r, const double tMin, const double tMax, HitRecord& hit) {
+    double tNear = -constants::trace::tMax;
+    double tFar = constants::trace::tMax;
+    int hitAxis = -1;
+    int hitSide = 0;
+
+    const double orig[3] = { r.origin.x(), r.origin.y(), r.origin.z() };
+    const double dir[3]  = { r.dir.x(),    r.dir.y(),    r.dir.z() };
+    const double minC[3] = { box.min.x(),  box.min.y(),  box.min.z() };
+    const double maxC[3] = { box.max.x(),  box.max.y(),  box.max.z() };
+
+    for (int i = 0; i < 3; ++i) {
+        const double originComp = orig[i];
+        const double dirComp = dir[i];
+        const double minCi = minC[i];
+        const double maxCi = maxC[i];
+        if (abs(dirComp) < constants::eps::tiny) {
+            if (originComp < minCi || originComp > maxCi)
+                return false;
+            continue;
+        }
+
+        const double invD = 1.0 / dirComp;
+        double tA = (minCi - originComp) * invD;
+        double tB = (maxCi - originComp) * invD;
+        int sideA = -1;
+        if (tA > tB) {
+            int sideB = +1;
+            swap(tA, tB);
+            swap(sideA, sideB);
+        }
+
+        if (tA > tNear) { tNear = tA; hitAxis = i; hitSide = sideA; }
+        if (tB < tFar)  { tFar  = tB; }
+
+        if (tNear > tFar) return false;
+        if (tFar < 0.0) return false;
+    }
+
+    double tCandidate = tNear;
+    if (tCandidate < tMin || tCandidate > tMax) {
+        tCandidate = tFar;
+        if (tCandidate < tMin || tCandidate > tMax)
+            return false;
+    }
+
+    hit.cube = &box;
+    hit.t = tCandidate;
+    hit.point = r.origin + r.dir * static_cast<float>(hit.t);
+
+    if (abs(hit.point.x() - box.min.x()) < constants::eps::face)
+        hit.normal = QVector3D(-1.0f,0.0f,0.0f);
+    else if (abs(hit.point.x() - box.max.x()) < constants::eps::face)
+        hit.normal = QVector3D(1.0f,0.0f,0.0f);
+    else if (abs(hit.point.y() - box.min.y()) < constants::eps::face)
+        hit.normal = QVector3D(0.0f,-1.0f,0.0f);
+    else if (abs(hit.point.y() - box.max.y()) < constants::eps::face)
+        hit.normal = QVector3D(0.0f,1.0f,0.0f);
+    else if (abs(hit.point.z() - box.min.z()) < constants::eps::face)
+        hit.normal = QVector3D(0.0f,0.0f,-1.0f);
+    else if (abs(hit.point.z() - box.max.z()) < constants::eps::face)
+        hit.normal = QVector3D(0.0f,0.0f,1.0f);
+    else {
+        if (hitAxis == 0)
+            hit.normal = (hitSide < 0) ? QVector3D(-1,0,0) : QVector3D(1,0,0);
+        else if (hitAxis == 1)
+            hit.normal = (hitSide < 0) ? QVector3D(0,-1,0) : QVector3D(0,1,0);
+        else
+            hit.normal = (hitSide < 0) ? QVector3D(0,0,-1) : QVector3D(0,0,1);
+    }
+
+    hit.faceColor = box.color;
+    return true;
+}

@@ -1,0 +1,76 @@
+{
+  "response_sha256": "0a40f316bf8d5cb83e488c85ddf0a3cdd5f18e25433298d1f44e7ab36bbf702c",
+  "expected_documents": 50,
+  "parsed_documents": 50,
+  "by_extension": {
+    ".docx": 14,
+    ".odt": 14,
+    ".txt": 14,
+    ".html": 8
+  },
+  "missing_documents": [],
+  "errors": [],
+  "fixture_errors": [
+    "Ошибка при чтении файла topic/broken.docx: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-korolev-stage-2-x1gmyf0x\\mixed_formats\\topic\\broken.docx'"
+  ],
+  "fixture_comparisons": {
+    "topic/cp1251.txt": {
+      "actual": "кошка ловит мышь",
+      "expected": "кошка ловит мышь",
+      "matches": true
+    },
+    "topic/cp1251.HTML": {
+      "actual": "кошка",
+      "expected": "кошка",
+      "matches": true
+    },
+    "topic/sample.DOCX": {
+      "actual": "before\ninside\nafter",
+      "expected": "before\ninside\nafter",
+      "matches": true
+    },
+    "topic/split_table.DOCX": {
+      "actual": "understanding",
+      "expected": "understanding",
+      "matches": true
+    },
+    "topic/sample.ODT": {
+      "actual": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+      "expected": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+      "matches": true
+    },
+    "topic/nested.odt": {
+      "actual": "inside\nprefixed after\noutside",
+      "expected": "inside\nprefixed after\noutside",
+      "matches": true
+    },
+    "topic/split.HTML": {
+      "actual": "understanding\nsecond",
+      "expected": "understanding\nsecond",
+      "matches": true
+    },
+    "topic/ascii.html": {
+      "actual": "understanding\nsecond",
+      "expected": "understanding\nsecond",
+      "matches": true
+    },
+    "topic/nested_hidden.html": {
+      "actual": "visible",
+      "expected": "visible",
+      "matches": true
+    }
+  },
+  "hidden_folder_read": false,
+  "office_lock_skipped": true,
+  "successful_scripts": 4,
+  "vec_wordforms.json": {
+    "documents": 50,
+    "missing_documents": [],
+    "unexpected_documents": []
+  },
+  "vec_lemmas.json": {
+    "documents": 50,
+    "missing_documents": [],
+    "unexpected_documents": []
+  }
+}

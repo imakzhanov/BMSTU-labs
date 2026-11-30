@@ -1,0 +1,26 @@
+[
+  {
+    "script": "lemma_vectors.py",
+    "exit_code": 0,
+    "stdout": "saved C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\deepseek\\stage_2\\corpus/lemma_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "ngram_context_vectors.py",
+    "exit_code": 0,
+    "stdout": "saved C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\deepseek\\stage_2\\corpus/ngram_context_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "syntax_context_vectors.py",
+    "exit_code": 0,
+    "stdout": "saved C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\deepseek\\stage_2\\corpus/syntax_context_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "wordform_vectors.py",
+    "exit_code": 0,
+    "stdout": "saved C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\deepseek\\stage_2\\corpus/wordform_vectors.json\n",
+    "stderr": ""
+  }
+]

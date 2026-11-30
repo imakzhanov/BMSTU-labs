@@ -1,0 +1,49 @@
+{
+  "expected_documents": 50,
+  "parsed_documents": 50,
+  "by_extension": {
+    ".docx": 14,
+    ".odt": 14,
+    ".txt": 14,
+    ".html": 8
+  },
+  "missing_documents": [],
+  "reader_errors": [],
+  "fixture_errors": [
+    "topic/broken.docx: PackageNotFoundError: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-giga-stage-2-93xcwouc\\mixed_formats\\topic\\broken.docx'",
+    "topic/~$temp.docx: PackageNotFoundError: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-giga-stage-2-93xcwouc\\mixed_formats\\topic\\~$temp.docx'"
+  ],
+  "fixture_docx": "before\ninside\nafter",
+  "fixture_odt_actual": "splitwordalpha bravocharliedelta\necho\nheading\nlater",
+  "fixture_odt_expected": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+  "fixture_html_actual": "metadata\nunder\nstanding\nsecond\nhiddenword",
+  "fixture_html_expected": "understanding\nsecond",
+  "fixtures_read": [
+    "topic/cp1251.HTML",
+    "topic/cp1251.txt",
+    "topic/sample.DOCX",
+    "topic/sample.ODT",
+    "topic/split.HTML",
+    "topic/utf8.TXT"
+  ],
+  "syntax": {
+    "corpus": {
+      "selected": 2386,
+      "vectors": 2386,
+      "nonempty": 2382
+    },
+    "syntax_fixture": {
+      "selected": 4,
+      "vectors": 4,
+      "nonempty": 4,
+      "expected_pair": "ловить_nsubj_кошка",
+      "expected_pair_context": {
+        ">|obj|мышь": 3,
+        ">|punct|.": 3
+      }
+    }
+  },
+  "original_syntax_fixture_selected": 0,
+  "cli_warns_about_broken_document": false,
+  "response_sha256": "ebbd3dc5f5f19bdb1ff3c7d936261efefa6e62d5dd77b7c0be6acef11a1e827a"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "case": "corpus",
+    "script": "vec_wordform.py",
+    "exit_code": 0,
+    "stdout": "OK: 50 документов -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_2_odt\\corpus/wordform_freq.json, C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_2_odt\\corpus/wordform_tfidf.json\n",
+    "stderr": ""
+  },
+  {
+    "case": "corpus",
+    "script": "vec_lemma.py",
+    "exit_code": 0,
+    "stdout": "OK: 50 документов -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_2_odt\\corpus/lemma_freq.json, C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_2_odt\\corpus/lemma_tfidf.json\n",
+    "stderr": ""
+  },
+  {
+    "case": "corpus",
+    "script": "vec_ngram.py",
+    "exit_code": 0,
+    "stdout": "OK: 1192 предложений, 1837 биграмм -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_2_odt\\corpus/ngram_*.json\n",
+    "stderr": ""
+  },
+  {
+    "case": "corpus",
+    "script": "vec_dep.py",
+    "exit_code": 0,
+    "stdout": "OK: 2447 пар -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_2_odt\\corpus/dep_*.json\n",
+    "stderr": ""
+  },
+  {
+    "case": "syntax_fixture",
+    "script": "vec_dep.py",
+    "exit_code": 0,
+    "stdout": "OK: 4 пар -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_2_odt\\syntax_fixture/dep_*.json\n",
+    "stderr": "broken.docx: PackageNotFoundError: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-giga-stage-2-u6rhy2x6\\syntax_fixture\\broken.docx'\n"
+  }
+]

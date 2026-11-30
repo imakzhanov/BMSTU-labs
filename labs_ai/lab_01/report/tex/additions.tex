@@ -1,0 +1,120 @@
+\ssr{ПРИЛОЖЕНИЕ А}
+\begin{center}
+Исходный код прототипов
+\end{center}
+\renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+В листингах приведены итоговые файлы всех четырёх прототипов.
+
+\subsection*{DeepSeek}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{common.py} (DeepSeek)}{lst:deepseek-0}{inc/listings/deepseek/common.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{wordform\_vectors.py} (DeepSeek)}{lst:deepseek-1}{inc/listings/deepseek/wordform_vectors.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{lemma\_vectors.py} (DeepSeek)}{lst:deepseek-2}{inc/listings/deepseek/lemma_vectors.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{ngram\_context\_vectors.py} (DeepSeek)}{lst:deepseek-3}{inc/listings/deepseek/ngram_context_vectors.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{syntax\_context\_vectors.py} (DeepSeek)}{lst:deepseek-4}{inc/listings/deepseek/syntax_context_vectors.py}
+
+\subsection*{Qwen}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{common.py} (Qwen)}{lst:qwen-0}{inc/listings/qwen/common.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{script1\_wordforms.py} (Qwen)}{lst:qwen-1}{inc/listings/qwen/script1_wordforms.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{script2\_lemmas.py} (Qwen)}{lst:qwen-2}{inc/listings/qwen/script2_lemmas.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{script3\_ngrams.py} (Qwen)}{lst:qwen-3}{inc/listings/qwen/script3_ngrams.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{script4\_syntax.py} (Qwen)}{lst:qwen-4}{inc/listings/qwen/script4_syntax.py}
+
+\subsection*{GigaChat}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{lab\_core.py} (GigaChat)}{lst:gigachat-0}{inc/listings/gigachat/lab_core.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_wordform.py} (GigaChat)}{lst:gigachat-1}{inc/listings/gigachat/vec_wordform.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_lemma.py} (GigaChat)}{lst:gigachat-2}{inc/listings/gigachat/vec_lemma.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_ngram.py} (GigaChat)}{lst:gigachat-3}{inc/listings/gigachat/vec_ngram.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_dep.py} (GigaChat)}{lst:gigachat-4}{inc/listings/gigachat/vec_dep.py}
+
+\subsection*{Королёв-ИИ}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{utils.py} (Королёв-ИИ)}{lst:korolev-0}{inc/listings/korolev/utils.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_wordforms.py} (Королёв-ИИ)}{lst:korolev-1}{inc/listings/korolev/vec_wordforms.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_lemmas.py} (Королёв-ИИ)}{lst:korolev-2}{inc/listings/korolev/vec_lemmas.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_ngram.py} (Королёв-ИИ)}{lst:korolev-3}{inc/listings/korolev/vec_ngram.py}
+\lstfile[breakbefore={[},breakafter={,}]{\texttt{vec\_syntax.py} (Королёв-ИИ)}{lst:korolev-4}{inc/listings/korolev/vec_syntax.py}
+
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ Б}
+\begin{center}
+Запросы к нейросетям
+\end{center}
+\renewcommand{\thelstlisting}{Б.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+Подготовленные исходные запросы приведены в технологической части. Далее приведены подготовленные уточнения. Ответы полностью сохранены в каталогах моделей.
+
+\subsection*{DeepSeek}
+\lstfile{Уточнение первого этапа (DeepSeek)}{lst:prompt-deepseek-0}{inc/listings/prompts/prompt_stage_1_fix_deepseek.txt}
+\lstfile{Повторное уточнение первого этапа (DeepSeek)}{lst:prompt-deepseek-1}{inc/listings/prompts/prompt_stage_1_followup_deepseek.txt}
+\lstfile{Уточнение второго этапа (DeepSeek)}{lst:prompt-deepseek-2}{inc/listings/prompts/prompt_stage_2_fix_deepseek.txt}
+
+\subsection*{Qwen}
+\lstfile{Уточнение первого этапа (Qwen)}{lst:prompt-qwen-0}{inc/listings/prompts/prompt_stage_1_fix_qwen.txt}
+\lstfile{Повторное уточнение первого этапа (Qwen)}{lst:prompt-qwen-1}{inc/listings/prompts/prompt_stage_1_followup_qwen.txt}
+\lstfile{Уточнение второго этапа (Qwen)}{lst:prompt-qwen-2}{inc/listings/prompts/prompt_stage_2_fix_qwen.txt}
+
+\subsection*{GigaChat}
+\lstfile{Уточнение первого этапа (GigaChat)}{lst:prompt-gigachat-0}{inc/listings/prompts/prompt_stage_1_fix_gigachat.txt}
+\lstfile{Повторное уточнение первого этапа (GigaChat)}{lst:prompt-gigachat-1}{inc/listings/prompts/prompt_stage_1_followup_gigachat.txt}
+\lstfile{Запрос второго этапа (GigaChat)}{lst:prompt-gigachat-2}{inc/listings/prompts/prompt_stage_2_reading_gigachat.txt}
+\lstfile{Уточнение второго этапа (GigaChat)}{lst:prompt-gigachat-3}{inc/listings/prompts/prompt_stage_2_fix_gigachat.txt}
+\lstfile{Уточнение чтения ODT (GigaChat)}{lst:prompt-gigachat-4}{inc/listings/prompts/prompt_stage_2_odt_gigachat.txt}
+
+\subsection*{Королёв-ИИ}
+\lstfile{Уточнение первого этапа (Королёв-ИИ)}{lst:prompt-korolev-0}{inc/listings/prompts/prompt_stage_1_fix_korolev.txt}
+\lstfile{Повторное уточнение первого этапа (Королёв-ИИ)}{lst:prompt-korolev-1}{inc/listings/prompts/prompt_stage_1_followup_korolev.txt}
+\lstfile{Уточнение второго этапа (Королёв-ИИ)}{lst:prompt-korolev-2}{inc/listings/prompts/prompt_stage_2_fix_korolev.txt}
+\lstfile{Повторное уточнение второго этапа (Королёв-ИИ)}{lst:prompt-korolev-3}{inc/listings/prompts/prompt_stage_2_followup_korolev.txt}
+
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ В}
+\begin{center}
+Программы запуска и обработки результатов
+\end{center}
+\renewcommand{\thelstlisting}{В.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+Скрипт общего запуска передаёт каждой реализации путь к одному корпусу и сохраняет JSON в каталоге выбранной модели. Сценарий замеров запускает программы в отдельных процессах, а сценарий обработки формирует строки таблиц из сохранённых результатов.
+
+\lstfile[breakbefore={[},breakafter={,}]{Запуск скриптов векторизации}{lst:runall}{inc/src/run_all.py}
+\lstfile[breakbefore={[},breakafter={,}]{Замер времени и памяти}{lst:bench}{inc/src/benchmark_models.py}
+\lstfile[breakbefore={[},breakafter={,}]{Расчёт показателей и строк таблиц}{lst:metrics}{inc/src/summarize_models.py}
+
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ Г}
+\begin{center}
+Результаты замеров
+\end{center}
+\renewcommand{\thelstlisting}{Г.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+\renewcommand{\thetable}{Г.\arabic{table}}
+\setcounter{table}{0}
+
+В таблице \ref{tab:appendix-time} приведены суммарные времена четырёх последовательных запусков на каждом поднаборе корпуса. Таблица \ref{tab:appendix-steps} содержит отдельные замеры на 50 документах. Память указана как пиковый рабочий набор процесса.
+
+\begin{table}[H]
+\caption{Суммарное время обработки корпусов, с}\label{tab:appendix-time}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\hline
+Документов & DeepSeek & Qwen & GigaChat & Королёв-ИИ\\
+\hline
+\TimeRows
+\hline
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\caption{Время и пиковая память отдельных скриптов}\label{tab:appendix-steps}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\hline
+Модель & Скрипт & Время, с & Память, МиБ\\
+\hline
+\MeasurementRows
+\hline
+\end{tabular*}
+\end{table}

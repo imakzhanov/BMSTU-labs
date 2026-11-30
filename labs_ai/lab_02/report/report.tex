@@ -1,0 +1,69 @@
+\input{tex/preambula}
+
+% Листинги: подпись сверху; при переносе на новую страницу рамка закрывается,
+% а над продолжением справа ставится <<Продолжение листинга ...>>
+\usepackage[most]{tcolorbox}
+\tcbset{lstbox/.style={
+	breakable, enhanced jigsaw, colback=white, colframe=black,
+	boxrule=0.8pt, leftrule=0pt, rightrule=0pt, toprule at break=0.8pt,
+	bottomrule at break=0.8pt, arc=0pt, left=0pt, right=0pt, top=1mm, bottom=1mm,
+	boxsep=0pt, before skip=0pt, after skip=10pt,
+	title after break={Продолжение листинга \thelstlisting},
+	colbacktitle=white, coltitle=black, fonttitle=\small,
+	halign title=right, titlerule=0.4pt,
+	overlay first={\draw[line width=0.4pt] (frame.south west)--(frame.south east);},
+	overlay middle={\draw[line width=0.4pt] (frame.south west)--(frame.south east);
+		\draw[line width=0.4pt] (frame.north west)--(frame.north east);},
+	overlay last={\draw[line width=0.4pt] (frame.north west)--(frame.north east);}}}
+% \lstfile[опции fvextra]{подпись}{метка}{файл}
+\newcommand{\lstfile}[4][]{%
+	\Needspace{6\baselineskip}%
+	\par\medskip
+	\refstepcounter{lstlisting}%
+	\noindent\begin{minipage}{\linewidth}\raggedright
+		Листинг \thelstlisting~--- #2\label{#3}%
+	\end{minipage}\par\nopagebreak\vspace{3pt}%
+	\begin{tcolorbox}[lstbox]
+		\VerbatimInput[
+			fontsize=\footnotesize, breaklines=true, breakanywhere=false,
+			breakautoindent=false, breakindent=0pt, breaksymbolleft={},
+			breakaftersymbolpre={}, breakaftersymbolpost={},
+			breakbeforesymbolpre={}, breakbeforesymbolpost={},
+			xleftmargin=0pt, xrightmargin=0pt, #1
+		]{#4}%
+	\end{tcolorbox}%
+}
+
+% Каждый номер ссылки выводится отдельной группой без сжатия диапазонов.
+\DeclareCiteCommand{\cite}
+  {\usebibmacro{prenote}}
+  {\printtext[bibhyperref]{\mbox{\mkbibbrackets{\printfield{labelnumber}}}}}
+  {\addspace}
+  {\usebibmacro{postnote}}
+
+% Номер входит в первую строку записи; переносы идут от левого поля.
+\defbibenvironment{bibliography}
+  {\list{}
+     {\setlength{\labelwidth}{0pt}%
+      \setlength{\labelsep}{0pt}%
+      \setlength{\leftmargin}{0pt}%
+      \setlength{\rightmargin}{0pt}%
+      \setlength{\itemindent}{1.25cm}%
+      \setlength{\itemsep}{\bibitemsep}%
+      \setlength{\parsep}{\bibparsep}}}
+  {\endlist}
+  {\item\printfield{labelnumber}\adddot\addnbspace}
+
+\addbibresource{sources_bmstu.bib}
+\input{inc/data/documents}
+\input{inc/data/clusters}
+\input{inc/data/example}
+\input{inc/data/percentiles}
+\begin{document}
+\input{tex/title}
+\setcounter{page}{2}
+\input{tex/body}
+\clearpage
+\printbibliography[heading=bibintoc,title={СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}]
+\include{tex/additions}
+\end{document}

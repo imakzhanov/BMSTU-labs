@@ -1,0 +1,26 @@
+[
+  {
+    "script": "vec_wordforms.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "vec_lemmas.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "vec_ngram.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "vec_syntax.py",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\models\\korolev\\src\\vec_syntax.py\", line 72, in <module>\n    main()\n  File \"C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\models\\korolev\\src\\vec_syntax.py\", line 14, in main\n    morph_vocab = MorphVocab()\n                  ^^^^^^^^^^^^\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\natasha\\morph\\vocab.py\", line 162, in __init__\n    PymorphyAnalyzer.__init__(self, result_type=MorphForm)\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\pymorphy2\\analyzer.py\", line 200, in __init__\n    path = self.choose_dictionary_path(path, lang)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\pymorphy2\\analyzer.py\", line 280, in choose_dictionary_path\n    return lang_dict_path(lang)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\pymorphy2\\analyzer.py\", line 137, in lang_dict_path\n    lang_paths = _lang_dict_paths()\n                 ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\pymorphy2\\analyzer.py\", line 122, in _lang_dict_paths\n    for pkg in _iter_entry_points('pymorphy2_dicts')\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\labs-ai-audit-ff7b50611fb74e5caa0c341282cde8a2\\deps\\pymorphy2\\analyzer.py\", line 114, in _iter_entry_points\n    import pkg_resources\nModuleNotFoundError: No module named 'pkg_resources'\n"
+  }
+]

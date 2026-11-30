@@ -2,5 +2,13 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_01" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_02" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_03" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_04" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_05" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_06" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_07" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/labs_ai/sources/Архив/lab_08" vcs="Git" />
   </component>
 </project>

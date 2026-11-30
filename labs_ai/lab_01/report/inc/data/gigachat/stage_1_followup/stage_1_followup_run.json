@@ -1,0 +1,30 @@
+[
+  {
+    "script": "vec_dep.py",
+    "extra_args": [],
+    "exit_code": 0,
+    "stdout": "OK: 402 пар -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1_followup\\corpus/dep_*.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "vec_lemma.py",
+    "extra_args": [],
+    "exit_code": 0,
+    "stdout": "OK: 14 документов -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1_followup\\corpus/lemma_freq.json, C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1_followup\\corpus/lemma_tfidf.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "vec_ngram.py",
+    "extra_args": [],
+    "exit_code": 0,
+    "stdout": "OK: 300 предложений, 329 биграмм -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1_followup\\corpus/ngram_*.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "vec_wordform.py",
+    "extra_args": [],
+    "exit_code": 0,
+    "stdout": "OK: 14 документов -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1_followup\\corpus/wordform_freq.json, C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1_followup\\corpus/wordform_tfidf.json\n",
+    "stderr": ""
+  }
+]

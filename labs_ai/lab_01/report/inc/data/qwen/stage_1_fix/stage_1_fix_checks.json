@@ -1,0 +1,16 @@
+{
+  "documents": 14,
+  "response_sha256": "0056add02570dece68f4059f028e4be4a63131d3d9ed59420c62632c802fc7a8",
+  "successful_scripts": 4,
+  "wordforms_vectors.json": {
+    "zero_weights": 0
+  },
+  "lemmas_vectors.json": {
+    "zero_weights": 0
+  },
+  "syntax_pair_vectors": 313,
+  "root_pair_vectors": 38,
+  "root_word_features": 318,
+  "phrase_direction_features": 0,
+  "phrase_total_features": 1943
+}

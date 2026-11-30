@@ -1,0 +1,26 @@
+[
+  {
+    "script": "vec_lemmas.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "vec_ngram.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "vec_syntax.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "vec_wordforms.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

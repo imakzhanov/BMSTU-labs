@@ -1,0 +1,16 @@
+{
+  "documents": 14,
+  "response_sha256": "ac342ec58dbfb141d7de86f38a9d9d6cae7f7f6b908ec0c0cd058618d2c8e753",
+  "successful_scripts": 4,
+  "ngram": {
+    "selected": 329,
+    "vectors": 329,
+    "empty_vectors": 0
+  },
+  "dep": {
+    "selected": 402,
+    "vectors": 402,
+    "empty_vectors": 402,
+    "keys_matching_previous_semantic_order": 0
+  }
+}

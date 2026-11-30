@@ -1,0 +1,26 @@
+[
+  {
+    "script": "script1_wordforms.py",
+    "exit_code": 0,
+    "stdout": "[common] Ошибка чтения Анамнез/анамнез_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Анамнез/анамнез_08.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Биохимия крови/биохимия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Комментаторы/комментаторы_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Неорганическая химия/неорганическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Органическая химия/органическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Спортивная медицина/спортивная_медицина_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Ставки на спорт/ставки_04.html: 'Doctype' object has no attribute 'children'\nСкрипт 1 готов: C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_2\\corpus/wordforms_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "script2_lemmas.py",
+    "exit_code": 0,
+    "stdout": "[common] Ошибка чтения Анамнез/анамнез_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Анамнез/анамнез_08.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Биохимия крови/биохимия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Комментаторы/комментаторы_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Неорганическая химия/неорганическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Органическая химия/органическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Спортивная медицина/спортивная_медицина_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Ставки на спорт/ставки_04.html: 'Doctype' object has no attribute 'children'\nСкрипт 2 готов: C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\qwen\\stage_2\\corpus/lemmas_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "script": "script3_ngrams.py",
+    "exit_code": 0,
+    "stdout": "[common] Ошибка чтения Анамнез/анамнез_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Анамнез/анамнез_08.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Биохимия крови/биохимия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Комментаторы/комментаторы_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Неорганическая химия/неорганическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Органическая химия/органическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Спортивная медицина/спортивная_медицина_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Ставки на спорт/ставки_04.html: 'Doctype' object has no attribute 'children'\nСкрипт 3 готов: словосочетаний 3041\n",
+    "stderr": ""
+  },
+  {
+    "script": "script4_syntax.py",
+    "exit_code": 0,
+    "stdout": "[common] Ошибка чтения Анамнез/анамнез_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Анамнез/анамнез_08.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Биохимия крови/биохимия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Комментаторы/комментаторы_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Неорганическая химия/неорганическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Органическая химия/органическая_химия_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Спортивная медицина/спортивная_медицина_04.html: 'Doctype' object has no attribute 'children'\n[common] Ошибка чтения Ставки на спорт/ставки_04.html: 'Doctype' object has no attribute 'children'\nСкрипт 4 готов: пар отобрано 1245\n",
+    "stderr": ""
+  }
+]

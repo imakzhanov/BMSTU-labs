@@ -1,0 +1,9 @@
+{
+  "documents": 14,
+  "response_sha256": "39223817da10c534be7ea2d0fac33cbe6570720a2c3d4e746e18362f7ce83660",
+  "successful_scripts": 4,
+  "syntax_words": 1946,
+  "syntax_phrases": 450,
+  "reciprocal_edges": 6019,
+  "directional_phrase_features": 2893
+}

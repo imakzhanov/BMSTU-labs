@@ -1,0 +1,8 @@
+pymorphy3
+natasha
+scikit-learn
+numpy
+python-docx
+odfpy
+beautifulsoup4
+chardet

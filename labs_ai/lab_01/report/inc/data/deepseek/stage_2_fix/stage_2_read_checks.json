@@ -1,0 +1,83 @@
+{
+  "response_sha256": "5becd57bb003d7f633631c8658d44165847944e571a96a907d0d173bcd0db167",
+  "expected_documents": 50,
+  "parsed_documents": 50,
+  "by_extension": {
+    ".docx": 14,
+    ".odt": 14,
+    ".txt": 14,
+    ".html": 8
+  },
+  "missing_documents": [],
+  "errors": [],
+  "fixture_errors": [
+    "[read error] topic/broken.docx: PackageNotFoundError: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-deepseek-stage-2-ujs81wxk\\mixed_formats\\topic\\broken.docx'"
+  ],
+  "fixture_comparisons": {
+    "topic/cp1251.txt": {
+      "actual": "кошка ловит мышь",
+      "expected": "кошка ловит мышь",
+      "matches": true
+    },
+    "topic/cp1251.HTML": {
+      "actual": "кошка",
+      "expected": "кошка",
+      "matches": true
+    },
+    "topic/sample.DOCX": {
+      "actual": "before\ninside\nafter",
+      "expected": "before\ninside\nafter",
+      "matches": true
+    },
+    "topic/sample.ODT": {
+      "actual": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+      "expected": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+      "matches": true
+    },
+    "topic/nested.odt": {
+      "actual": "inside\nprefixed after\noutside",
+      "expected": "inside\nprefixed after\noutside",
+      "matches": true
+    },
+    "topic/split.HTML": {
+      "actual": "understanding\n\nsecond",
+      "expected": "understanding\nsecond",
+      "matches": false
+    },
+    "topic/ascii.html": {
+      "actual": "understanding\n\nsecond",
+      "expected": "understanding\nsecond",
+      "matches": false
+    },
+    "topic/nested_hidden.html": {
+      "actual": "visible",
+      "expected": "visible",
+      "matches": true
+    },
+    "topic/styled.HTML": {
+      "actual": "visible",
+      "expected": "visible",
+      "matches": true
+    }
+  },
+  "hidden_folder_read": false,
+  "office_lock_skipped": true,
+  "successful_scripts": 4,
+  "wordform_vectors.json": {
+    "documents": 50,
+    "missing_documents": [],
+    "unexpected_documents": []
+  },
+  "lemma_vectors.json": {
+    "documents": 50,
+    "missing_documents": [],
+    "unexpected_documents": []
+  },
+  "html_text_matches_ignoring_blank_lines": {
+    "topic/cp1251.HTML": true,
+    "topic/split.HTML": true,
+    "topic/ascii.html": true,
+    "topic/nested_hidden.html": true,
+    "topic/styled.HTML": true
+  }
+}

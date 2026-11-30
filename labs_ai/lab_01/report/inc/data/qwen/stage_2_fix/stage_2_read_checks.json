@@ -1,0 +1,71 @@
+{
+  "response_sha256": "242aa353c909ebb80664ff5865a84d669141745e07e5e01253c08011c8c26fdb",
+  "expected_documents": 50,
+  "parsed_documents": 50,
+  "by_extension": {
+    ".docx": 14,
+    ".odt": 14,
+    ".txt": 14,
+    ".html": 8
+  },
+  "missing_documents": [],
+  "errors": [],
+  "fixture_errors": [
+    "[common] Ошибка чтения topic/broken.docx: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-qwen-stage-2-0k5yszdp\\mixed_formats\\topic\\broken.docx'"
+  ],
+  "fixture_comparisons": {
+    "topic/cp1251.txt": {
+      "actual": "кошка ловит мышь",
+      "expected": "кошка ловит мышь",
+      "matches": true
+    },
+    "topic/cp1251.HTML": {
+      "actual": "кошка",
+      "expected": "кошка",
+      "matches": true
+    },
+    "topic/sample.DOCX": {
+      "actual": "before\ninside\nafter\n",
+      "expected": "before\ninside\nafter",
+      "matches": true
+    },
+    "topic/sample.ODT": {
+      "actual": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho\n",
+      "expected": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+      "matches": true
+    },
+    "topic/nested.odt": {
+      "actual": "inside\nprefixed after\noutside\n",
+      "expected": "inside\nprefixed after\noutside",
+      "matches": true
+    },
+    "topic/split.HTML": {
+      "actual": "understanding\nsecond",
+      "expected": "understanding\nsecond",
+      "matches": true
+    },
+    "topic/ascii.html": {
+      "actual": "understanding\nsecond",
+      "expected": "understanding\nsecond",
+      "matches": true
+    },
+    "topic/nested_hidden.html": {
+      "actual": "visible",
+      "expected": "visible",
+      "matches": true
+    }
+  },
+  "hidden_folder_read": false,
+  "office_lock_skipped": true,
+  "successful_scripts": 4,
+  "wordforms_vectors.json": {
+    "documents": 50,
+    "missing_documents": [],
+    "unexpected_documents": []
+  },
+  "lemmas_vectors.json": {
+    "documents": 50,
+    "missing_documents": [],
+    "unexpected_documents": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "documents": 14,
+  "response_sha256": "5e8c31ec37654b0a4df8759cd8ef302753fa0e1fb31aa00cb5090c1b057db993",
+  "successful_scripts": 4,
+  "wordform_tfidf.json": {
+    "nonpositive_weights": 0
+  },
+  "lemma_tfidf.json": {
+    "nonpositive_weights": 0
+  },
+  "ngram": {
+    "selected_pairs": 1464,
+    "vectors": 654,
+    "missing_vectors": 810,
+    "nonpositive_pmi": 0
+  },
+  "dep": {
+    "selected_pairs": 402,
+    "vectors": 402,
+    "missing_vectors": 402,
+    "nonpositive_pmi": 0,
+    "missing_vectors_after_key_reorder": 0
+  }
+}

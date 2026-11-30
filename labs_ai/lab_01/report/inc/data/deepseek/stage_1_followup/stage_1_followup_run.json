@@ -1,0 +1,23 @@
+[
+  {
+    "case": "corpus",
+    "exit_code": 0,
+    "options": [],
+    "stdout": "saved C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\deepseek\\stage_1_followup\\corpus/ngram_context_vectors.json\n",
+    "stderr": ""
+  },
+  {
+    "case": "empty_external_context",
+    "exit_code": 0,
+    "options": [
+      "--min-bigram-freq",
+      "1",
+      "--pmi-threshold",
+      "0",
+      "--window",
+      "3"
+    ],
+    "stdout": "saved C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\deepseek\\stage_1_followup\\empty_external_context/ngram_context_vectors.json\n",
+    "stderr": ""
+  }
+]

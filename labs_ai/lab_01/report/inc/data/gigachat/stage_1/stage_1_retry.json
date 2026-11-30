@@ -1,0 +1,7 @@
+{
+  "script": "vec_dep.py",
+  "exit_code": 0,
+  "stdout": "OK: 1961 слов, 393 пар -> C:\\Users\\imakz\\PycharmProjects\\BMSTU-labs\\labs_ai\\lab_01\\output\\gigachat\\stage_1/dep_*.json\n",
+  "stderr": "",
+  "environment": "ru_core_news_md 3.8.0"
+}

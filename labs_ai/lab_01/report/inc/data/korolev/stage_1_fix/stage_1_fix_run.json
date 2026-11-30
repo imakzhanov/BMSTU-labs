@@ -1,0 +1,40 @@
+[
+  {
+    "script": "vec_lemmas.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "vec_lemmas.json"
+    ]
+  },
+  {
+    "script": "vec_ngram.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "vec_ngram.json"
+    ]
+  },
+  {
+    "script": "vec_syntax.py",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-korolev-fix-oj191c02\\prototype\\src\\vec_syntax.py\", line 97, in <module>\n    main()\n  File \"C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-korolev-fix-oj191c02\\prototype\\src\\vec_syntax.py\", line 40, in main\n    head_idx = token.head_id - 1\n               ~~~~~~~~~~~~~~^~~\nTypeError: unsupported operand type(s) for -: 'str' and 'int'",
+    "output_folder_created": false,
+    "json_files": []
+  },
+  {
+    "script": "vec_wordforms.py",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "vec_wordforms.json"
+    ]
+  }
+]

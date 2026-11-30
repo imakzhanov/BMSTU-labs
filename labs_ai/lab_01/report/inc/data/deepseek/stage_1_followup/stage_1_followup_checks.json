@@ -1,0 +1,18 @@
+{
+  "response_sha256": "8b1aab1f4f576870d1636583689c67e8fe9534719591d00ad6a92d97dac4345b",
+  "documents": 14,
+  "corpus_result_matches_previous": true,
+  "corpus_bigram_vectors": 333,
+  "empty_context_vectors": {
+    "кошка спать": {
+      "pmi": 3.0,
+      "freq": {},
+      "tfidf": {}
+    },
+    "собака лаять": {
+      "pmi": 3.0,
+      "freq": {},
+      "tfidf": {}
+    }
+  }
+}

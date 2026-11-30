@@ -1,0 +1,13 @@
+void Scene::traceRay(const Ray& r, QVector3D& color) const {
+    HitRecord hr;
+    if (!findIntersection(r, constants::trace::tMin, constants::trace::tMax, hr))
+        return;
+
+    if (hr.cube->flatColor) {
+        color = hr.cube->color;
+        return;
+    }
+
+    const QVector3D viewDir = (-r.dir).normalized();
+    color = phongShading(lights_, hr, viewDir);
+}

@@ -1,0 +1,6 @@
+На втором этапе Qwen четыре скрипта завершились, но в результатах только 42 из 50 файлов. Исправь чтение в src/common.py.
+
+1. Все восемь HTML корпуса пропущены с AttributeError: Doctype или NavigableString не имеет .children. До рекурсии проверяй тип: Doctype, Comment и CData пропускай, обычный NavigableString считай текстом, а .children используй только у Tag. Извлекай body, пропускай служебные теги и скрытые поддеревья. Сохраняй inline-фрагменты и явно отделяй блочные элементы, br и соседние ячейки таблиц. Пример: <p>under<span>standing</span></p><p>second</p><span hidden>hiddenword</span> → "understanding\nsecond". Сохрани UTF-8 и Windows-1251.
+2. DOCX: обходи абзацы и таблицы в порядке элементов тела документа. Пример с абзацем before, ячейкой inside и абзацем after должен дать "before\ninside\nafter".
+3. ODT: для text:s используй атрибут text:c из пространства имён text, по умолчанию 1. Сохрани табуляцию, переводы строк, хвостовой текст и порядок заголовков. Контрольный документ с двумя явными пробелами должен дать "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho" (последний перевод строки допустим).
+4. Сохрани сигнатуры функций, CLI и схемы JSON. Пришли полный src/common.py и короткую проверку трёх примеров.

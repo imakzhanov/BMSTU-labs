@@ -1,0 +1,48 @@
+[
+  {
+    "script": "vec_dep.py",
+    "exit_code": 0,
+    "stdout": "OK: 402 пар -> C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-gigachat-fix-_fpsikhz\\vec_dep\\nested\\output/dep_*.json",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "dep_pair_ctx.json",
+      "dep_pmi.json",
+      "dep_word_ctx.json"
+    ]
+  },
+  {
+    "script": "vec_lemma.py",
+    "exit_code": 0,
+    "stdout": "OK: 14 документов -> C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-gigachat-fix-_fpsikhz\\vec_lemma\\nested\\output/lemma_freq.json, C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-gigachat-fix-_fpsikhz\\vec_lemma\\nested\\output/lemma_tfidf.json",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "lemma_freq.json",
+      "lemma_tfidf.json"
+    ]
+  },
+  {
+    "script": "vec_ngram.py",
+    "exit_code": 0,
+    "stdout": "OK: 300 предложений, 1464 биграмм -> C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-gigachat-fix-_fpsikhz\\vec_ngram\\nested\\output/ngram_*.json",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "ngram_bigram_ctx.json",
+      "ngram_pmi.json",
+      "ngram_word_ctx.json"
+    ]
+  },
+  {
+    "script": "vec_wordform.py",
+    "exit_code": 0,
+    "stdout": "OK: 14 документов -> C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-gigachat-fix-_fpsikhz\\vec_wordform\\nested\\output/wordform_freq.json, C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-gigachat-fix-_fpsikhz\\vec_wordform\\nested\\output/wordform_tfidf.json",
+    "stderr": "",
+    "output_folder_created": true,
+    "json_files": [
+      "wordform_freq.json",
+      "wordform_tfidf.json"
+    ]
+  }
+]

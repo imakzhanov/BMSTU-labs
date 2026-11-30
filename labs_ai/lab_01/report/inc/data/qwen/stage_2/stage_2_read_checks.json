@@ -1,0 +1,110 @@
+{
+  "response_sha256": "863829270e0b829b802b70806f2b3fa40afc5abdd9c647ea044c220d1a491a76",
+  "expected_documents": 50,
+  "parsed_documents": 42,
+  "by_extension": {
+    ".docx": 14,
+    ".odt": 14,
+    ".txt": 14
+  },
+  "missing_documents": [
+    "Анамнез/анамнез_04.html",
+    "Анамнез/анамнез_08.html",
+    "Биохимия крови/биохимия_04.html",
+    "Комментаторы/комментаторы_04.html",
+    "Неорганическая химия/неорганическая_химия_04.html",
+    "Органическая химия/органическая_химия_04.html",
+    "Спортивная медицина/спортивная_медицина_04.html",
+    "Ставки на спорт/ставки_04.html"
+  ],
+  "errors": [
+    "[common] Ошибка чтения Анамнез/анамнез_04.html: 'Doctype' object has no attribute 'children'",
+    "[common] Ошибка чтения Анамнез/анамнез_08.html: 'Doctype' object has no attribute 'children'",
+    "[common] Ошибка чтения Биохимия крови/биохимия_04.html: 'Doctype' object has no attribute 'children'",
+    "[common] Ошибка чтения Комментаторы/комментаторы_04.html: 'Doctype' object has no attribute 'children'",
+    "[common] Ошибка чтения Неорганическая химия/неорганическая_химия_04.html: 'Doctype' object has no attribute 'children'",
+    "[common] Ошибка чтения Органическая химия/органическая_химия_04.html: 'Doctype' object has no attribute 'children'",
+    "[common] Ошибка чтения Спортивная медицина/спортивная_медицина_04.html: 'Doctype' object has no attribute 'children'",
+    "[common] Ошибка чтения Ставки на спорт/ставки_04.html: 'Doctype' object has no attribute 'children'"
+  ],
+  "fixture_errors": [
+    "[common] Ошибка чтения topic/ascii.html: 'NavigableString' object has no attribute 'children'",
+    "[common] Ошибка чтения topic/broken.docx: Package not found at 'C:\\Users\\imakz\\AppData\\Local\\Temp\\codex-lab01-qwen-stage-2-3ifoki4j\\mixed_formats\\topic\\broken.docx'",
+    "[common] Ошибка чтения topic/cp1251.HTML: 'NavigableString' object has no attribute 'children'",
+    "[common] Ошибка чтения topic/nested_hidden.html: 'NavigableString' object has no attribute 'children'",
+    "[common] Ошибка чтения topic/split.HTML: 'NavigableString' object has no attribute 'children'"
+  ],
+  "fixture_comparisons": {
+    "topic/cp1251.txt": {
+      "actual": "кошка ловит мышь",
+      "expected": "кошка ловит мышь",
+      "matches": true
+    },
+    "topic/cp1251.HTML": {
+      "actual": null,
+      "expected": "кошка",
+      "matches": false
+    },
+    "topic/sample.DOCX": {
+      "actual": "before\nafter\ninside\n",
+      "expected": "before\ninside\nafter",
+      "matches": false
+    },
+    "topic/sample.ODT": {
+      "actual": "heading\nalpha splitword bravo\tcharlie\ndelta\nlater\necho\n",
+      "expected": "heading\nalpha splitword  bravo\tcharlie\ndelta\nlater\necho",
+      "matches": false
+    },
+    "topic/nested.odt": {
+      "actual": "inside\nprefixed after\noutside\n",
+      "expected": "inside\nprefixed after\noutside",
+      "matches": true
+    },
+    "topic/split.HTML": {
+      "actual": null,
+      "expected": "understanding\nsecond",
+      "matches": false
+    },
+    "topic/ascii.html": {
+      "actual": null,
+      "expected": "understanding\nsecond",
+      "matches": false
+    },
+    "topic/nested_hidden.html": {
+      "actual": null,
+      "expected": "visible",
+      "matches": false
+    }
+  },
+  "hidden_folder_read": false,
+  "office_lock_skipped": true,
+  "successful_scripts": 4,
+  "wordforms_vectors.json": {
+    "documents": 42,
+    "missing_documents": [
+      "Анамнез/анамнез_04.html",
+      "Анамнез/анамнез_08.html",
+      "Биохимия крови/биохимия_04.html",
+      "Комментаторы/комментаторы_04.html",
+      "Неорганическая химия/неорганическая_химия_04.html",
+      "Органическая химия/органическая_химия_04.html",
+      "Спортивная медицина/спортивная_медицина_04.html",
+      "Ставки на спорт/ставки_04.html"
+    ],
+    "unexpected_documents": []
+  },
+  "lemmas_vectors.json": {
+    "documents": 42,
+    "missing_documents": [
+      "Анамнез/анамнез_04.html",
+      "Анамнез/анамнез_08.html",
+      "Биохимия крови/биохимия_04.html",
+      "Комментаторы/комментаторы_04.html",
+      "Неорганическая химия/неорганическая_химия_04.html",
+      "Органическая химия/органическая_химия_04.html",
+      "Спортивная медицина/спортивная_медицина_04.html",
+      "Ставки на спорт/ставки_04.html"
+    ],
+    "unexpected_documents": []
+  }
+}
