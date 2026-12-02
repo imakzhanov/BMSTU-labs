@@ -2,7 +2,7 @@
 setlocal
 
 rem Edit this list to select the labs to build.
-set "LABS= 3 4 7"
+set "LABS= 3 4 5 6 7 8"
 if not "%~1"=="" set "LABS=%*"
 
 for %%N in (%LABS%) do (
