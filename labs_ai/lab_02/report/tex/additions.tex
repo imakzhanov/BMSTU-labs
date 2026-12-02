@@ -1,22 +1,18 @@
-\ssr{ПРИЛОЖЕНИЕ А}
-\begin{center}
-Исходный код программы
-\end{center}
+\reportappendix{ПРИЛОЖЕНИЕ А} {Исходный код программы}
 \renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
 \setcounter{lstlisting}{0}
 
 В листинге~\ref{lst:stats} приведён расчёт статистики по входным JSON, а в листинге~\ref{lst:prepare}~--- подготовка векторов.
 
-\lstfile[breakbefore={[},breakafter={,}]{Расчёт характеристик}{lst:stats}{../code/stats_analysis.py}
-\lstfile[breakbefore={[},breakafter={,}]{Подготовка векторов}{lst:prepare}{../code/prepare_vectors.py}
+\lstfile[breakbefore={[},breakafter={,}]{Расчёт характеристик} {lst:stats} {../code/stats_analysis.py}
+
+\lstfile[breakbefore={[},breakafter={,}]{Подготовка векторов} {lst:prepare} {../code/prepare_vectors.py}
 
 \clearpage
-\ssr{ПРИЛОЖЕНИЕ Б}
-\begin{center}
-Контрольный пример
-\end{center}
+\reportappendix{ПРИЛОЖЕНИЕ Б} {Контрольный пример}
 
-В таблицах~\ref{tab:example} и~\ref{tab:percentiles} приведены характеристики вектора словоформ документа «анамнез\_01.docx», полученного реализацией DeepSeek. Значения взяты из выходного файла статистики по этому документу.
+В таблицах~\ref{tab:example} и~\ref{tab:percentiles} приведены характеристики вектора словоформ документа «анамнез\_01.docx», полученного реализацией DeepSeek.
+Значения взяты из выходного файла статистики по этому документу.
 \begingroup
 \renewcommand{\thetable}{Б.\arabic{table}}
 \renewcommand{\theHtable}{appendix.B.\arabic{table}}

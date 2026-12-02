@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:y="http://www.yworks.com/xml/graphml">
+  <key id="n" for="node" yfiles.type="nodegraphics" />
+  <key id="e" for="edge" yfiles.type="edgegraphics" />
+  <graph id="G" edgedefault="directed">
+    <node id="start">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="246" y="8" width="178" height="30" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:NodeLabel fontFamily="Arial" fontSize="14" fontStyle="plain" alignment="center" modelName="internal" modelPosition="c">Начало</y:NodeLabel>
+          <y:Shape type="roundrectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="prep">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="193" y="57" width="284" height="46" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:NodeLabel fontFamily="Arial" fontSize="14" fontStyle="plain" alignment="center" modelName="internal" modelPosition="c">Получить файлы корпуса</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="junction">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="332" y="110" width="6" height="6" />
+          <y:Fill color="#222222" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:Shape type="ellipse" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="test">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="215" y="120" width="240" height="66" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:NodeLabel fontFamily="Arial" fontSize="14" fontStyle="plain" alignment="center" modelName="internal" modelPosition="c">Остался
+документ?</y:NodeLabel>
+          <y:Shape type="diamond" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="step1">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="193" y="216" width="284" height="46" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:NodeLabel fontFamily="Arial" fontSize="14" fontStyle="plain" alignment="center" modelName="internal" modelPosition="c">Извлечь текст и
+выделить словоформы</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="step2">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="193" y="282" width="284" height="46" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:NodeLabel fontFamily="Arial" fontSize="14" fontStyle="plain" alignment="center" modelName="internal" modelPosition="c">Привести слова к леммам;
+записать векторы документов</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="collect">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="492" y="129" width="165" height="48" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:NodeLabel fontFamily="Arial" fontSize="14" fontStyle="plain" alignment="center" modelName="internal" modelPosition="c">Сформировать
+контексты по корпусу</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="finish">
+      <data key="n">
+        <y:ShapeNode>
+          <y:Geometry x="492" y="216" width="165" height="30" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#222222" type="line" width="1" />
+          <y:NodeLabel fontFamily="Arial" fontSize="14" fontStyle="plain" alignment="center" modelName="internal" modelPosition="c">Конец</y:NodeLabel>
+          <y:Shape type="roundrectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <edge id="p0" source="start" target="prep">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="15.0" tx="0.0" ty="-23.0" />
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="p1" source="prep" target="junction">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="23.0" tx="0.0" ty="0.0" />
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="none" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="p2" source="junction" target="test">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="0.0" tx="0.0" ty="-33.0" />
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="p3" source="test" target="step1">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="33.0" tx="0.0" ty="-23.0" />
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontFamily="Arial" fontSize="14" modelName="six_pos" modelPosition="thead">да</y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="p4" source="step1" target="step2">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="23.0" tx="0.0" ty="-23.0" />
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="p5" source="test" target="collect">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="120.0" sy="0.0" tx="-82.5" ty="0.0" />
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="standard" />
+          <y:EdgeLabel fontFamily="Arial" fontSize="14" modelName="six_pos" modelPosition="thead">нет</y:EdgeLabel>
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="p6" source="step2" target="junction">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="-142.0" sy="0.0" tx="0.0" ty="0.0">
+            <y:Point x="164" y="305" />
+            <y:Point x="164" y="113" />
+          </y:Path>
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="none" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="p7" source="collect" target="finish">
+      <data key="e">
+        <y:PolyLineEdge>
+          <y:Path sx="0.5" sy="24.0" tx="0.5" ty="-15.0" />
+          <y:LineStyle color="#222222" type="line" width="1.1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+</graphml>

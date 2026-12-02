@@ -2,14 +2,14 @@
 
 \usepackage{tikz}
 \usetikzlibrary{shapes.geometric, arrows.meta, positioning}
-% Листинги: подпись сверху; при переносе на новую страницу рамка закрывается,
+% Подпись даётся под листингом; при переносе на новую страницу рамка закрывается,
 % а над продолжением справа ставится <<Продолжение листинга ...>>
 \usepackage[most]{tcolorbox}
 \tcbset{lstbox/.style={
 	breakable, enhanced jigsaw, colback=white, colframe=black,
 	boxrule=0.8pt, leftrule=0pt, rightrule=0pt, toprule at break=0.8pt,
 	bottomrule at break=0.8pt, arc=0pt, left=0pt, right=0pt, top=1mm, bottom=1mm,
-	boxsep=0pt, before skip=0pt, after skip=10pt,
+	boxsep=0pt, before skip=0pt,
 	title after break={Продолжение листинга \thelstlisting},
 	colbacktitle=white, coltitle=black, fonttitle=\small,
 	halign title=right, titlerule=0.4pt,
@@ -22,10 +22,8 @@
 	\Needspace{6\baselineskip}%
 	\par\medskip
 	\refstepcounter{lstlisting}%
-	\noindent\begin{minipage}{\linewidth}\raggedright
-		Листинг \thelstlisting~--- #2\label{#3}%
-	\end{minipage}\par\nopagebreak\vspace{3pt}%
-	\begin{tcolorbox}[lstbox]
+	\label{#3}%
+	\begin{tcolorbox}[lstbox,after skip=8pt]
 		\VerbatimInput[
 			fontsize=\footnotesize, breaklines=true, breakanywhere=false,
 			breakautoindent=false, breakindent=0pt, breaksymbolleft={},
@@ -33,21 +31,22 @@
 			breakbeforesymbolpre={}, breakbeforesymbolpost={},
 			xleftmargin=0pt, xrightmargin=0pt, #1
 		]{#4}%
+		\par\nobreak\smallskip
+		{\centering Листинг \thelstlisting~--- #2\par}
 	\end{tcolorbox}%
 }
 
 % Номер источника начинается с абзацного отступа. Переносы идут от левого поля.
 \defbibenvironment{bibliography}
-  {\list
-     {\printtext[labelnumberwidth]{\printfield{labelprefix}\printfield{labelnumber}}}
-     {\setlength{\labelwidth}{\labelnumberwidth}%
-      \setlength{\labelsep}{\biblabelsep}%
+  {\list{}
+     {\setlength{\labelwidth}{0pt}%
+      \setlength{\labelsep}{0pt}%
       \setlength{\leftmargin}{0pt}%
-      \setlength{\itemindent}{\dimexpr\parindent+\labelwidth+\labelsep\relax}%
+      \setlength{\itemindent}{\parindent}%
       \setlength{\itemsep}{\bibitemsep}%
       \setlength{\parsep}{\bibparsep}}}
   {\endlist}
-  {\item}
+  {\item\printfield{labelprefix}\printfield{labelnumber}\adddot\addnbspace}
 
 \addbibresource{sources_bmstu.bib}
 \input{inc/results}
@@ -60,7 +59,7 @@
   \setcounter{tocdepth}{1}
   \cftsetindents{chapter}{0pt}{1.25cm}
   \cftsetindents{section}{1.25cm}{1.25cm}
-  \setlength{\cftbeforechapskip}{.35\baselineskip}
+  \setlength{\cftbeforechapskip}{.15\baselineskip}
   \maketableofcontents
 \endgroup
 \include{tex/abbreviations}

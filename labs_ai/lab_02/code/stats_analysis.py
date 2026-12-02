@@ -63,7 +63,11 @@ def theme_statistics(records, cluster):
     results = [{} for _ in records]
     for section in SECTIONS:
         raw = [record[section] for record in records]
-        vectors = [data["vector"] for data in raw]
+        # Нулевой вес равносилен отсутствию признака в разрежённой записи.
+        vectors = [
+            {feature: value for feature, value in data["vector"].items() if value != 0}
+            for data in raw
+        ]
         vocab = sorted({feature for vector in vectors for feature in vector})
         index = {feature: i for i, feature in enumerate(vocab)}
         rows = np.zeros((len(vectors), len(vocab)))
