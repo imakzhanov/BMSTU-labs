@@ -1,0 +1,44 @@
+\section{Графики и интерпретация}
+
+На изображениях можно проверить положение найденных областей. Изменение порога уверенности меняет число кандидатов, но не критерий пересечения рамок. Чем больше порог, тем больше детекций отбрасывается. Оценки приведены для данного набора изображений и принятой разметки.
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-1} рамки показывают области, которые детектор отнёс к классу стульев.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{chairs.jpg}
+  \caption{Обнаруженные стулья на изображении 5}
+  \label{fig:experiment-1}
+\end{figure}
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-2} показаны эллипсы, оставшиеся после геометрической фильтрации контуров.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{ellipses.jpg}
+  \caption{Результат контурного поиска эллипсов}
+  \label{fig:experiment-2}
+\end{figure}
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-3} можно сопоставить изменение гармонической оценки для трёх моделей при одинаковых порогах.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{thresholds.png}
+  \caption{Зависимость гармонического среднего от порога}
+  \label{fig:experiment-3}
+\end{figure}
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-4} приведено время обработки в пересчёте на одно изображение.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{runtime.png}
+  \caption{Среднее время обработки одного изображения}
+  \label{fig:experiment-4}
+\end{figure}
+

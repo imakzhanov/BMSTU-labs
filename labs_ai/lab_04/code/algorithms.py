@@ -2,27 +2,13 @@ import numpy as np
 from distances import pairwise_distance
 
 
-def kmeans(X, k, measure, n_init=5, max_iter=100, seed=0):
+def kmeans(X, k, measure, n_init=10, max_iter=100, seed=42):
     rng = np.random.default_rng(seed)
     best_res = None
     min_inertia = float('inf')
 
-    for init_run in range(n_init):
-        # Инициализация K-means++
-        centers = np.empty((k, X.shape[1]))
-        centers[0] = X[rng.integers(0, X.shape[0])]
-        for i in range(1, k):
-            # Расстояние от всех точек до ближайшего из уже выбранных центров
-            dists = pairwise_distance(X, centers[:i], measure)
-            min_dists = np.min(dists, axis=1)
-            # Вероятность выбора пропорциональна d^2
-            total = np.sum(min_dists ** 2)
-            if total > 0:
-                probs = min_dists ** 2 / total
-                centers[i] = X[rng.choice(X.shape[0], p=probs)]
-            else:
-                # все точки совпали с выбранными центрами - берем случайную
-                centers[i] = X[rng.integers(0, X.shape[0])]
+    for _ in range(n_init):
+        centers = X[rng.choice(len(X), size=k, replace=False)].copy()
 
         labels = np.full(X.shape[0], -1, dtype=int)
         n_iter = 0
@@ -48,10 +34,10 @@ def kmeans(X, k, measure, n_init=5, max_iter=100, seed=0):
                     centers[j] = X[idx_far]
                     labels[idx_far] = j
 
-        # Метки согласуем с итоговыми центрами, инерция: сумма d(x, center)^2
+        # Метки согласуем с итоговыми центрами, критерий: сумма расстояний до ближайших центров
         final_dists = pairwise_distance(X, centers, measure)
         labels = np.argmin(final_dists, axis=1)
-        inertia = float(np.sum(np.min(final_dists, axis=1) ** 2))
+        inertia = float(np.min(final_dists, axis=1).sum())
 
         if inertia < min_inertia:
             min_inertia = inertia
@@ -82,22 +68,26 @@ def _memberships(d_sq, m):
     return U
 
 
-def cmeans(X, c, measure, m=2.0, n_init=5, max_iter=150, tol=1e-5, seed=0):
+def cmeans(X, c, measure, m=2.0, n_init=1, max_iter=100, tol=1e-5, seed=42):
     rng = np.random.default_rng(seed)
     best_res = None
     min_cost = float('inf')
 
-    for init_run in range(n_init):
+    def update_centers(memberships, old_centers):
+        power = memberships ** m
+        masses = power.sum(axis=0)[:, None]
+        return np.divide(power.T @ X, masses, out=old_centers.copy(), where=masses > 0)
+
+    for _ in range(n_init):
         # Начальная матрица принадлежностей U (случайная, сумма строк = 1)
         U = rng.dirichlet([1.0] * c, size=X.shape[0])
+        centers = X[rng.choice(len(X), size=c, replace=False)].copy()
         n_iter = 0
 
         for iteration in range(max_iter):
             n_iter = iteration + 1
             # Расчет центров: v_j = sum(u_ij^m * x_i) / sum(u_ij^m)
-            um = U ** m
-            denom = np.sum(um, axis=0).reshape(-1, 1)
-            centers = np.dot(um.T, X) / denom
+            centers = update_centers(U, centers)
 
             # Обновление матрицы принадлежностей по расстояниям выбранной меры
             d_sq = pairwise_distance(X, centers, measure) ** 2
@@ -110,7 +100,7 @@ def cmeans(X, c, measure, m=2.0, n_init=5, max_iter=150, tol=1e-5, seed=0):
 
         # Целевая функция J = sum(u_ij^m * d_ij^2) для согласованной пары (U, центры)
         um = U ** m
-        centers = np.dot(um.T, X) / np.sum(um, axis=0).reshape(-1, 1)
+        centers = update_centers(U, centers)
         final_dists_sq = pairwise_distance(X, centers, measure) ** 2
         cost = float(np.sum(um * final_dists_sq))
 

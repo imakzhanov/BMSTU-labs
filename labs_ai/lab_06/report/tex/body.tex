@@ -1,0 +1,21 @@
+% Целые слова лучше извлекаются из PDF при автоматической проверке.
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=2em
+
+\include{tex/summary}
+\begingroup
+  \titlespacing{\chapter}{0pt}{-22pt}{10pt}
+  \setcounter{tocdepth}{1}
+  \cftsetindents{chapter}{0pt}{1.25cm}
+  \cftsetindents{section}{1.25cm}{1.25cm}
+  \setlength{\cftbeforechapskip}{.15\baselineskip}
+  \maketableofcontents
+\endgroup
+\include{tex/abbreviations}
+\include{tex/intro}
+\include{tex/analytic_part}
+\include{tex/design_part}
+\include{tex/tech_part}
+\include{tex/experimental_part}
+\include{tex/conclusion}

@@ -1,0 +1,44 @@
+\section{Графики и интерпретация}
+
+Кривые показывают, как меняется целевая функция при увеличении числа кластеров. Двумерная проекция используется для показа расположения документов. При сравнении важны оценки по исходным координатам, поскольку проекция может искажать расстояния.
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-1} число кластеров отложено по горизонтали, а значение целевой функции --- по вертикали.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{elbow.png}
+  \caption{Кривые выбора числа кластеров}
+  \label{fig:experiment-1}
+\end{figure}
+
+\Needspace{.36\textheight}
+Рисунок~\ref{fig:experiment-counts} показывает, сколько раз выбран каждый размер разбиения.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{cluster_counts.png}
+  \caption{Распределение выбранного числа кластеров}
+  \label{fig:experiment-counts}
+\end{figure}
+
+\Needspace{.36\textheight}
+Рисунок~\ref{fig:experiment-2} сопоставляет положение документов и принадлежность к найденным кластерам.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{clusters.png}
+  \caption{Документы и найденные кластеры}
+  \label{fig:experiment-2}
+\end{figure}
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-3} показатели группируются по использованной мере близости.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{comparison.png}
+  \caption{Сводка результатов по мерам близости}
+  \label{fig:experiment-3}
+\end{figure}
+

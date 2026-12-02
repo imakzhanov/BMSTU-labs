@@ -35,7 +35,7 @@ def plot_clusters_pca(path, X, true_labels, themes, found, centers, k_opts, metr
         C = pca.transform(centers[col])
         ax.scatter(C[:, 0], C[:, 1], c=[cmap(j % 20) for j in range(len(C))], marker="*", s=330,
                    edgecolor="black", linewidth=1.3, zorder=5)
-        ax.set_title(f"{alg_name}, {measure} ({MEASURES[measure]})\nk={k_opts[col]}, ARI={metrics[col]['ARI']:.2f}",
+        ax.set_title(f"{alg_name}\n{MEASURES[measure]}\nk={k_opts[col]}, ARI={metrics[col]['ARI']:.2f}",
                      fontsize=10)
         ax.set_xlabel("PC1")
         ax.set_ylabel("PC2")
@@ -72,7 +72,7 @@ def plot_contingency(path, true_labels, themes, found, k_opts, title):
         ax.set_xticklabels(short, rotation=40, ha="right", fontsize=7)
         ax.set_yticks(range(M.shape[0]))
         ax.set_yticklabels([f"кластер {i + 1}" for i in range(M.shape[0])], fontsize=7)
-        ax.set_title(f"{alg_name}, {measure} (k={k_opts[col]})", fontsize=10)
+        ax.set_title(f"{alg_name}\n{MEASURES[measure]}\nk={k_opts[col]}", fontsize=9)
     fig.suptitle(f"{title}\nсостав найденных кластеров по настоящим темам (число документов)", fontsize=12)
     fig.tight_layout(rect=(0, 0, 1, 0.95))
     fig.savefig(path, dpi=130)
@@ -97,7 +97,7 @@ def plot_memberships(path, true_labels, themes, doc_names, memberships, k_opts, 
         ax.set_xticks(range(U.shape[1]))
         ax.set_xticklabels([str(j + 1) for j in range(U.shape[1])], fontsize=8)
         ax.set_xlabel("кластер")
-        ax.set_title(f"{measure} ({MEASURES[measure]}), k={k_opts[f'cmeans_{measure}']}\n"
+        ax.set_title(f"{MEASURES[measure]}, k={k_opts[f'cmeans_{measure}']}\n"
                      f"средняя макс. принадлежность {memberships[measure].max(axis=1).mean():.2f}", fontsize=10)
         fig.colorbar(im, ax=ax, fraction=0.046, pad=0.03)
     fig.suptitle(f"{title}\nпринадлежность документов кластерам, c-средних", fontsize=12)
@@ -107,8 +107,7 @@ def plot_memberships(path, true_labels, themes, doc_names, memberships, k_opts, 
 
 
 def plot_summary_heatmaps(path, summary_df):
-    """Сводные тепловые карты по всем 8 наборам и 6 комбинациям алгоритм/мера:
-    ARI (совпадение с настоящими темами), силуэт и выбранное методом локтя k."""
+    """Сводные тепловые карты по независимым наборам и шести сочетаниям методов."""
     df = summary_df.copy()
     df["набор"] = df["нейросеть"] + " / " + df["тип_векторов"].str.replace("doc_", "")
     df["комбинация"] = df["алгоритм"] + "\n" + df["мера"]
@@ -117,8 +116,8 @@ def plot_summary_heatmaps(path, summary_df):
     fig, axes = plt.subplots(1, 3, figsize=(19, 6.5))
     for ax, (value, title, cmap, vmin, vmax) in zip(
             axes, [("ARI", "ARI при k из метода локтя", "YlGn", 0, 1),
-                   ("silhouette", "силуэт при k из метода локтя", "PuBu", None, None),
-                   ("k_opt", "оптимальное k (метод локтя)", "Oranges", 2, 15)]):
+                   ("purity", "Чистота при k из метода локтя", "PuBu", 0, 1),
+                   ("k_opt", "оптимальное k (метод локтя)", "Oranges", 2, 10)]):
         piv = df.pivot(index="набор", columns="комбинация", values=value).loc[rows, cols]
         im = ax.imshow(piv.values, cmap=cmap, aspect="auto", vmin=vmin, vmax=vmax)
         for i in range(piv.shape[0]):
@@ -141,7 +140,7 @@ def plot_summary_heatmaps(path, summary_df):
 def plot_proximity_mds(path, X, true_labels, themes, found, centers, k_opts, metrics, title):
     """Мера близости «на плоскости x-y»: документы и центры кластеров размещаются на плоскости так,
     чтобы расстояния между точками как можно точнее повторяли расстояния ВЫБРАННОЙ меры
-    (многомерное шкалирование MDS по матрице расстояний euclid / tanimoto / pearson).
+    (многомерное шкалирование MDS по матрице расстояний евклидово / Жаккара / Пирсона).
     Чем ближе точки на рисунке, тем они ближе по мере. Цвет = найденный кластер, форма = настоящая
     тема, звезда = центр кластера. В заголовке stress-1: доля искажения расстояний (0 — идеально,
     до ~0,2 — рисунку можно доверять)."""
@@ -172,7 +171,7 @@ def plot_proximity_mds(path, X, true_labels, themes, found, centers, k_opts, met
                        marker=MARKERS[t % len(MARKERS)], s=55, edgecolor="black", linewidth=0.5, alpha=0.9, label=theme)
         ax.scatter(E[n:, 0], E[n:, 1], c=[cmap(j % 20) for j in range(len(E) - n)], marker="*", s=330,
                    edgecolor="black", linewidth=1.3, zorder=5)
-        ax.set_title(f"{alg_name}, {measure} ({MEASURES[measure]})\nk={k_opts[col]}, ARI={metrics[col]['ARI']:.2f}, "
+        ax.set_title(f"{alg_name}\n{MEASURES[measure]}\nk={k_opts[col]}, ARI={metrics[col]['ARI']:.2f}, "
                      f"stress-1={stress1:.2f}", fontsize=10)
         ax.set_xlabel("x (MDS 1)")
         ax.set_ylabel("y (MDS 2)")

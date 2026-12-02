@@ -2,3 +2,13 @@
 node_modules/
 __pycache__/
 /code/data/MNIST/raw/*-ubyte
+/report/*.aux
+/report/*.bbl
+/report/*.bcf
+/report/*.blg
+/report/*.log
+/report/*.out
+/report/*.run.xml
+/report/*.synctex.gz
+/report/*.toc
+/report/tex/*.aux

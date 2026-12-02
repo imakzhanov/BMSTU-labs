@@ -20,7 +20,7 @@ from scipy import stats
 from sklearn.decomposition import PCA
 from sklearn.manifold import trustworthiness
 from sklearn.metrics import silhouette_score
-from sklearn.metrics.pairwise import cosine_distances
+from sklearn.metrics.pairwise import cosine_distances, euclidean_distances
 from sklearn.model_selection import StratifiedKFold
 from sklearn.neighbors import KNeighborsClassifier
 
@@ -137,6 +137,7 @@ def reduce_umap(X, C, n_components, n_neighbors=10, min_dist=0.1):
         n_neighbors=min(n_neighbors, X.shape[0] - 1),
         min_dist=min_dist,
         metric="cosine",
+        n_jobs=1,
         random_state=RANDOM_STATE,
     )
     Xr = model.fit_transform(X)
@@ -185,3 +186,14 @@ def heldout_knn_accuracy(X, y, transform, n_splits=5):
         X_train, X_test = transform(X[tr], X[te], y[tr])
         accs.append(knn.fit(X_train, y[tr]).score(X_test, y[te]))
     return float(np.mean(accs))
+
+
+def relative_distances(vectors, labels):
+    pairs = np.triu_indices(len(vectors), k=1)
+    distances = euclidean_distances(vectors)[pairs]
+    scale = np.median(distances)
+    same = labels[pairs[0]] == labels[pairs[1]]
+    return {
+        "внутри_тем": float(np.median(distances[same]) / scale) if scale and same.any() else np.nan,
+        "между_темами": float(np.median(distances[~same]) / scale) if scale and (~same).any() else np.nan,
+    }

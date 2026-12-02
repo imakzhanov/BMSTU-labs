@@ -1,0 +1,5 @@
+﻿method;mean_seconds;median_seconds
+detr-resnet-50;1,2718;1,3302
+yolos-tiny;0,2741;0,2742
+rtdetr-r18vd;0,4737;0,4644
+OpenCV fitEllipse;0,0387;0,0305

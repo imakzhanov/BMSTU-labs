@@ -1,10 +1,11 @@
 import numpy as np
+from scipy.spatial.distance import cdist
 
 # Словарь типов мер для отчетов
 MEASURES = {
-    "euclid": "метрическая",
-    "tanimoto": "ассоциативная",
-    "pearson": "корреляционная"
+    "euclid": "Евклидово расстояние",
+    "jaccard": "Взвешенное расстояние Жаккара",
+    "pearson": "Корреляционное расстояние Пирсона"
 }
 
 
@@ -22,18 +23,13 @@ def pairwise_distance(A, B, measure):
         # Защита от отрицательных значений из-за точности float
         return np.sqrt(np.maximum(dist_sq, 0))
 
-    elif measure == "tanimoto":
-        # Коэффициент Танимото: s = (x.y) / (|x|^2 + |y|^2 - x.y)
-        # Расстояние d = 1 - s
-        dot_product = np.dot(A, B.T)
-        a_sq = np.sum(A ** 2, axis=1).reshape(-1, 1)
-        b_sq = np.sum(B ** 2, axis=1).reshape(1, -1)
-        denom = a_sq + b_sq - dot_product
-
-        # Защита от деления на 0 (если оба вектора нулевые, s=0, d=1)
-        s = np.divide(dot_product, denom, out=np.zeros_like(dot_product), where=denom != 0)
-        # Расстояние не может быть отрицательным (погрешность float)
-        return np.maximum(1.0 - s, 0.0)
+    elif measure == "jaccard":
+        if (A < 0).any() or (B < 0).any():
+            raise ValueError("Взвешенное расстояние Жаккара требует неотрицательных частот")
+        # Суммы минимумов и максимумов выражаются через L1 и полную массу.
+        l1 = cdist(A, B, metric="cityblock")
+        mass = A.sum(axis=1)[:, None] + B.sum(axis=1)[None, :]
+        return np.divide(2 * l1, mass + l1, out=np.zeros_like(l1), where=mass + l1 > 0)
 
     elif measure == "pearson":
         # Коэффициент Пирсона: r = cov(x, y) / (std(x) * std(y))

@@ -77,6 +77,8 @@ def save_figure(fig, name):
 def main():
     output = REPORT.parent / "code" / "results"
     docs, clusters = [], []
+    model_names = {"deepseek": "Дипсик", "gigachat": "Гигачат", "korolev-ai": "Королёв-ИИ", "qwen": "Цяньвэнь"}
+    by_model = {}
     summary = read_json(output / "_summary.json")
     for model, counts in sorted(summary.items()):
         root = output / model
@@ -84,8 +86,23 @@ def main():
         cluster_paths = sorted(root.glob("_cluster_*.json"))
         if len(doc_paths) != counts["docs"] or len(cluster_paths) != counts["clusters"]:
             raise ValueError(f"{model}: результаты не совпадают со сводкой")
-        docs.extend(read_json(path) for path in doc_paths)
+        by_model[model] = [read_json(path) for path in doc_paths]
+        docs.extend(by_model[model])
         clusters.extend(read_json(path) for path in cluster_paths)
+
+    write_rows("coverage", [(model_names[model], str(count["docs"]), str(count["clusters"]))
+                            for model, count in sorted(summary.items())])
+    write_rows("realizations", [
+        (model_names[model], *(tex_number(median(values(records, "lemmas", field)))
+                               for field in ("cardinality", "density", "entropy", "pearson_corr", "spearman_corr")))
+        for model, records in by_model.items()
+    ])
+    topic_rows = []
+    for path in sorted((output / "korolev-ai").glob("_cluster_*.json")):
+        stats = read_json(path)["lemmas"]
+        topic_rows.append((path.stem.removeprefix("_cluster_"),
+                           *(tex_number(stats[field]) for field in ("cardinality", "pearson_corr", "spearman_corr"))))
+    write_rows("topics", topic_rows)
 
     for name, records in (("documents", docs), ("clusters", clusters)):
         write_rows(name, [
@@ -94,9 +111,12 @@ def main():
         ])
 
     example = read_json(output / "deepseek" / "Анамнез" / "анамнез_01.json")["word_forms"]
-    write_rows("example", [(label, tex_number(example[field])) for field, label in EXAMPLE_FIELDS.items()])
+    cluster = read_json(output / "deepseek" / "_cluster_Анамнез.json")["word_forms"]
+    write_rows("example", [(label, tex_number(example[field]), tex_number(cluster[field]))
+                           for field, label in EXAMPLE_FIELDS.items()])
     quantiles = (0, 1, 5, 10, 25, 50, 75, 90, 95, 99, 100)
-    write_rows("percentiles", [("Значение", *(tex_number(example["percentiles"][f"p{p}"]) for p in quantiles))])
+    write_rows("percentiles", [(label, *(tex_number(record["percentiles"][f"p{p}"]) for p in quantiles))
+                               for label, record in (("Документ", example), ("Кластер", cluster))])
 
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9})
     fig, axes = plt.subplots(1, 2, figsize=(7.65, 3.35), layout="constrained")

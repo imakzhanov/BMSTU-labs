@@ -1,0 +1,145 @@
+% Карты Unicode подключаются до загрузки кодировок шрифтов классом.
+\RequirePackage{cmap}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\def\bmstupath{../.vendor/bmstu/}
+\documentclass{../.vendor/bmstu/bmstu}
+
+\microtypesetup{protrusion=false}
+\geometry{top=21mm,bottom=26.92mm,footskip=39pt}
+
+\usepackage[T2A, T2B, T2C, LGR, T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\DeclareUnicodeCharacter{2011}{\mbox{-}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\to}}
+\DeclareUnicodeCharacter{00B1}{\ensuremath{\pm}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}
+\usepackage{amssymb,amsfonts,amsmath,mathtext,float}
+\usepackage{pgfplots}
+\usepackage{graphicx}
+\usepackage{fvextra}
+\usepackage{tempora}
+\usepackage{needspace}
+\DeclareFieldFormat{urldate}{%
+  \foreignlanguage{russian}{(дата обращения:\addspace
+    \thefield{urlday}\adddot\thefield{urlmonth}\adddot\thefield{urlyear})}}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{pdfpages}
+\usepackage{letltxmacro}
+\usepackage{threeparttable}
+\usepackage{flafter}
+\usepackage{enumitem}
+\usepackage{multirow}
+\usepackage{pgfplotstable}
+\usepackage{makecell}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{ltablex}
+\keepXColumns
+
+\usepackage{lastpage}
+
+\setlist{nosep}
+
+\newcommand{\ssr}[1]{%
+  \par\phantomsection\addcontentsline{toc}{chapter}{#1}%
+  \begin{center}\LARGE\bfseries #1\end{center}%
+}
+
+\newcommand{\reportappendix}[2]{%
+  \par\phantomsection\addcontentsline{toc}{chapter}{#1}%
+  \begingroup
+    \centering\setstretch{1}%
+    {\LARGE\bfseries #1\par}%
+    \vspace{4pt}%
+    #2\par
+  \endgroup
+  \medskip
+}
+
+\makeatletter
+\renewcommand\LARGE{\@setfontsize\LARGE{22pt}{20}}
+\renewcommand\Large{\@setfontsize\Large{20pt}{20}}
+\renewcommand\large{\@setfontsize\large{16pt}{20}}
+\makeatother
+\RequirePackage{titlesec}
+\titleformat{\chapter}[block]{\large\bfseries\raggedright}{\thechapter}{\fontdimen2\font}{}
+\titleformat{name=\chapter,numberless}[block]{\hspace{\parindent}}{}{0pt}{\large\bfseries\centering}
+\titleformat{\section}[block]{\normalsize\bfseries\raggedright}{\thesection}{\fontdimen2\font}{}
+\titleformat{\subsection}[block]{\hspace{\parindent}\large\bfseries}{\thesubsection}{0.5em}{\large\bfseries\raggedright}
+\titleformat{\subsubsection}[block]{\hspace{\parindent}\large\bfseries}{\thesubsection}{0.5em}{\large\bfseries\raggedright}
+\titlespacing{\chapter}{12.5mm}{-22pt}{10pt}
+\titlespacing{\section}{12.5mm}{4pt}{2pt}
+\titlespacing{\subsection}{12.5mm}{10pt}{10pt}
+\titlespacing{\subsubsection}{12.5mm}{10pt}{10pt}
+
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}
+\makeatother
+%
+%\titleformat{\chapter}[hang]{\LARGE\bfseries}{\hspace{1.25cm}\thechapter}{1ex}{\LARGE\bfseries}
+%\titleformat{\section}[hang]{\Large\bfseries}{\hspace{1.25cm}\thesection}{1ex}{\Large\bfseries}
+%\titleformat{name=\section,numberless}[hang]{\Large\bfseries}{\hspace{1.25cm}}{0pt}{\Large\bfseries}
+%\titleformat{\subsection}[hang]{\large\bfseries}{\hspace{1.25cm}\thesubsection}{1ex}{\large\bfseries}
+%\titlespacing{\chapter}{0pt}{-\baselineskip}{\baselineskip}
+%\titlespacing*{\section}{0pt}{\baselineskip}{\baselineskip}
+%\titlespacing*{\subsection}{0pt}{\baselineskip}{\baselineskip}
+
+
+\onehalfspacing
+
+\renewcommand{\theenumi}{\arabic{enumi}}
+\renewcommand{\labelenumi}{\arabic{enumi}\text{)}}
+\renewcommand{\theenumii}{.\arabic{enumii}}
+\renewcommand{\labelenumii}{\asbuk{enumii}\text{)}}
+\renewcommand{\theenumiii}{.\arabic{enumiii}}
+\renewcommand{\labelenumiii}{\arabic{enumi}.\arabic{enumii}.\arabic{enumiii}.}
+
+\addto\captionsrussian{\renewcommand{\figurename}{Рисунок}}
+\DeclareCaptionLabelSeparator{dash}{~---~}
+\captionsetup{labelsep=dash}
+
+\captionsetup[figure]{justification=centering,labelsep=dash}
+\captionsetup[table]{
+	labelsep=dash,
+	justification=raggedright,
+	singlelinecheck=off,
+	margin=0pt,
+	indention=0pt,
+	skip=0pt
+}
+\captionsetup[lstlisting]{
+	labelsep=dash,
+	justification=centering,
+	singlelinecheck=false
+}
+
+\renewcommand{\arraystretch}{1.25}
+
+\graphicspath{{inc/images/}}%путь к рисункам
+
+\newcommand{\floor}[1]{\lfloor #1 \rfloor}
+
+\pgfplotsset{width=0.85\linewidth, height=0.5\columnwidth}
+
+
+
+\parindent=1.25cm
+
+%\LetLtxMacro\itemold\item
+%\renewcommand{\item}{\itemindent0.75cm\itemold}
+
+\def\labelitemi{---}
+\setlist[itemize]{leftmargin=1.25cm, itemindent=0.65cm}
+\setlist[enumerate]{leftmargin=1.25cm, itemindent=0.55cm}
+
+\newcommand{\specialcell}[2][c]{%
+	\begin{tabular}[#1]{@{}c@{}}#2\end{tabular}}
+
+\frenchspacing
+

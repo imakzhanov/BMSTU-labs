@@ -30,7 +30,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 import classifiers as clf_mod  # noqa: E402
 import features  # noqa: E402
 import plots  # noqa: E402
-from vectors import cluster_of  # noqa: E402
 
 def save(df, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -39,6 +38,10 @@ def save(df, path):
 
 def safe(name: str) -> str:
     return name.replace("/", "__")
+
+
+def cluster_of(name):
+    return name.split("/", 1)[0]
 
 
 def make_folds(name, names, X, y, texts):
@@ -63,7 +66,7 @@ def main() -> None:
     if args.skip_bge:
         feature_names.remove(features.BGE)
         OUT = os.path.join(OUT, "tfidf")
-    from text_parser import read_texts  # lab_02/data/lab_01/text_parser.py
+    from text_parser import read_texts
     import embeddings
 
     train_texts = read_texts()

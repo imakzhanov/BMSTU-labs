@@ -23,7 +23,7 @@ MODELS = {
     "rtdetr-r18vd": "PekingU/rtdetr_r18vd",
 }
 TARGET_LABEL = "chair"
-MIN_SCORE = 0.3        # ниже не сохраняем; порог для метрик выбирается в evaluation.py
+MIN_SCORE = 0.0        # Для AP сохраняются кандидаты ниже порога показа.
 
 
 class HFDetector:

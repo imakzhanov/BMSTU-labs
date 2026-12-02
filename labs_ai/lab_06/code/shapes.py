@@ -99,3 +99,13 @@ def draw_ellipses(img_bgr, ellipses, color=(0, 0, 255)):
     for e in ellipses:
         cv.ellipse(out, e, color, max(2, min(out.shape[:2]) // 300))
     return out
+
+
+def bounding_box(ellipse, image_shape):
+    (x, y), (d1, d2), angle = ellipse
+    angle = np.deg2rad(angle)
+    a, b = d1 / 2, d2 / 2
+    dx = np.hypot(a * np.cos(angle), b * np.sin(angle))
+    dy = np.hypot(a * np.sin(angle), b * np.cos(angle))
+    height, width = image_shape[:2]
+    return [max(0.0, x - dx), max(0.0, y - dy), min(width, x + dx), min(height, y + dy)]
