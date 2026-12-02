@@ -1,8 +1,0 @@
-QVector3D MainWindow::shadePixel(const Scene& sceneCopy, const int x, const int y) const {
-    const QVector3D dir = sceneCopy.camera().rayDirectionForPixel(x, y, constants::ui::W, constants::ui::H);
-    const Ray r(sceneCopy.camera().position(), dir);
-    auto color = QVector3D(0.0, 0.0, 0.0);
-    sceneCopy.traceRay(r, color);
-
-    return color;
-}

@@ -1,14 +1,14 @@
-import os, sys
+import argparse
+import json
+import os
+from pathlib import Path
 import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use("Agg")                      # без окон, графики пишутся в файлы
 import matplotlib.pyplot as plt
 
-# Подключение модуля vectors.py из lab_02
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "lab_02", "code"))
-from vectors import AI_NAMES, VECTOR_TYPES, load_doc_vectors, cluster_of
 
 from distances import MEASURES
 from algorithms import kmeans, cmeans
@@ -16,7 +16,15 @@ from evaluation import elbow_point, external_metrics, silhouette
 import plots
 
 OUT = os.path.join(HERE, "results")         # результаты не зависят от текущей папки запуска
-KS = list(range(2, 16))                    # проверяемые числа кластеров
+INPUTS = Path(HERE).parents[1] / "lab_02" / "code" / "inputs"
+AI_NAMES = ("deepseek", "qwen", "gigachat", "korolev-ai")
+SECTIONS = {
+    "doc_wordforms": "word_forms",
+    "doc_lemmas": "lemmas",
+    "word_ngrams": "ngrams",
+    "word_dependencies": "dependencies",
+}
+KS = list(range(2, 11))                    # проверяемые числа кластеров
 K_TRUE = 7                                 # настоящее число тем
 
 
@@ -24,16 +32,36 @@ def save_csv(df, path, index=False):
     df.to_csv(path, sep=";", decimal=",", encoding="utf-8-sig", float_format="%.6g", index=index)
 
 
+def load_documents(input_dir, model, section):
+    root = Path(input_dir) / model / "results"
+    records = {
+        f"{path.parent.name}/{path.name}": json.loads(path.read_text(encoding="utf-8"))[section]["vector"]
+        for path in sorted(root.glob("*/*.json")) if path.parent.name != path.stem
+    }
+    if not records:
+        raise ValueError(f"В {root} нет векторов документов")
+    features = sorted({term for row in records.values() for term in row})
+    columns = {term: j for j, term in enumerate(features)}
+    matrix = np.zeros((len(records), len(features)))
+    for row, vector in zip(matrix, records.values(), strict=True):
+        for term, value in vector.items():
+            row[columns[term]] = value
+    return list(records), matrix
+
+
 def run_experiment():
+    parser = argparse.ArgumentParser(description="Кластеризация документов черепашьего корпуса")
+    parser.add_argument("--input", default=INPUTS, help="Каталог с входными векторами ЛР2")
+    args = parser.parse_args()
     summary_data = []
 
     for ai_name in AI_NAMES:
-        for vec_type in VECTOR_TYPES:
+        for vec_type, section in SECTIONS.items():
             print(f"Processing {ai_name} | {vec_type}...", flush=True)
-            doc_names, features, X = load_doc_vectors(ai_name, vec_type)
+            doc_names, X = load_documents(args.input, ai_name, section)
 
             # Создаем истинные метки (числа 0..6)
-            raw_themes = [cluster_of(name) for name in doc_names]
+            raw_themes = [name.split("/", 1)[0] for name in doc_names]
             unique_themes = sorted(set(raw_themes))
             theme_map = {t: i for i, t in enumerate(unique_themes)}
             true_labels = np.array([theme_map[t] for t in raw_themes])
@@ -95,11 +123,12 @@ def run_experiment():
                 ax.set_title(f"Метод локтя: {'k-средних' if alg == 'kmeans' else 'c-средних'}\n{ai_name} / {vec_type}")
                 for measure, kind in MEASURES.items():
                     col = f"{alg}_{measure}"
-                    y_vals = elbow_df[col].values / elbow_df[col].iloc[0]
-                    line, = ax.plot(KS, y_vals, marker="o", label=f"{measure} ({kind}), k={k_opts[col]}")
+                    baseline = elbow_df[col].iloc[0]
+                    y_vals = elbow_df[col].values / baseline if baseline else elbow_df[col].values
+                    ax.plot(KS, y_vals, marker="o", label=f"{kind}, k={k_opts[col]}")
                     ax.plot(k_opts[col], y_vals[KS.index(k_opts[col])], "x", color="red", markersize=12, mew=2)
                 ax.set_xlabel("число кластеров k")
-                ax.set_ylabel("inertia / inertia(k=2)")
+                ax.set_ylabel("Критерий относительно значения при k = 2")
                 ax.grid(alpha=0.3)
                 ax.legend()
             fig.tight_layout()

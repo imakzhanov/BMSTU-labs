@@ -1,9 +1,8 @@
 """
 Лабораторная 3: уменьшение пространства признаков векторов документов и кластеров.
 
-Исходные векторы — те же, что в лабе 2 (lab_02/code: загрузка выхлопа лабы 1 всех
-четырёх нейросетей, центроиды кластеров, 18 статистических характеристик). Модули
-vectors.py и characteristics.py берутся из lab_02 без копирования.
+Исходные частотные векторы документов и тематических кластеров берутся
+из входных файлов ЛР2. Статистики рассчитываются для каждого пространства.
 
 Для каждой из 4 нейросетей и каждого из 4 типов векторов:
   1. загружаются векторы 50 документов и строятся векторы 7 кластеров (лаба 2);
@@ -22,16 +21,15 @@ vectors.py и characteristics.py берутся из lab_02 без копиро�
 """
 
 import os
-import sys
+import argparse
 
 import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "lab_02", "code"))   # vectors.py, characteristics.py из лабы 2
-
-from vectors import AI_NAMES, VECTOR_TYPES, load_doc_vectors, build_cluster_vectors, cluster_of  # noqa: E402
+from vectors import AI_NAMES, INPUTS, VECTOR_TYPES, load_vectors, cluster_of  # noqa: E402
 from characteristics import describe, gini, shannon_entropy  # noqa: E402
+from sklearn.preprocessing import normalize
 
 import plots  # noqa: E402
 import reduction  # noqa: E402
@@ -74,13 +72,13 @@ def stats_table(names, M) -> pd.DataFrame:
     return pd.DataFrame.from_dict({n: describe_vector(v) for n, v in zip(names, M)}, orient="index")
 
 
-def process(ai_name: str, vector_type: str):
+def process(ai_name: str, vector_type: str, input_dir):
     """-> (строки показателей качества, строки средних характеристик) для сводных таблиц и графиков."""
     out_dir = os.path.join(OUT, ai_name, vector_type)
     tag = f"{ai_name} / {vector_type}"
 
-    doc_names, features, X = load_doc_vectors(ai_name, vector_type)
-    cluster_names, C = build_cluster_vectors(doc_names, X)
+    doc_names, features, X, cluster_names, C = load_vectors(ai_name, vector_type, input_dir)
+    X, C = normalize(X), normalize(C)
     labels = [cluster_of(n) for n in doc_names]
     y = np.array([cluster_names.index(c) for c in labels])
     features = np.asarray(features)
@@ -95,10 +93,12 @@ def process(ai_name: str, vector_type: str):
          os.path.join(out_dir, "pca_explained_variance.csv"))
     # интерпретация: термины с наибольшими по модулю нагрузками каждой компоненты
     top_rows = {}
+    control_chars = str.maketrans({"\n": r"\n", "\r": r"\r", "\t": r"\t"})
+    display_features = [name.translate(control_chars) for name in features]
     for i, comp in enumerate(pca.components_):
         order = np.argsort(comp)
-        plus = [f"{features[j]} ({comp[j]:+.3f})" for j in order[::-1][:8]]
-        minus = [f"{features[j]} ({comp[j]:+.3f})" for j in order[:8]]
+        plus = [f"{display_features[j]} ({comp[j]:+.3f})" for j in order[::-1][:8]]
+        minus = [f"{display_features[j]} ({comp[j]:+.3f})" for j in order[:8]]
         top_rows[pc_names[i]] = {"положительные_нагрузки": ", ".join(plus), "отрицательные_нагрузки": ", ".join(minus)}
     save(pd.DataFrame.from_dict(top_rows, orient="index"), os.path.join(out_dir, "pca_top_terms.csv"))
 
@@ -146,6 +146,7 @@ def process(ai_name: str, vector_type: str):
     rows = []
     for m, M in docs.items():
         q = reduction.quality(X, M, y)
+        q.update(reduction.relative_distances(M, y))
         q["knn_acc_cv"] = reduction.heldout_knn_accuracy(X, y, transforms[m])
         q["доля_дисперсии"] = float(pca.explained_variance_ratio_.sum()) if m == "pca" else np.nan
         rows.append({"нейросеть": ai_name, "тип_векторов": vector_type, "метод": m,
@@ -171,12 +172,15 @@ def process(ai_name: str, vector_type: str):
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", default=INPUTS, help="Каталог с входными векторами ЛР2")
+    args = parser.parse_args()
     os.makedirs(OUT, exist_ok=True)
     all_rows, all_chars = [], []
     for ai_name in AI_NAMES:
         for vector_type in VECTOR_TYPES:
             print(f"{ai_name} / {vector_type} ...", flush=True)
-            rows, char_rows = process(ai_name, vector_type)
+            rows, char_rows = process(ai_name, vector_type, args.input)
             all_rows += rows
             all_chars += char_rows
 

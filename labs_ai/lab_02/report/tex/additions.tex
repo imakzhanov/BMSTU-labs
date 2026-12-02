@@ -11,8 +11,7 @@
 \clearpage
 \reportappendix{ПРИЛОЖЕНИЕ Б} {Контрольный пример}
 
-В таблицах~\ref{tab:example} и~\ref{tab:percentiles} приведены характеристики вектора словоформ документа «анамнез\_01.docx», полученного реализацией DeepSeek.
-Значения взяты из выходного файла статистики по этому документу.
+В таблицах~\ref{tab:example} и~\ref{tab:percentiles} сопоставлены словоформы документа «анамнез\_01.docx» и вектор всей темы «Анамнез», полученные реализацией «DeepSeek» (Дипсик). Для кластера обе корреляции усреднены по парам документов.
 \begingroup
 \renewcommand{\thetable}{Б.\arabic{table}}
 \renewcommand{\theHtable}{appendix.B.\arabic{table}}
@@ -21,9 +20,9 @@
   \caption{Статистические характеристики контрольного вектора}
   \label{tab:example}
   \small
-  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
     \toprule
-    Показатель & Значение \\
+    Показатель & Документ & Кластер \\
     \midrule
     \LabTwoExampleRows
     \bottomrule

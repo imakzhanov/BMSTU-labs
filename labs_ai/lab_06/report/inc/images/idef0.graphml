@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:y="http://www.yworks.com/xml/graphml">
+  <key id="d0" for="node" yfiles.type="nodegraphics" />
+  <key id="d1" for="edge" yfiles.type="edgegraphics" />
+  <graph id="G" edgedefault="directed">
+    <node id="A0">
+      <data key="d0">
+        <y:ShapeNode>
+          <y:Geometry x="215" y="92" width="245" height="65" />
+          <y:Fill color="#E8EFF5" transparent="false" />
+          <y:BorderStyle color="#202B36" type="line" width="1" />
+          <y:NodeLabel alignment="center" fontFamily="SansSerif" fontSize="14" modelName="internal" modelPosition="c">Обнаружить стулья
+и эллипсы</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="in">
+      <data key="d0">
+        <y:ShapeNode>
+          <y:Geometry x="4" y="96" width="157" height="56" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#202B36" type="line" width="0" />
+          <y:NodeLabel alignment="center" fontFamily="SansSerif" fontSize="12" modelName="internal" modelPosition="c">Изображения и
+эталонные рамки</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="out">
+      <data key="d0">
+        <y:ShapeNode>
+          <y:Geometry x="512" y="96" width="166" height="56" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#202B36" type="line" width="0" />
+          <y:NodeLabel alignment="center" fontFamily="SansSerif" fontSize="12" modelName="internal" modelPosition="c">Рамки и показатели
+обнаружения</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="control">
+      <data key="d0">
+        <y:ShapeNode>
+          <y:Geometry x="200" y="2" width="275" height="52" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#202B36" type="line" width="0" />
+          <y:NodeLabel alignment="center" fontFamily="SansSerif" fontSize="14" modelName="internal" modelPosition="c">Порог оценки,
+порог пересечения</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="means">
+      <data key="d0">
+        <y:ShapeNode>
+          <y:Geometry x="200" y="192" width="275" height="52" />
+          <y:Fill color="#FFFFFF" transparent="false" />
+          <y:BorderStyle color="#202B36" type="line" width="0" />
+          <y:NodeLabel alignment="center" fontFamily="SansSerif" fontSize="14" modelName="internal" modelPosition="c">Три предобученные
+сети и анализ контуров</y:NodeLabel>
+          <y:Shape type="rectangle" />
+        </y:ShapeNode>
+      </data>
+    </node>
+    <edge id="e0" source="in" target="A0">
+      <data key="d1">
+        <y:PolyLineEdge>
+          <y:Path sx="78.5" sy="0.0" tx="-122.5" ty="-0.5" />
+          <y:LineStyle color="#202B36" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="A0" target="out">
+      <data key="d1">
+        <y:PolyLineEdge>
+          <y:Path sx="122.5" sy="-0.5" tx="-83.0" ty="0.0" />
+          <y:LineStyle color="#202B36" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="control" target="A0">
+      <data key="d1">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="26.0" tx="0.0" ty="-32.5" />
+          <y:LineStyle color="#202B36" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="means" target="A0">
+      <data key="d1">
+        <y:PolyLineEdge>
+          <y:Path sx="0.0" sy="-26.0" tx="0.0" ty="32.5" />
+          <y:LineStyle color="#202B36" type="line" width="1" />
+          <y:Arrows source="none" target="standard" />
+          <y:BendStyle smoothed="false" />
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+</graphml>

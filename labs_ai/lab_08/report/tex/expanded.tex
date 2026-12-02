@@ -1,0 +1,44 @@
+\section{Графики и интерпретация}
+
+Кривые сходимости показывают медиану лучшей обучающей ошибки и межквартильный интервал по пяти повторениям. Остатки рассчитываются как разность приближения и исходной функции на отдельных тестовых узлах. Согласованный знак остатка в части интервала указывает на систематическое отклонение.
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-1} показаны приближения тригонометрической функции и ход оптимизации.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{approximation_f.png}
+  \caption{Приближение тригонометрической функции и сходимость}
+  \label{fig:experiment-1}
+\end{figure}
+
+\Needspace{.36\textheight}
+Рисунок~\ref{fig:experiment-2} содержит такой же контроль для квадратичной функции.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{approximation_g.png}
+  \caption{Приближение квадратного трёхчлена и сходимость}
+  \label{fig:experiment-2}
+\end{figure}
+
+\Needspace{.36\textheight}
+На рисунке~\ref{fig:experiment-3} представлены ошибки отдельных повторений. Это позволяет оценить разброс, связанный со случайной инициализацией.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{repeat_mse.png}
+  \caption{Разброс тестовой ошибки по повторным запускам}
+  \label{fig:experiment-3}
+\end{figure}
+
+\Needspace{.36\textheight}
+Рисунок~\ref{fig:experiment-4} показывает, на каких частях отрезка ошибка сохраняет один знак.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.95\linewidth,height=.29\textheight,keepaspectratio]{residual.png}
+  \caption{Остатки приближения на тестовых узлах}
+  \label{fig:experiment-4}
+\end{figure}
+

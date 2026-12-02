@@ -154,3 +154,6 @@ https://www.mathnet.ru/links/565e91c2894894b102aa8989c6818918/sjim374.pdf
 — Bat Algorithm (BA);
 — Wolf Pack Search (WPS);
 — Flower Pollination Algorithm (FPA).
+Функции
+
+- f(x) = sin(x)*(sin(x)+cos(x)), x\in [-2\pi; +2\pi], g(x) = x^2 + x -5

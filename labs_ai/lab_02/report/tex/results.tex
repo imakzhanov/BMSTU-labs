@@ -5,6 +5,20 @@
 В каждой записи присутствуют четыре вида признаков.
 В таблице~\ref{tab:doc-median} приведены медианы по 200 записям документов для каждого вида признаков.
 Повторные представления одного текста относятся к разным реализациям.
+Охват каждой реализации приведён в таблице~\ref{tab:coverage}.
+
+\begin{table}[htbp]
+  \caption{Охват расчёта}
+  \label{tab:coverage}
+  \small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+    \toprule
+    Реализация & Документы & Кластеры \\
+    \midrule
+    \LabTwoCoverageRows
+    \bottomrule
+  \end{tabular*}
+\end{table}
 
 \begin{table}[htbp]
   \caption{Медианные характеристики векторов документов}

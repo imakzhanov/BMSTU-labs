@@ -12,3 +12,4 @@ __pycache__/
 /report/*.run.xml
 /report/*.toc
 /report/tex/*.aux
+/report/*.synctex.gz

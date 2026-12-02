@@ -1,0 +1,57 @@
+% Координаты базовых линий и графики сняты с первой страницы report (1).pdf.
+% Размеры в bp отсчитываются от верхнего левого угла листа A4.
+\newcommand{\titleMinistry}{%
+  \put(364.283,-68.829){\makebox[0pt][c]{\bfseries Министерство науки и высшего образования Российской}}%
+  \put(364.283,-90.846){\makebox[0pt][c]{\bfseries Федерации}}%
+}
+
+\newcommand{\titleInstitutionStatus}{%
+  \put(364.283,-112.864){\makebox[0pt][c]{\bfseries Федеральное государственное автономное образовательное}}%
+}
+
+\newcommand{\titleInstitutionName}{%
+  \put(364.283,-134.881){\makebox[0pt][c]{\bfseries учреждение высшего образования}}%
+  \put(364.283,-156.899){\makebox[0pt][c]{\bfseries «Московский государственный технический университет}}%
+  \put(364.283,-178.916){\makebox[0pt][c]{\bfseries имени Н.Э. Баумана}}%
+  \put(364.283,-200.934){\makebox[0pt][c]{\bfseries (национальный исследовательский университет)»}}%
+  \put(364.283,-222.951){\makebox[0pt][c]{\bfseries (МГТУ им. Н.Э. Баумана)}}%
+}
+
+\begin{titlepage}
+  \thispagestyle{empty}
+  \AddToHookNext{shipout/foreground}{%
+    \setlength{\unitlength}{1bp}%
+    \normalfont\fontsize{14.4pt}{22.1pt}\selectfont
+    % Шапка и герб.
+    \put(85.039,-182.952){\includegraphics[width=72.2801bp]{inc/images/title-logo.png}}%
+    \titleMinistry
+    \titleInstitutionStatus
+    \titleInstitutionName
+    \put(85.039,-227.884){\rule{481.89bp}{2.989bp}}%
+    % Факультет и кафедра.
+    \put(85.039,-271.919){ФАКУЛЬТЕТ}%
+    \put(170.299,-271.919){«Информатика и системы управления»}%
+    \put(170.299,-277.342){\rule{238.577bp}{0.574bp}}%
+    \put(85.039,-315.954){КАФЕДРА}%
+    \put(153.887,-315.954){«Программное обеспечение ЭВМ и информационные технологии»}%
+    \put(153.887,-321.348){\rule{405.538bp}{0.574bp}}%
+    % Название работы и дисциплины.
+    \put(325.984,-386.144){\makebox[0pt][c]{\bfseries\fontsize{20pt}{26pt}\selectfont Лабораторная работа № 3}}%
+    \put(325.984,-412.047){\makebox[0pt][c]{\bfseries\fontsize{20pt}{26pt}\selectfont по дисциплине}}%
+    \put(325.984,-437.950){\makebox[0pt][c]{\bfseries\fontsize{20pt}{26pt}\selectfont «Основы систем искусственного интеллекта»}}%
+    % Реквизиты.
+    \put(85.039,-490.081){\textbf{Тема}}%
+    \put(120.188,-490.081){Пространство признаков}%
+    \put(120.188,-495.475){\rule{410.129bp}{0.574bp}}%
+    \put(85.039,-534.116){\textbf{Студент}}%
+    \put(141.707,-534.116){\underline{Макжанов И.\,И.}}%
+    \put(85.039,-578.151){\textbf{Группа}}%
+    \put(135.767,-578.151){ИУ7-36Б}%
+    \put(135.767,-580.654){\rule{55.204bp}{0.574bp}}%
+    \put(85.039,-622.186){\textbf{Преподаватели}}%
+    \put(187.772,-622.186){Строганов Ю.В.}%
+    \put(187.772,-627.580){\rule{96.966bp}{0.574bp}}%
+    \put(325.984,-769.049){\makebox[0pt][c]{2026 г.}}%
+  }%
+  \null
+\end{titlepage}

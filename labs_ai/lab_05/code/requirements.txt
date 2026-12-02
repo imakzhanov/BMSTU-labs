@@ -1,0 +1,11 @@
+beautifulsoup4
+matplotlib
+numpy
+odfpy
+pandas
+pymorphy3
+python-docx
+scikit-learn
+sentence-transformers
+torch>=2.6
+chardet

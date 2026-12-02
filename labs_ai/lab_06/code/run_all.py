@@ -1,9 +1,10 @@
 """
 Лабораторная 6 (компьютерное зрение, вариант 4): найти стулья; найти эллипс.
 
-  стулья  — три предобученные нейросети с huggingface.co (detectors.py), точность по количеству;
-  эллипс  — OpenCV без нейросетей (shapes.py), точность по наличию на картинке.
-Эталон — labels.csv (размечено вручную; проверь и при необходимости поправь).
+  стулья — три предобученные нейросети (detectors.py);
+  эллипсы — поиск контуров и подгонка через OpenCV (shapes.py).
+Основная оценка сравнивает рамки с annotations.json. Дополнительная
+сводка по количеству стульев и наличию эллипса использует labels.csv.
 
 Результаты в results/: метрики (CSV), построчные результаты по картинкам, размеченные картинки
 results/annotated/<модель>/ и results/annotated/ellipse/, график metrics.png.
@@ -12,8 +13,10 @@ results/annotated/<модель>/ и results/annotated/ellipse/, график me
 """
 
 import argparse
+import json
 import os
 from pathlib import Path
+from time import perf_counter
 
 import cv2 as cv
 import numpy as np
@@ -62,8 +65,11 @@ def load_images(labels, data_dir):
 
 def run_ellipses(images, labels):
     rows, tp, all_ell = [], [0, 0, 0, 0], {}
+    timings = []
     for r in labels.itertuples():
+        start = perf_counter()
         found = shapes.find_ellipses(images[r.image])
+        timings.append(perf_counter() - start)
         all_ell[r.image] = found
         m = ev.presence_match(len(found), r.ellipse)
         tp = [a + b for a, b in zip(tp, m)]
@@ -74,7 +80,7 @@ def run_ellipses(images, labels):
     p, rc, f = ev.prf(TP, FP, FN)
     summary = {"метод": "OpenCV fitEllipse", "TP": TP, "FP": FP, "FN": FN, "TN": TN,
                "precision": p, "recall": rc, "F1": f, "accuracy": (TP + TN) / sum(tp)}
-    return pd.DataFrame(rows), summary, all_ell
+    return pd.DataFrame(rows), summary, all_ell, timings
 
 
 def run_chairs(images, labels):
@@ -82,6 +88,7 @@ def run_chairs(images, labels):
     from PIL import Image
 
     det_rows, per_rows, sum_rows = [], [], []
+    timings = {}
     all_dets = {}      # {модель: {картинка: [(score, box)]}} — для общей картинки
     for short, hf_name in detectors.MODELS.items():
         print(f"\n=== {short} ({hf_name})", flush=True)
@@ -90,10 +97,13 @@ def run_chairs(images, labels):
         except (OSError, RuntimeError, ValueError) as error:
             raise RuntimeError(f"Не удалось загрузить обязательную модель {hf_name}") from error
         found_by_img = {}
+        timings[short] = []
         all_dets[short] = found_by_img
         for r in labels.itertuples():
             img = images[r.image]
+            start = perf_counter()
             dets = det.detect(Image.fromarray(cv.cvtColor(img, cv.COLOR_BGR2RGB)))
+            timings[short].append(perf_counter() - start)
             found_by_img[r.image] = dets
             for s, b in dets:
                 det_rows.append({"модель": short, "картинка": r.image, "score": s,
@@ -118,7 +128,7 @@ def run_chairs(images, labels):
             p, rc, f = ev.prf(*tot)
             sum_rows.append({"модель": short, "порог": th, "TP": tot[0], "FP": tot[1], "FN": tot[2],
                              "precision": p, "recall": rc, "F1": f})
-    return pd.DataFrame(det_rows), pd.DataFrame(per_rows), pd.DataFrame(sum_rows), all_dets
+    return pd.DataFrame(det_rows), pd.DataFrame(per_rows), pd.DataFrame(sum_rows), all_dets, timings
 
 
 MODEL_COLORS = [(0, 0, 255), (0, 160, 0), (255, 0, 0), (0, 160, 255)]   # BGR: красный, зелёный, синий, оранжевый
@@ -171,21 +181,62 @@ def plot_metrics(chairs, ell):
     plt.close(fig)
 
 
+def object_predictions(images, all_dets, all_ell):
+    ellipses = {
+        name: [(1.0, shapes.bounding_box(ellipse, image.shape)) for ellipse in all_ell[name]]
+        for name, image in images.items()
+    }
+    methods = [(name, "chair", result) for name, result in all_dets.items()]
+    methods.append(("OpenCV fitEllipse", "ellipse", ellipses))
+    return methods
+
+
+def evaluate_boxes(predictions, annotations):
+    """Объектная оценка по эталонным рамкам на исходных изображениях."""
+    rows = []
+    for method, kind, predicted in predictions:
+        flags = []
+        total = 0
+        for name, detections in predicted.items():
+            truth = annotations[Path(name).stem][kind]
+            flags.extend(ev.matches(detections, truth))
+            total += len(truth)
+        ap = ev.average_precision(flags, total) if kind == "chair" else None
+        for threshold in THRESHOLDS if kind == "chair" else (None,):
+            selected = [ok for score, ok in flags if threshold is None or score >= threshold]
+            tp = sum(selected)
+            fp, fn = len(selected) - tp, total - tp
+            precision, recall, f1 = ev.prf(tp, fp, fn)
+            rows.append(dict(method=method, kind=kind, threshold=threshold, TP=tp, FP=fp, FN=fn,
+                             precision=precision, recall=recall, F1=f1, AP=ap))
+    return pd.DataFrame(rows)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Детекция стульев и эллипсов")
-    parser.add_argument("images", nargs="?", type=Path, default=Path(os.environ.get("CV_IMAGES", Path(HERE) / "data")),
-                        help="Папка с оригиналами изображений из labels.csv")
+    default_images = Path(HERE).parents[1] / "sources" / "КомпЗрение" / "КомпЗрение"
+    parser.add_argument("images", nargs="?", type=Path, default=Path(os.environ.get("CV_IMAGES", default_images)),
+                        help="Папка с оригиналами изображений, перечисленных в разметке")
     args = parser.parse_args()
     labels = pd.read_csv(os.path.join(HERE, "labels.csv"), sep=";", encoding="utf-8-sig")
+    annotations = json.loads((Path(HERE) / "annotations.json").read_text(encoding="utf-8"))
     try:
         images = load_images(labels, args.images)
+        if {Path(name).stem for name in images} != set(annotations):
+            raise ValueError("Наборы изображений в labels.csv и annotations.json различаются")
+        for name, image in images.items():
+            height, width = image.shape[:2]
+            for boxes in annotations[Path(name).stem].values():
+                if any(not (0 <= x1 < x2 <= width and 0 <= y1 < y2 <= height)
+                       for x1, y1, x2, y2 in boxes):
+                    raise ValueError(f"{name}: эталонная рамка выходит за границы изображения")
     except (FileNotFoundError, ValueError) as error:
         parser.error(str(error))
     os.makedirs(OUT, exist_ok=True)
     print(f"Картинок: {len(images)} из {args.images}")
 
     # 1. стулья — нейросети
-    det, per, chairs, all_dets = run_chairs(images, labels)
+    det, per, chairs, all_dets, timings = run_chairs(images, labels)
     if len(chairs):
         save(det, "chairs_detections.csv")
         save(per, "chairs_per_image.csv")
@@ -194,12 +245,25 @@ def main():
         print(chairs.round(3).to_string(index=False))
 
     # 2. эллипс — OpenCV
-    per_ell, ell, all_ell = run_ellipses(images, labels)
+    per_ell, ell, all_ell, ellipse_timings = run_ellipses(images, labels)
     save(per_ell, "ellipse_per_image.csv")
     save(pd.DataFrame([ell]), "ellipse_metrics.csv")
     print("\nЭллипс (OpenCV):", {k: (round(v, 3) if isinstance(v, float) else v) for k, v in ell.items()})
 
     draw_combined(images, all_dets, all_ell)
+    predictions = object_predictions(images, all_dets, all_ell)
+    save(evaluate_boxes(predictions, annotations), "object_metrics.csv")
+    object_rows = [
+        {"method": method, "kind": kind, "image": image, "score": score,
+         "x1": box[0], "y1": box[1], "x2": box[2], "y2": box[3]}
+        for method, kind, records in predictions for image, candidates in records.items()
+        for score, box in candidates
+    ]
+    save(pd.DataFrame(object_rows, columns=("method", "kind", "image", "score", "x1", "y1", "x2", "y2")),
+         "object_detections.csv")
+    timings["OpenCV fitEllipse"] = ellipse_timings
+    save(pd.DataFrame([{"method": method, "mean_seconds": np.mean(times), "median_seconds": np.median(times)}
+                       for method, times in timings.items()]), "runtime.csv")
     if len(chairs):
         plot_metrics(chairs, ell)
     print(f"\nГотово. Результаты — в папке {OUT}")

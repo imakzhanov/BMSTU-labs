@@ -9,39 +9,29 @@
 """
 
 import importlib.util
+import json
 import os
-import sys
+from collections import Counter
 from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
+from sklearn.feature_extraction.text import TfidfTransformer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-sys.path.insert(0, os.path.join(ROOT, "lab_02", "code"))
-
-from vectors import AI_NAMES, DOCUMENT_TFIDF_TYPES, LAB01_DATA, load_doc_vectors  # noqa: E402
-
-sys.path.insert(0, str(LAB01_DATA))
-
 GENERATED_DIR = os.path.join(HERE, "generated")
 BGE = "bge-m3"
 
-# (модуль, функция) векторизации в лабе 1 у каждой нейросети — имена разные, т.к. писали разные ИИ
-BUILDERS = {
-    "deepseek":   {"doc_wordforms": ("doc_wordforms", "build_doc_wordforms"),
-                   "doc_lemmas":   ("doc_lemmas", "build_doc_lemmas")},
-    "qwen":       {"doc_wordforms": ("doc_wordforms", "build"),
-                   "doc_lemmas":   ("doc_lemmas", "build")},
-    "gigachat":   {"doc_wordforms": ("doc_wordforms", "vectorize_doc_wordforms"),
-                   "doc_lemmas":   ("doc_lemmas", "vectorize_doc_lemmas")},
-    "korolev-ai": {"doc_wordforms": ("doc_wordforms", "get_wordforms_vectors"),
-                   "doc_lemmas":   ("doc_lemmas", "get_lemmas_vectors")},
-}
+AI_NAMES = ("deepseek", "qwen", "gigachat", "korolev-ai")
+SECTIONS = {"doc_wordforms": "word_forms", "doc_lemmas": "lemmas"}
+INPUTS = Path(ROOT) / "lab_02" / "code" / "inputs"
+TOKENIZER_MODULES = {"deepseek": "common", "qwen": "common", "gigachat": "lab_core", "korolev-ai": "utils"}
 
 
 def feature_sets() -> list:
     """Имена 9 наборов: 'deepseek/doc_wordforms', ..., 'bge-m3'."""
-    return [f"{ai}/{vt}" for ai in AI_NAMES for vt in DOCUMENT_TFIDF_TYPES] + [BGE]
+    return [f"{ai}/{vt}" for ai in AI_NAMES for vt in SECTIONS] + [BGE]
 
 
 def read_generated() -> dict:
@@ -66,30 +56,72 @@ def read_generated() -> dict:
     return texts
 
 
-def to_matrix(raw, names, reference):
-    features = sorted({term for name in reference for term in raw.get(name, {})})
-    index = {t: j for j, t in enumerate(features)}
-    X = np.zeros((len(names), len(features)))
-    for i, n in enumerate(names):
-        for term, weight in raw.get(n, {}).items():
-            if term in index:
-                X[i, index[term]] = weight
-    return X
-
-
 @lru_cache(maxsize=None)
-def _load_module(ai: str, module: str):
-    path = LAB01_DATA / ai / f"{module}.py"
+def _tokenizer(ai):
+    module = TOKENIZER_MODULES[ai]
+    path = Path(ROOT) / "lab_01" / "code" / ai / f"{module}.py"
     spec = importlib.util.spec_from_file_location(f"lab01_{ai.replace('-', '_')}_{module}", path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
 
 
-def vectorize(ai: str, vector_type: str, texts: dict, reference) -> dict:
-    """Применяем выбранный векторизатор ЛР1 со словарём обучающей части."""
-    module, func = BUILDERS[ai][vector_type]
-    return getattr(_load_module(ai, module), func)(texts, reference=reference)
+def tokens(ai, kind, text):
+    mod = _tokenizer(ai)
+    lemmas = kind == "doc_lemmas"
+    if ai == "deepseek":
+        return mod.tokenize_lemmas(text) if lemmas else mod.tokenize_wordforms(text)
+    words = mod.tokenize(text)
+    if ai == "qwen":
+        return mod.lemmatize_tokens(words) if lemmas else [word.lower() for word in words]
+    words = mod.lemmatize(words) if lemmas else words
+    if ai == "korolev-ai":
+        return mod.re.findall(r"(?u)\b\w\w+\b", " ".join(words).lower())
+    return words
+
+
+@lru_cache(maxsize=None)
+def frequency_rows(ai, kind):
+    results = INPUTS / ai / "results"
+    rows = {}
+    for path in sorted(results.glob("*/*.json")):
+        if path.stem != path.parent.name:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            rows[f"{path.parent.name}/{path.name}"] = data[SECTIONS[kind]]["vector"]
+    if not rows:
+        raise ValueError(f"В {results} нет векторов документов")
+    return rows
+
+
+def weights(ai, kind, train_texts, new_texts):
+    saved = frequency_rows(ai, kind)
+    names = sorted(train_texts) + sorted(new_texts)
+    rows = []
+    for name in names:
+        key = str(Path(name).with_suffix(".json")).replace("\\", "/")
+        if name in new_texts and key not in saved:
+            rows.append(Counter(tokens(ai, kind, new_texts[name])))
+        else:
+            rows.append(saved[key])
+
+    n = len(train_texts)
+    vocabulary = sorted({term for row in rows[:n] for term in row})
+    columns = {term: j for j, term in enumerate(vocabulary)}
+    matrix = np.zeros((len(rows), len(vocabulary)))
+    for output, counts in zip(matrix, rows, strict=True):
+        for term, value in counts.items():
+            if term in columns:
+                output[columns[term]] = value
+    if ai == "korolev-ai":
+        transformer = TfidfTransformer().fit(matrix[:n])
+        return transformer.transform(matrix).toarray()
+
+    frequency = np.count_nonzero(matrix[:n], axis=0)
+    if ai == "deepseek":
+        return matrix * (n / frequency)
+    size = np.maximum(1, [sum(row.values()) for row in rows])
+    idf = np.log(n / frequency) if ai == "qwen" else 1 + np.log((n + 1) / (frequency + 1))
+    return (matrix / size[:, None]) * idf
 
 
 def train_set(name: str, train_texts: dict, embed=None):
@@ -99,8 +131,7 @@ def train_set(name: str, train_texts: dict, embed=None):
         names = sorted(train_texts)
         return names, np.vstack([vecs[n] for n in names])
     ai, vt = name.split("/")
-    names, _, X = load_doc_vectors(ai, vt)
-    return names, X
+    return sorted(train_texts), weights(ai, vt, train_texts, {})
 
 
 def train_test_set(name: str, train_texts: dict, new_texts: dict, embed=None):
@@ -112,6 +143,5 @@ def train_test_set(name: str, train_texts: dict, new_texts: dict, embed=None):
         vecs = embed({**train_texts, **new_texts})
         return tr, np.vstack([vecs[n] for n in tr]), te, np.vstack([vecs[n] for n in te])
     ai, vt = name.split("/")
-    raw = vectorize(ai, vt, {**train_texts, **new_texts}, set(tr))
-    M = to_matrix(raw, tr + te, tr)
+    M = weights(ai, vt, train_texts, new_texts)
     return tr, M[:len(tr)], te, M[len(tr):]

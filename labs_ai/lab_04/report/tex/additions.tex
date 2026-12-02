@@ -1,0 +1,22 @@
+\reportappendix{ПРИЛОЖЕНИЕ А}{Исходный код программы}
+\renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+\lstfile[breakbefore={[},breakafter={,}]{Кластеризация документов и оценка}{lst:code-1}{../code/clustering.py}
+
+\lstfile[breakbefore={[},breakafter={,}]{Жёсткое и нечёткое разбиения}{lst:code-2}{../code/algorithms.py}
+
+\lstfile[breakbefore={[},breakafter={,}]{Меры близости}{lst:code-3}{../code/distances.py}
+
+\lstfile[breakbefore={[},breakafter={,}]{Локоть и показатели оценки}{lst:code-4}{../code/evaluation.py}
+
+\clearpage
+\reportappendix{ПРИЛОЖЕНИЕ Б}{Запросы к Королёв-ИИ}
+\renewcommand{\thelstlisting}{Б.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+В приложении приведены оба запроса к Королёв-ИИ из архивного примера. Первый задаёт требования к кластеризации, второй уточняет способ проверки. В архиве сохранены запросы и итоговый скрипт. Тексты ответов модели в материалах отсутствуют.
+
+\lstfile{Постановка задачи}{lst:prompt-task}{inc/listings/prompt_task.txt}
+
+\lstfile{Уточнение проверки}{lst:prompt-check}{inc/listings/prompt_check.txt}

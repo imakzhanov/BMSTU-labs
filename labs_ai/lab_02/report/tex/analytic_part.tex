@@ -23,7 +23,7 @@
 
 Стандартное отклонение равно корню из дисперсии~\cite{nistscale,pystats,npstats}.
 Дисперсия измеряет средний квадрат отклонения от \(\bar x\).
-Если интересует весь набор частот, квадрат отклонений усредняется с делителем \(n\)~\cite{nistscale,pystats,npstd}.
+Если интересует весь набор частот, квадрат отклонений усредняется с делителем \(n\)~\cite{nistscale,pystats,npstats}.
 \begin{align}
   \sigma &= \sqrt{D},\\
   D &= \frac{1}{n}\sum_{i=1}^{n}(x_i-\bar{x})^2 .
@@ -42,11 +42,11 @@
 
 Центральный момент порядка \(k\)~--- среднее отклонений \(x_i-\bar x\), возведённых в степень \(k\).
 Третий центральный момент позволяет оценить асимметрию.
-Моментный коэффициент Фишера и Пирсона нормирует его по масштабу разброса~\cite{nistshape,scskew,matskew}.
+Моментный коэффициент Фишера и Пирсона нормирует его по масштабу разброса~\cite{nistshape,scstats,matskew}.
 \begin{equation}
   g_1=\frac{1}{n\sigma^3}\sum_{i=1}^{n}(x_i-\bar{x})^3.
 \end{equation}
-Эксцесс равен нормированному четвёртому центральному моменту за вычетом трёх~\cite{nistshape,sckurt,matkurt}.
+Эксцесс равен нормированному четвёртому центральному моменту за вычетом трёх~\cite{nistshape,scstats,matkurt}.
 \begin{equation}
   g_2=\frac{1}{n\sigma^4}\sum_{i=1}^{n}(x_i-\bar{x})^4-3.
 \end{equation}
@@ -56,7 +56,8 @@
   \mathrm{CV}=\frac{\sigma}{\bar{x}}.
 \end{equation}
 Квантили определяются линейной интерполяцией между соседними частотами.
-Такой способ соответствует седьмому типу в классификации Хайндмана и Фана~\cite{npquant,rquant,hyfan}.
+Используется тип 7 из классификации Хайндмана и Фана~\cite{hyfan}.
+Этот способ также приведён в документации средств обработки данных~\cite{npquant,rquant}.
 Пусть \(h=1+(n-1)p\), \(i=\lfloor h\rfloor\) и \(j=\lceil h\rceil\).
 \begin{equation}
   Q_p=x_{(i)}+(h-i)\bigl(x_{(j)}-x_{(i)}\bigr),\qquad 0\leq p\leq 1 .
@@ -68,7 +69,7 @@
   G=\frac{2\sum_{i=1}^{n}i\,x_{(i)}}{n\sum_{i=1}^{n}x_i}-\frac{n+1}{n}.
 \end{equation}
 Для энтропии Шеннона частоты нормируются на их сумму, а логарифм берётся по основанию два.
-Результат измеряется в битах~\cite[\foreignlanguage{russian}{разд.~6}]{shannon}~\cite{scentropy,rentropy}.
+Результат измеряется в битах~\cite[\foreignlanguage{russian}{разд.~6}]{shannon}~\cite{scstats,rentropy}.
 \begin{equation}
   H=-\sum_{i=1}^{n}p_i\log_2p_i,\qquad p_i=\frac{x_i}{\sum_{j=1}^{n}x_j}.
 \end{equation}
@@ -86,7 +87,7 @@
 \end{align}
 
 Коэффициент Пирсона измеряет линейную связь между векторами \(a\) и \(b\), выровненными на общем словаре.
-В формулах \(\bar a\) и \(\bar b\)~--- средние координат соответствующих векторов~\cite{scpearson,npstats,rcor}.
+В формулах \(\bar a\) и \(\bar b\)~--- средние координат соответствующих векторов~\cite{scstats,npstats,rcor}.
 \begin{equation}
   r(a,b)
    =\frac{\sum_{j=1}^{V}(a_j-\bar a)(b_j-\bar b)}
@@ -94,7 +95,7 @@
 \end{equation}
 Коэффициент Спирмена равен коэффициенту Пирсона, рассчитанному по рангам.
 Ранг~--- позиция значения после сортировки.
-При совпадении частот, в том числе нулевых, соответствующим координатам присваивается средний ранг этих позиций~\cite{nistrank,scspearman,rcor}.
+При совпадении частот, в том числе нулевых, соответствующим координатам присваивается средний ранг этих позиций~\cite{nistrank,scstats,rcor}.
 \begin{equation}
   r_s(a,b)=r\bigl(\operatorname{rank}(a),\operatorname{rank}(b)\bigr).
 \end{equation}

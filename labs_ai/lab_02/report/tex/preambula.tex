@@ -7,7 +7,7 @@
 \documentclass{../.vendor/bmstu/bmstu}
 
 \microtypesetup{protrusion=false}
-\geometry{top=21mm,bottom=22mm,includefoot,footskip=14pt}
+\geometry{top=21mm,bottom=26.92mm,footskip=39pt}
 
 \usepackage[T2A, T2B, T2C, LGR, T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -43,9 +43,10 @@
 
 \setlist{nosep}
 
-\newcommand{\ssr}[1]{\begin{center}
-		\LARGE\bfseries{#1}
-	\end{center} \addcontentsline{toc}{chapter}{#1}  }
+\newcommand{\ssr}[1]{%
+  \par\phantomsection\addcontentsline{toc}{chapter}{#1}%
+  \begin{center}\LARGE\bfseries #1\end{center}%
+}
 
 \newcommand{\reportappendix}[2]{%
   \par\phantomsection\addcontentsline{toc}{chapter}{#1}%
