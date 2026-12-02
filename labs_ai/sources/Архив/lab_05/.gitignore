@@ -1,0 +1,31 @@
+# Локальная среда и служебные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+*.token
+.venv/
+/.vendor/
+.vscode/
+.claude/
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.synctex.gz
+missfont.log
+
+# Вместо дубликатов используем полные файлы в results/
+result_sample.json
+
+# Эмбеддинги и матрицы от старой версии скрипта
+/code/bge_m3.npz
+/code/cm_*.png

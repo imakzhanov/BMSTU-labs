@@ -1,0 +1,73 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{bge}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Chen J. et al. BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2402.03216
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2402.03216
+      \endverb
+    \endentry
+    \entry{sk}{online}{}{}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{Scikit-learn. Linear Models. Logistic regression}
+      \verb{urlraw}
+      \verb https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+      \endverb
+      \verb{url}
+      \verb https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+      \endverb
+    \endentry
+    \entry{knn}{online}{}{}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labeltitlesource}{title}
+      \field{title}{Scikit-learn. Nearest Neighbors. Nearest Neighbors Classification}
+      \verb{urlraw}
+      \verb https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification
+      \endverb
+      \verb{url}
+      \verb https://scikit-learn.org/stable/modules/neighbors.html#nearest-neighbors-classification
+      \endverb
+    \endentry
+    \entry{tree}{online}{}{}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labeltitlesource}{title}
+      \field{title}{Scikit-learn. Decision Trees. Mathematical formulation}
+      \verb{urlraw}
+      \verb https://scikit-learn.org/stable/modules/tree.html#mathematical-formulation
+      \endverb
+      \verb{url}
+      \verb https://scikit-learn.org/stable/modules/tree.html#mathematical-formulation
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

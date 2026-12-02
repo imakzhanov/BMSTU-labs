@@ -1,0 +1,58 @@
+\input{tex/preambula}
+\usepackage[most]{tcolorbox}
+\tcbset{lstbox/.style={
+	listing only, breakable, enhanced jigsaw, colback=white, colframe=black,
+	boxrule=0.4pt, toprule at break=0.4pt, bottomrule at break=0.4pt, arc=0pt, left=1.5mm, right=1.5mm, top=1mm, bottom=1mm,
+	boxsep=0pt, before skip=0pt, after skip=2pt,
+	colbacktitle=white, coltitle=black, fonttitle=\small,
+	halign title=right, titlerule=0.4pt,
+	overlay first={\draw[line width=0.4pt] (frame.south west)--(frame.south east);},
+	overlay middle={\draw[line width=0.4pt] (frame.south west)--(frame.south east);
+		\draw[line width=0.4pt] (frame.north west)--(frame.north east);},
+	overlay last={\draw[line width=0.4pt] (frame.north west)--(frame.north east);}}}
+% \lstfile[опции listings]{подпись}{метка}{файл}
+\newcommand{\lstfile}[4][]{%
+	\par\medskip
+	\refstepcounter{lstlisting}%
+	\tcbinputlisting{lstbox, listing file={#4},
+		listing options={style=rulst, commentstyle=\upshape, keywordstyle=\upshape, stringstyle=\upshape, columns=fullflexible, basicstyle=\fontsize{10}{12}\selectfont\ttfamily, frame=none, xleftmargin=0pt, xrightmargin=0pt, #1}}%
+	\nopagebreak
+	\noindent\begin{minipage}{\linewidth}\centering
+		Листинг \thelstlisting~--- #2\label{#3}%
+	\end{minipage}\par%
+
+}
+
+
+\defbibenvironment{bibliography}
+  {\list
+     {\printtext[labelnumberwidth]{\printfield{labelprefix}\printfield{labelnumber}}}
+     {\setlength{\labelwidth}{\labelnumberwidth}%
+      \setlength{\labelsep}{\biblabelsep}%
+      \setlength{\leftmargin}{0pt}%
+      \setlength{\itemindent}{\dimexpr\parindent+\labelwidth+\labelsep\relax}%
+      \setlength{\itemsep}{\bibitemsep}%
+      \setlength{\parsep}{\bibparsep}}}
+  {\endlist}
+  {\item}
+
+
+\newcommand{\reporttoc}{%
+    \begingroup
+    \titlespacing{\chapter}{0pt}{-22pt}{10pt}
+    \setcounter{tocdepth}{1}
+    \setlength{\cftbeforechapskip}{3pt}
+    \setlength{\cftsecindent}{\parindent}
+    \maketableofcontents
+    \endgroup
+    \clearpage
+}
+\addbibresource{sources_bmstu.bib}
+\begin{document}
+\input{tex/title}
+\setcounter{page}{2}
+\input{tex/body}
+\clearpage
+\printbibliography[heading=bibintoc,title={СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}]
+\input{tex/additions}
+\end{document}

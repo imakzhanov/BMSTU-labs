@@ -1,0 +1,346 @@
+{
+  "deepseek": {
+    "word_forms": {
+      "n_documents": 50,
+      "n_features_original": 7375,
+      "pca_cumulative_variance": 0.45928466019969966,
+      "original": {
+        "knn_loo_accuracy": 0.42,
+        "silhouette": 0.008661401446103487
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.09004271371640822
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": 0.10267770716849128
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.62,
+        "silhouette": 0.17020612955093384
+      }
+    },
+    "lemmas": {
+      "n_documents": 50,
+      "n_features_original": 4518,
+      "pca_cumulative_variance": 0.5134024043914466,
+      "original": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.06377101910724355
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.86,
+        "silhouette": 0.27871263122782464
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.92,
+        "silhouette": 0.2327704216196602
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": 0.30199989676475525
+      }
+    },
+    "ngrams": {
+      "n_documents": 50,
+      "n_features_original": 6191,
+      "pca_cumulative_variance": 0.48577745663288635,
+      "original": {
+        "knn_loo_accuracy": 0.6,
+        "silhouette": 0.04509251919201484
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.9,
+        "silhouette": 0.26748400101514114
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.88,
+        "silhouette": 0.20123783314089735
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.78,
+        "silhouette": 0.3263307213783264
+      }
+    },
+    "dependencies": {
+      "n_documents": 50,
+      "n_features_original": 14321,
+      "pca_cumulative_variance": 0.36566432262670945,
+      "original": {
+        "knn_loo_accuracy": 0.2,
+        "silhouette": -0.050467728741343997
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": -0.040827161078886176
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.44,
+        "silhouette": -0.26752177797272925
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.94,
+        "silhouette": 0.4268921911716461
+      }
+    }
+  },
+  "gigachat": {
+    "word_forms": {
+      "n_documents": 50,
+      "n_features_original": 7397,
+      "pca_cumulative_variance": 0.45921686710317505,
+      "original": {
+        "knn_loo_accuracy": 0.42,
+        "silhouette": 0.008515462602899048
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.08866507265522083
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": 0.10269791067426765
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.58,
+        "silhouette": 0.17553333938121796
+      }
+    },
+    "lemmas": {
+      "n_documents": 50,
+      "n_features_original": 4518,
+      "pca_cumulative_variance": 0.5134036180476026,
+      "original": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.06378984897108357
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.86,
+        "silhouette": 0.2785886309865929
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.92,
+        "silhouette": 0.23278802485528372
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.78,
+        "silhouette": 0.3371421694755554
+      }
+    },
+    "ngrams": {
+      "n_documents": 50,
+      "n_features_original": 6191,
+      "pca_cumulative_variance": 0.4858005395052882,
+      "original": {
+        "knn_loo_accuracy": 0.6,
+        "silhouette": 0.045102956403446214
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.88,
+        "silhouette": 0.2672258144889612
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.88,
+        "silhouette": 0.20577534931607822
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": 0.2876025438308716
+      }
+    },
+    "dependencies": {
+      "n_documents": 50,
+      "n_features_original": 14948,
+      "pca_cumulative_variance": 0.3707014938921168,
+      "original": {
+        "knn_loo_accuracy": 0.26,
+        "silhouette": -0.0486387427760822
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": -0.15347126501727795
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.6,
+        "silhouette": -0.13572826917034367
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.94,
+        "silhouette": 0.3715513348579407
+      }
+    }
+  },
+  "Korolev_K5": {
+    "word_forms": {
+      "n_documents": 50,
+      "n_features_original": 7390,
+      "pca_cumulative_variance": 0.4589193855084593,
+      "original": {
+        "knn_loo_accuracy": 0.42,
+        "silhouette": 0.008245884633256475
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.08583853489748935
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.82,
+        "silhouette": 0.09552314061704992
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.62,
+        "silhouette": 0.15717190504074097
+      }
+    },
+    "lemmas": {
+      "n_documents": 50,
+      "n_features_original": 4511,
+      "pca_cumulative_variance": 0.5132111252377032,
+      "original": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.06343209426331806
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.86,
+        "silhouette": 0.2794447789479095
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.92,
+        "silhouette": 0.1964740766299277
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.86,
+        "silhouette": 0.335865318775177
+      }
+    },
+    "ngrams": {
+      "n_documents": 50,
+      "n_features_original": 6181,
+      "pca_cumulative_variance": 0.4856719090148279,
+      "original": {
+        "knn_loo_accuracy": 0.6,
+        "silhouette": 0.04465688542156879
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.88,
+        "silhouette": 0.26675006771998966
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.88,
+        "silhouette": 0.20586736680897016
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.68,
+        "silhouette": 0.3148675262928009
+      }
+    },
+    "dependencies": {
+      "n_documents": 50,
+      "n_features_original": 14863,
+      "pca_cumulative_variance": 0.3722564826461682,
+      "original": {
+        "knn_loo_accuracy": 0.28,
+        "silhouette": -0.05068563650850996
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.72,
+        "silhouette": -0.17133061839056868
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.44,
+        "silhouette": -0.2701844409842926
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.94,
+        "silhouette": 0.43530067801475525
+      }
+    }
+  },
+  "Qwen_3.7_Plus": {
+    "word_forms": {
+      "n_documents": 50,
+      "n_features_original": 7397,
+      "pca_cumulative_variance": 0.45921686710317505,
+      "original": {
+        "knn_loo_accuracy": 0.42,
+        "silhouette": 0.008515462602899048
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.08866507265522083
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": 0.10269791067426765
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.58,
+        "silhouette": 0.17553333938121796
+      }
+    },
+    "lemmas": {
+      "n_documents": 50,
+      "n_features_original": 4518,
+      "pca_cumulative_variance": 0.5134036180476026,
+      "original": {
+        "knn_loo_accuracy": 0.66,
+        "silhouette": 0.06378984897108357
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.86,
+        "silhouette": 0.2785886309865929
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.92,
+        "silhouette": 0.23278802485528372
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.78,
+        "silhouette": 0.3371421694755554
+      }
+    },
+    "ngrams": {
+      "n_documents": 50,
+      "n_features_original": 6191,
+      "pca_cumulative_variance": 0.4858005395052882,
+      "original": {
+        "knn_loo_accuracy": 0.6,
+        "silhouette": 0.045102956403446214
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.88,
+        "silhouette": 0.2672258144889612
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.88,
+        "silhouette": 0.20577534931607822
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.8,
+        "silhouette": 0.2876025438308716
+      }
+    },
+    "dependencies": {
+      "n_documents": 50,
+      "n_features_original": 14826,
+      "pca_cumulative_variance": 0.374497528923055,
+      "original": {
+        "knn_loo_accuracy": 0.26,
+        "silhouette": -0.05120556310466509
+      },
+      "pca": {
+        "knn_loo_accuracy": 0.72,
+        "silhouette": -0.17164766624541639
+      },
+      "addel": {
+        "knn_loo_accuracy": 0.46,
+        "silhouette": -0.2717036593793433
+      },
+      "umap": {
+        "knn_loo_accuracy": 0.92,
+        "silhouette": 0.40547993779182434
+      }
+    }
+  }
+}

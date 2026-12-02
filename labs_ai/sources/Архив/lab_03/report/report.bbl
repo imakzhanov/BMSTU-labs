@@ -1,0 +1,73 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{pca}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Scikit-learn. Principal component analysis}
+      \verb{urlraw}
+      \verb https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html
+      \endverb
+      \verb{url}
+      \verb https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html
+      \endverb
+    \endentry
+    \entry{grad}{online}{}{}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{Загоруйко Н. Г. и др. Алгоритм GRAD выбора информативной подсистемы признаков}
+      \verb{urlraw}
+      \verb https://old.math.nsc.ru/~wwwzag/7.GRAD.pdf
+      \endverb
+      \verb{url}
+      \verb https://old.math.nsc.ru/~wwwzag/7.GRAD.pdf
+      \endverb
+    \endentry
+    \entry{umap}{online}{}{}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labeltitlesource}{title}
+      \field{title}{McInnes L., Healy J., Melville J. UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1802.03426
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1802.03426
+      \endverb
+    \endentry
+    \entry{silhouette}{online}{}{}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labeltitlesource}{title}
+      \field{title}{Rousseeuw P. J. Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. 1987. P. 53--65}
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/0377-0427(87)90125-7
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/0377-0427(87)90125-7
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

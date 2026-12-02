@@ -1,0 +1,23 @@
+{
+  "budget": 20000,
+  "population": 40,
+  "repeats": 5,
+  "seed": 0,
+  "degree_f": 12,
+  "degree_g": 2,
+  "train_size": 201,
+  "test_size": 1000,
+  "g_min": -6.283185307179586,
+  "g_max": 6.283185307179586,
+  "bound": 2.0,
+  "limit": 50,
+  "output": "/Users/andrey/Documents/iu7-ai/lab_08/code/results",
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.9.6",
+  "packages": {
+    "mealpy": "3.0.3",
+    "numpy": "1.26.0",
+    "matplotlib": "3.9.4"
+  }
+}

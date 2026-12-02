@@ -1,0 +1,26 @@
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{РЕФЕРАТ}{2}{section*.2}%
+\contentsline {chapter}{ВВЕДЕНИЕ}{4}{section*.4}%
+\contentsline {chapter}{\numberline {1}Аналитическая часть}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Вектор документа по словоформам}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Вектор документа по начальным формам слов}{5}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Слова и неслучайные словосочетания на основе соседства}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Слова и словосочетания на основе синтаксических зависимостей}{7}{section.1.4}%
+\contentsline {chapter}{\numberline {2}Конструкторская часть}{8}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Границы задачи и два вида результата}{8}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Порядок обработки документов и тем}{9}{section.2.2}%
+\contentsline {chapter}{\numberline {3}Технологическая часть}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Общий запрос и устройство скриптов}{11}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Разработка с помощью четырех языковых моделей}{11}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Проверка промежуточных результатов}{13}{section.3.3}%
+\contentsline {chapter}{\numberline {4}Исследовательская часть}{15}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Данные, условия проверки и объем результатов}{15}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Сравнение частот и состава признаков}{16}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Содержательная проверка по исходным текстам}{17}{section.4.3}%
+\contentsline {chapter}{ЗАКЛЮЧЕНИЕ}{19}{section*.12}%
+\contentsline {chapter}{СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}{20}{chapter*.13}%
+\contentsline {chapter}{ПРИЛОЖЕНИЕ А}{21}{section*.14}%
+\contentsline {chapter}{ПРИЛОЖЕНИЕ Б}{40}{section*.15}%
+\contentsline {chapter}{ПРИЛОЖЕНИЕ В}{65}{section*.16}%
+\contentsline {chapter}{ПРИЛОЖЕНИЕ Г}{76}{section*.17}%
+\contentsline {chapter}{ПРИЛОЖЕНИЕ Д}{111}{section*.18}%

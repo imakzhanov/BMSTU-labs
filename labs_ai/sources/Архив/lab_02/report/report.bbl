@@ -1,0 +1,409 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{nistloc}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{NIST/SEMATECH. Справочник по статистическим методам. Раздел 1.3.5.1. Меры положения}
+      \verb{urlraw}
+      \verb https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm
+      \endverb
+      \verb{url}
+      \verb https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm
+      \endverb
+    \endentry
+    \entry{oct}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{GNU Octave. Описательная статистика: среднее, медиана, мода, дисперсия, размах, асимметрия и эксцесс}
+      \verb{urlraw}
+      \verb https://docs.octave.org/latest/Descriptive-Statistics.html
+      \endverb
+      \verb{url}
+      \verb https://docs.octave.org/latest/Descriptive-Statistics.html
+      \endverb
+    \endentry
+    \entry{py}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Python Software Foundation. Модуль статистики: среднее, медиана, мода, дисперсия и отклонение генеральной совокупности}
+      \verb{urlraw}
+      \verb https://docs.python.org/3/library/statistics.html
+      \endverb
+      \verb{url}
+      \verb https://docs.python.org/3/library/statistics.html
+      \endverb
+    \endentry
+    \entry{np}{online}{}{}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labeltitlesource}{title}
+      \field{title}{NumPy. Статистические функции: стандартное отклонение, дисперсия, размах и процентили}
+      \verb{urlraw}
+      \verb https://numpy.org/doc/stable/reference/routines.statistics.html
+      \endverb
+      \verb{url}
+      \verb https://numpy.org/doc/stable/reference/routines.statistics.html
+      \endverb
+    \endentry
+    \entry{nistscale}{online}{}{}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labeltitlesource}{title}
+      \field{title}{NIST/SEMATECH. Справочник по статистическим методам. Раздел 1.3.5.6. Меры разброса}
+      \verb{urlraw}
+      \verb https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm
+      \endverb
+      \verb{url}
+      \verb https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm
+      \endverb
+    \endentry
+    \entry{iqr}{online}{}{}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Межквартильный размах и параметры интерполяции}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.iqr.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.iqr.html
+      \endverb
+    \endentry
+    \entry{riqr}{online}{}{}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labeltitlesource}{title}
+      \field{title}{R Core Team. Межквартильный размах: разность квантилей}
+      \verb{urlraw}
+      \verb https://stat.ethz.ch/R-manual/R-devel/library/stats/html/IQR.html
+      \endverb
+      \verb{url}
+      \verb https://stat.ethz.ch/R-manual/R-devel/library/stats/html/IQR.html
+      \endverb
+    \endentry
+    \entry{shape}{online}{}{}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labeltitlesource}{title}
+      \field{title}{NIST/SEMATECH. Справочник по статистическим методам. Раздел 1.3.5.11. Асимметрия и эксцесс}
+      \verb{urlraw}
+      \verb https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm
+      \endverb
+      \verb{url}
+      \verb https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm
+      \endverb
+    \endentry
+    \entry{skew}{online}{}{}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Коэффициент асимметрии Фишера и Пирсона}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.skew.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.skew.html
+      \endverb
+    \endentry
+    \entry{kurt}{online}{}{}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Эксцесс по Фишеру и варианты нормировки}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kurtosis.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kurtosis.html
+      \endverb
+    \endentry
+    \entry{sparse}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{MathWorks. Число ненулевых элементов и плотность матрицы}
+      \verb{urlraw}
+      \verb https://www.mathworks.com/help/matlab/ref/double.nnz.html
+      \endverb
+      \verb{url}
+      \verb https://www.mathworks.com/help/matlab/ref/double.nnz.html
+      \endverb
+    \endentry
+    \entry{skdensity}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Scikit-learn. Доля ненулевых элементов массива}
+      \verb{urlraw}
+      \verb https://scikit-learn.org/1.2/modules/generated/sklearn.utils.extmath.density.html
+      \endverb
+      \verb{url}
+      \verb https://scikit-learn.org/1.2/modules/generated/sklearn.utils.extmath.density.html
+      \endverb
+    \endentry
+    \entry{spdensity}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Разреженные матрицы: определение параметра плотности}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.random.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.random.html
+      \endverb
+    \endentry
+    \entry{pear}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Коэффициент корреляции Пирсона: определение и формула}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html
+      \endverb
+    \endentry
+    \entry{rcor}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{R Core Team. Линейная и ранговая корреляции}
+      \verb{urlraw}
+      \verb https://stat.ethz.ch/R-manual/R-devel/library/stats/html/cor.html
+      \endverb
+      \verb{url}
+      \verb https://stat.ethz.ch/R-manual/R-devel/library/stats/html/cor.html
+      \endverb
+    \endentry
+    \entry{mcor}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{MathWorks. Линейная и ранговая корреляции. Раздел об алгоритмах расчета}
+      \verb{urlraw}
+      \verb https://www.mathworks.com/help/stats/corr.html
+      \endverb
+      \verb{url}
+      \verb https://www.mathworks.com/help/stats/corr.html
+      \endverb
+    \endentry
+    \entry{spear}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Коэффициент ранговой корреляции Спирмена}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html
+      \endverb
+    \endentry
+    \entry{cv}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Коэффициент вариации и выбор делителя дисперсии}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.variation.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.variation.html
+      \endverb
+    \endentry
+    \entry{cvnist}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{NIST. Коэффициент вариации: определение для генеральной совокупности}
+      \verb{urlraw}
+      \verb https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm
+      \endverb
+      \verb{url}
+      \verb https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm
+      \endverb
+    \endentry
+    \entry{cvwolf}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Weisstein E. W. Коэффициент вариации. Энциклопедия математических определений}
+      \verb{urlraw}
+      \verb https://mathworld.wolfram.com/VariationCoefficient.html
+      \endverb
+      \verb{url}
+      \verb https://mathworld.wolfram.com/VariationCoefficient.html
+      \endverb
+    \endentry
+    \entry{hynd}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Hyndman R. J., Fan Y. Выборочные квантили в статистических пакетах. The American Statistician. 1996. Т. 50. С. 361--365}
+      \verb{urlraw}
+      \verb https://robjhyndman.com/publications/quantiles/
+      \endverb
+      \verb{url}
+      \verb https://robjhyndman.com/publications/quantiles/
+      \endverb
+    \endentry
+    \entry{quant}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{NumPy. Квантили: метод линейной интерполяции}
+      \verb{urlraw}
+      \verb https://numpy.org/doc/stable/reference/generated/numpy.quantile.html
+      \endverb
+      \verb{url}
+      \verb https://numpy.org/doc/stable/reference/generated/numpy.quantile.html
+      \endverb
+    \endentry
+    \entry{rquant}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{R Core Team. Выборочные квантили. Определение типа 7}
+      \verb{urlraw}
+      \verb https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html
+      \endverb
+      \verb{url}
+      \verb https://stat.ethz.ch/R-manual/R-devel/library/stats/html/quantile.html
+      \endverb
+    \endentry
+    \entry{gineq}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Zeileis A. Пакет ineq. Реализация коэффициента Джини для упорядоченных значений}
+      \verb{urlraw}
+      \verb https://rdrr.io/cran/ineq/src/R/ineq.R
+      \endverb
+      \verb{url}
+      \verb https://rdrr.io/cran/ineq/src/R/ineq.R
+      \endverb
+    \endentry
+    \entry{ginipy}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{PySAL. Коэффициент Джини и пространственное неравенство. Раздел о классическом коэффициенте}
+      \verb{urlraw}
+      \verb https://pysal.org/inequality/user-guide/measure/gini.html
+      \endverb
+      \verb{url}
+      \verb https://pysal.org/inequality/user-guide/measure/gini.html
+      \endverb
+    \endentry
+    \entry{giniw}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Weisstein E. W. Коэффициент Джини. Энциклопедия математических определений}
+      \verb{urlraw}
+      \verb https://mathworld.wolfram.com/GiniCoefficient.html
+      \endverb
+      \verb{url}
+      \verb https://mathworld.wolfram.com/GiniCoefficient.html
+      \endverb
+    \endentry
+    \entry{uniq}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{NumPy. Выделение различных элементов массива}
+      \verb{urlraw}
+      \verb https://numpy.org/doc/stable/reference/generated/numpy.unique.html
+      \endverb
+      \verb{url}
+      \verb https://numpy.org/doc/stable/reference/generated/numpy.unique.html
+      \endverb
+    \endentry
+    \entry{set}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Python Software Foundation. Встроенные типы. Множества и число элементов множества}
+      \verb{urlraw}
+      \verb https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset
+      \endverb
+      \verb{url}
+      \verb https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset
+      \endverb
+    \endentry
+    \entry{distinct}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{PostgreSQL Global Development Group. Агрегатные выражения. Подсчет различных значений, разд. 4.2.7}
+      \verb{urlraw}
+      \verb https://www.postgresql.org/docs/15/sql-expressions.html#SYNTAX-AGGREGATES
+      \endverb
+      \verb{url}
+      \verb https://www.postgresql.org/docs/15/sql-expressions.html#SYNTAX-AGGREGATES
+      \endverb
+    \endentry
+    \entry{shannon}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Shannon C. E. Математическая теория связи. Bell System Technical Journal. 1948. Т. 27. Разд. 6}
+      \verb{urlraw}
+      \verb https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+      \endverb
+    \endentry
+    \entry{entropy}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{SciPy. Энтропия Шеннона и выбор основания логарифма}
+      \verb{urlraw}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.entropy.html
+      \endverb
+      \verb{url}
+      \verb https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.entropy.html
+      \endverb
+    \endentry
+    \entry{rent}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Hausser J., Strimmer K. Пакет entropy. Эмпирическая оценка энтропии по частотам}
+      \verb{urlraw}
+      \verb https://www.stat.ethz.ch/CRAN/web/packages/entropy/refman/entropy.html
+      \endverb
+      \verb{url}
+      \verb https://www.stat.ethz.ch/CRAN/web/packages/entropy/refman/entropy.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

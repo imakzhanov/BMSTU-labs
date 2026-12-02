@@ -1,0 +1,73 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{hf}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Hugging Face Transformers. Object detection}
+      \verb{urlraw}
+      \verb https://huggingface.co/docs/transformers/tasks/object_detection
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/docs/transformers/tasks/object_detection
+      \endverb
+    \endentry
+    \entry{opencv}{online}{}{}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{OpenCV. Structural Analysis and Shape Descriptors}
+      \verb{urlraw}
+      \verb https://docs.opencv.org/4.x/d3/dc0/group__imgproc__shape.html
+      \endverb
+      \verb{url}
+      \verb https://docs.opencv.org/4.x/d3/dc0/group__imgproc__shape.html
+      \endverb
+    \endentry
+    \entry{detr}{online}{}{}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labeltitlesource}{title}
+      \field{title}{Carion N. et al. End-to-End Object Detection with Transformers. 2020. Section 3}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2005.12872
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2005.12872
+      \endverb
+    \endentry
+    \entry{sam}{online}{}{}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labeltitlesource}{title}
+      \field{title}{Kirillov A. et al. Segment Anything}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2304.02643
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2304.02643
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

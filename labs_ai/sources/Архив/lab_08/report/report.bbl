@@ -1,0 +1,73 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{dlmf}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{NIST Digital Library of Mathematical Functions. 18.9: Recurrence Relations and Derivatives}
+      \verb{urlraw}
+      \verb https://dlmf.nist.gov/18.9
+      \endverb
+      \verb{url}
+      \verb https://dlmf.nist.gov/18.9
+      \endverb
+    \endentry
+    \entry{abc}{online}{}{}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeltitlesource}{title}
+      \field{title}{Karaboga D., Basturk B. A powerful and efficient algorithm for numerical function optimization: artificial bee colony algorithm}
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s10898-007-9149-x
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s10898-007-9149-x
+      \endverb
+    \endentry
+    \entry{mealga}{online}{}{}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labeltitlesource}{title}
+      \field{title}{MEALPY. GA.BaseGA}
+      \verb{urlraw}
+      \verb https://mealpy.readthedocs.io/en/latest/_modules/mealpy/evolutionary_based/GA.html
+      \endverb
+      \verb{url}
+      \verb https://mealpy.readthedocs.io/en/latest/_modules/mealpy/evolutionary_based/GA.html
+      \endverb
+    \endentry
+    \entry{mealabc}{online}{}{}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labeltitlesource}{title}
+      \field{title}{MEALPY. ABC.OriginalABC}
+      \verb{urlraw}
+      \verb https://mealpy.readthedocs.io/en/latest/_modules/mealpy/swarm_based/ABC.html
+      \endverb
+      \verb{url}
+      \verb https://mealpy.readthedocs.io/en/latest/_modules/mealpy/swarm_based/ABC.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

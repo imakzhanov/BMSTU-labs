@@ -1,0 +1,25 @@
+% Листинги: подпись сверху; при переносе на новую страницу рамка закрывается,
+% а над продолжением справа ставится <<Продолжение листинга ...>>
+\usepackage[most]{tcolorbox}
+\tcbset{lstbox/.style={
+	listing only, breakable, enhanced jigsaw, colback=white, colframe=black,
+	boxrule=0.4pt, toprule at break=0.4pt, bottomrule at break=0.4pt, arc=0pt, left=1.5mm, right=1.5mm, top=1mm, bottom=1mm,
+	boxsep=0pt, before skip=0pt, after skip=10pt,
+	title after break={Продолжение листинга \thelstlisting},
+	colbacktitle=white, coltitle=black, fonttitle=\small,
+	halign title=right, titlerule=0.4pt,
+	overlay first={\draw[line width=0.4pt] (frame.south west)--(frame.south east);},
+	overlay middle={\draw[line width=0.4pt] (frame.south west)--(frame.south east);
+		\draw[line width=0.4pt] (frame.north west)--(frame.north east);},
+	overlay last={\draw[line width=0.4pt] (frame.north west)--(frame.north east);}}}
+% \lstfile[опции listings]{подпись}{метка}{файл}
+\newcommand{\lstfile}[4][]{%
+	\par\medskip
+	\refstepcounter{lstlisting}%
+	\noindent\begin{minipage}{\linewidth}\centering
+		Листинг \thelstlisting~--- #2\label{#3}%
+	\end{minipage}\par\nopagebreak\vspace{3pt}%
+	\tcbinputlisting{lstbox, listing file={#4},
+		listing options={style=rulst, frame=none, basicstyle=\fontsize{10}{12}\selectfont\ttfamily, commentstyle=\upshape, keywordstyle=\upshape, stringstyle=\upshape, columns=fullflexible, breakatwhitespace=false, xleftmargin=0pt, xrightmargin=0pt, #1}}%
+}
+

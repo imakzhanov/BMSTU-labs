@@ -1,0 +1,22 @@
+{
+  "deepseek": {
+    "themes": 7,
+    "docs": 50,
+    "clusters": 7
+  },
+  "gigachat": {
+    "themes": 7,
+    "docs": 50,
+    "clusters": 7
+  },
+  "Korolev_K5": {
+    "themes": 7,
+    "docs": 50,
+    "clusters": 7
+  },
+  "Qwen_3.7_Plus": {
+    "themes": 7,
+    "docs": 50,
+    "clusters": 7
+  }
+}

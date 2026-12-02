@@ -1,0 +1,23 @@
+В таблице~\ref{results:1} приведены показатели для трех преобразований и исходных лемм.
+\begin{table}[H]\centering\small
+\caption{Изменение размерности и свойств векторов лемм «korolev-ai»}\label{results:1}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Представление & Размерность & 1-NN & Силуэт \\
+\midrule
+Исходные леммы & 4511 & 0,660 & 0,063 \\
+«PCA» & 10 & 0,860 & 0,279 \\
+«AdDEL» & 50 & 0,920 & 0,196 \\
+«UMAP» & 2 & 0,860 & 0,336 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+Первые десять компонент объясняют 51,3\% дисперсии.
+Для «PCA» метрики рассчитаны по десяти компонентам, а диаграмма использует первые две.
+
+На рисунке~\ref{results:2} показано, как меняется расположение документов после преобразования векторов лемм.
+\begin{figure}[H]\centering
+\includegraphics[width=0.99\linewidth]{figures/comparison.png}
+\caption{Сравнение представлений лемм и ход отбора признаков}\label{results:2}
+\end{figure}
+

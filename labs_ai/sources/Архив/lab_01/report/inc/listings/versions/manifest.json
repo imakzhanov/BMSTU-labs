@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-11-19",
+  "sources": {
+    "korolev": "https://assistant.korolev-ai.bmstu.ru/c/2825b387-02b0-4517-b7d0-d424e3c130d4",
+    "gigachat": "https://giga.chat/sessions/01a1180e-0292-7738-b59d-083e5955e73e",
+    "qwen": "https://chat.qwen.ai/c/bf9b103c-1817-4772-a8f9-40b595139e83",
+    "deepseek": "https://chat.deepseek.com/a/chat/s/279c903f-f6ad-4968-92c1-c019001fa5e6"
+  },
+  "versions": {
+    "korolev": 4,
+    "gigachat": 4,
+    "qwen": 2,
+    "deepseek": 4
+  },
+  "note": "Original responses. Final working files only adapt the corpus path to the repository layout."
+}

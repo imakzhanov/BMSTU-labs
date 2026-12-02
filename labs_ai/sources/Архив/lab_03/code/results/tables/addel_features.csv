@@ -1,0 +1,801 @@
+﻿нейросеть;раздел;ранг;признак
+deepseek;word_forms;1;химии
+deepseek;word_forms;2;солей
+deepseek;word_forms;3;органических
+deepseek;word_forms;4;неорганической
+deepseek;word_forms;5;открыл
+deepseek;word_forms;6;периодический
+deepseek;word_forms;7;химия
+deepseek;word_forms;8;теория
+deepseek;word_forms;9;свойства
+deepseek;word_forms;10;кровь
+deepseek;word_forms;11;общий
+deepseek;word_forms;12;белок
+deepseek;word_forms;13;спортивной
+deepseek;word_forms;14;анамнез
+deepseek;word_forms;15;пациентом
+deepseek;word_forms;16;врача
+deepseek;word_forms;17;крови
+deepseek;word_forms;18;организма
+deepseek;word_forms;19;се
+deepseek;word_forms;20;культуры
+deepseek;word_forms;21;физических
+deepseek;word_forms;22;питанием
+deepseek;word_forms;23;обеспечение
+deepseek;word_forms;24;медицина
+deepseek;word_forms;25;движений
+deepseek;word_forms;26;реабилитации
+deepseek;word_forms;27;организме
+deepseek;word_forms;28;здоровья
+deepseek;word_forms;29;новых
+deepseek;word_forms;30;неорганическая
+deepseek;word_forms;31;здесь
+deepseek;word_forms;32;травм
+deepseek;word_forms;33;гг
+deepseek;word_forms;34;тренировки
+deepseek;word_forms;35;профессиональные
+deepseek;word_forms;36;физическое
+deepseek;word_forms;37;холестерин
+deepseek;word_forms;38;постоянства
+deepseek;word_forms;39;заболевания
+deepseek;word_forms;40;кислот
+deepseek;word_forms;41;металлов
+deepseek;word_forms;42;физической
+deepseek;word_forms;43;болезни
+deepseek;word_forms;44;биохимический
+deepseek;word_forms;45;пациента
+deepseek;word_forms;46;ставок
+deepseek;word_forms;47;данные
+deepseek;word_forms;48;изменение
+deepseek;word_forms;49;печени
+deepseek;word_forms;50;позволяет
+gigachat;word_forms;1;химии
+gigachat;word_forms;2;солей
+gigachat;word_forms;3;органических
+gigachat;word_forms;4;неорганической
+gigachat;word_forms;5;открыл
+gigachat;word_forms;6;периодический
+gigachat;word_forms;7;химия
+gigachat;word_forms;8;теория
+gigachat;word_forms;9;свойства
+gigachat;word_forms;10;кровь
+gigachat;word_forms;11;общий
+gigachat;word_forms;12;белок
+gigachat;word_forms;13;спортивной
+gigachat;word_forms;14;анамнез
+gigachat;word_forms;15;пациентом
+gigachat;word_forms;16;врача
+gigachat;word_forms;17;крови
+gigachat;word_forms;18;организма
+gigachat;word_forms;19;се
+gigachat;word_forms;20;культуры
+gigachat;word_forms;21;физических
+gigachat;word_forms;22;питанием
+gigachat;word_forms;23;обеспечение
+gigachat;word_forms;24;медицина
+gigachat;word_forms;25;движений
+gigachat;word_forms;26;реабилитации
+gigachat;word_forms;27;организме
+gigachat;word_forms;28;здоровья
+gigachat;word_forms;29;новых
+gigachat;word_forms;30;неорганическая
+gigachat;word_forms;31;здесь
+gigachat;word_forms;32;травм
+gigachat;word_forms;33;гг
+gigachat;word_forms;34;тренировки
+gigachat;word_forms;35;профессиональные
+gigachat;word_forms;36;физическое
+gigachat;word_forms;37;холестерин
+gigachat;word_forms;38;постоянства
+gigachat;word_forms;39;заболевания
+gigachat;word_forms;40;кислот
+gigachat;word_forms;41;металлов
+gigachat;word_forms;42;физической
+gigachat;word_forms;43;болезни
+gigachat;word_forms;44;биохимический
+gigachat;word_forms;45;пациента
+gigachat;word_forms;46;ставок
+gigachat;word_forms;47;данные
+gigachat;word_forms;48;изменение
+gigachat;word_forms;49;печени
+gigachat;word_forms;50;позволяет
+Korolev_K5;word_forms;1;химии
+Korolev_K5;word_forms;2;солей
+Korolev_K5;word_forms;3;органических
+Korolev_K5;word_forms;4;неорганической
+Korolev_K5;word_forms;5;открыл
+Korolev_K5;word_forms;6;периодический
+Korolev_K5;word_forms;7;химия
+Korolev_K5;word_forms;8;теория
+Korolev_K5;word_forms;9;свойства
+Korolev_K5;word_forms;10;кровь
+Korolev_K5;word_forms;11;общий
+Korolev_K5;word_forms;12;белок
+Korolev_K5;word_forms;13;неорганическая
+Korolev_K5;word_forms;14;пациента
+Korolev_K5;word_forms;15;анамнез
+Korolev_K5;word_forms;16;пациентом
+Korolev_K5;word_forms;17;врача
+Korolev_K5;word_forms;18;крови
+Korolev_K5;word_forms;19;организма
+Korolev_K5;word_forms;20;се
+Korolev_K5;word_forms;21;физических
+Korolev_K5;word_forms;22;питанием
+Korolev_K5;word_forms;23;организме
+Korolev_K5;word_forms;24;позволяет
+Korolev_K5;word_forms;25;новых
+Korolev_K5;word_forms;26;медицина
+Korolev_K5;word_forms;27;здоровья
+Korolev_K5;word_forms;28;культуры
+Korolev_K5;word_forms;29;гг
+Korolev_K5;word_forms;30;печени
+Korolev_K5;word_forms;31;тренировки
+Korolev_K5;word_forms;32;здесь
+Korolev_K5;word_forms;33;болезни
+Korolev_K5;word_forms;34;изменение
+Korolev_K5;word_forms;35;обеспечение
+Korolev_K5;word_forms;36;профессиональные
+Korolev_K5;word_forms;37;движений
+Korolev_K5;word_forms;38;физической
+Korolev_K5;word_forms;39;травм
+Korolev_K5;word_forms;40;спортивной
+Korolev_K5;word_forms;41;случаи
+Korolev_K5;word_forms;42;холестерин
+Korolev_K5;word_forms;43;кислот
+Korolev_K5;word_forms;44;соединений
+Korolev_K5;word_forms;45;постоянства
+Korolev_K5;word_forms;46;нарушение
+Korolev_K5;word_forms;47;металлов
+Korolev_K5;word_forms;48;биохимический
+Korolev_K5;word_forms;49;ставок
+Korolev_K5;word_forms;50;данные
+Qwen_3.7_Plus;word_forms;1;химии
+Qwen_3.7_Plus;word_forms;2;солей
+Qwen_3.7_Plus;word_forms;3;органических
+Qwen_3.7_Plus;word_forms;4;неорганической
+Qwen_3.7_Plus;word_forms;5;открыл
+Qwen_3.7_Plus;word_forms;6;периодический
+Qwen_3.7_Plus;word_forms;7;химия
+Qwen_3.7_Plus;word_forms;8;теория
+Qwen_3.7_Plus;word_forms;9;свойства
+Qwen_3.7_Plus;word_forms;10;кровь
+Qwen_3.7_Plus;word_forms;11;общий
+Qwen_3.7_Plus;word_forms;12;белок
+Qwen_3.7_Plus;word_forms;13;спортивной
+Qwen_3.7_Plus;word_forms;14;анамнез
+Qwen_3.7_Plus;word_forms;15;пациентом
+Qwen_3.7_Plus;word_forms;16;врача
+Qwen_3.7_Plus;word_forms;17;крови
+Qwen_3.7_Plus;word_forms;18;организма
+Qwen_3.7_Plus;word_forms;19;се
+Qwen_3.7_Plus;word_forms;20;культуры
+Qwen_3.7_Plus;word_forms;21;физических
+Qwen_3.7_Plus;word_forms;22;питанием
+Qwen_3.7_Plus;word_forms;23;обеспечение
+Qwen_3.7_Plus;word_forms;24;медицина
+Qwen_3.7_Plus;word_forms;25;движений
+Qwen_3.7_Plus;word_forms;26;реабилитации
+Qwen_3.7_Plus;word_forms;27;организме
+Qwen_3.7_Plus;word_forms;28;здоровья
+Qwen_3.7_Plus;word_forms;29;новых
+Qwen_3.7_Plus;word_forms;30;неорганическая
+Qwen_3.7_Plus;word_forms;31;здесь
+Qwen_3.7_Plus;word_forms;32;травм
+Qwen_3.7_Plus;word_forms;33;гг
+Qwen_3.7_Plus;word_forms;34;тренировки
+Qwen_3.7_Plus;word_forms;35;профессиональные
+Qwen_3.7_Plus;word_forms;36;физическое
+Qwen_3.7_Plus;word_forms;37;холестерин
+Qwen_3.7_Plus;word_forms;38;постоянства
+Qwen_3.7_Plus;word_forms;39;заболевания
+Qwen_3.7_Plus;word_forms;40;кислот
+Qwen_3.7_Plus;word_forms;41;металлов
+Qwen_3.7_Plus;word_forms;42;физической
+Qwen_3.7_Plus;word_forms;43;болезни
+Qwen_3.7_Plus;word_forms;44;биохимический
+Qwen_3.7_Plus;word_forms;45;пациента
+Qwen_3.7_Plus;word_forms;46;ставок
+Qwen_3.7_Plus;word_forms;47;данные
+Qwen_3.7_Plus;word_forms;48;изменение
+Qwen_3.7_Plus;word_forms;49;печени
+Qwen_3.7_Plus;word_forms;50;позволяет
+deepseek;lemmas;1;режим
+deepseek;lemmas;2;оздоровительный
+deepseek;lemmas;3;питание
+deepseek;lemmas;4;тренировка
+deepseek;lemmas;5;движение
+deepseek;lemmas;6;печень
+deepseek;lemmas;7;спортивный
+deepseek;lemmas;8;спортсмен
+deepseek;lemmas;9;культура
+deepseek;lemmas;10;реабилитация
+deepseek;lemmas;11;репортаж
+deepseek;lemmas;12;ставка
+deepseek;lemmas;13;букмекер
+deepseek;lemmas;14;тотализатор
+deepseek;lemmas;15;рынок
+deepseek;lemmas;16;ставить
+deepseek;lemmas;17;физический
+deepseek;lemmas;18;врач
+deepseek;lemmas;19;выигрыш
+deepseek;lemmas;20;пари
+deepseek;lemmas;21;углеводный
+deepseek;lemmas;22;почка
+deepseek;lemmas;23;химический
+deepseek;lemmas;24;соль
+deepseek;lemmas;25;нагрузка
+deepseek;lemmas;26;медицина
+deepseek;lemmas;27;неорганический
+deepseek;lemmas;28;пациент
+deepseek;lemmas;29;больной
+deepseek;lemmas;30;массаж
+deepseek;lemmas;31;функция
+deepseek;lemmas;32;анамнез
+deepseek;lemmas;33;общий
+deepseek;lemmas;34;лечение
+deepseek;lemmas;35;организм
+deepseek;lemmas;36;здоровье
+deepseek;lemmas;37;обмен
+deepseek;lemmas;38;здесь
+deepseek;lemmas;39;тренированность
+deepseek;lemmas;40;химия
+deepseek;lemmas;41;постоянство
+deepseek;lemmas;42;координационный
+deepseek;lemmas;43;мелкий
+deepseek;lemmas;44;металл
+deepseek;lemmas;45;органический
+deepseek;lemmas;46;теория
+deepseek;lemmas;47;сие
+deepseek;lemmas;48;лабораторный
+deepseek;lemmas;49;глюкоза
+deepseek;lemmas;50;атомный
+gigachat;lemmas;1;режим
+gigachat;lemmas;2;оздоровительный
+gigachat;lemmas;3;питание
+gigachat;lemmas;4;тренировка
+gigachat;lemmas;5;движение
+gigachat;lemmas;6;печень
+gigachat;lemmas;7;спортивный
+gigachat;lemmas;8;спортсмен
+gigachat;lemmas;9;культура
+gigachat;lemmas;10;реабилитация
+gigachat;lemmas;11;репортаж
+gigachat;lemmas;12;ставка
+gigachat;lemmas;13;букмекер
+gigachat;lemmas;14;тотализатор
+gigachat;lemmas;15;рынок
+gigachat;lemmas;16;ставить
+gigachat;lemmas;17;физический
+gigachat;lemmas;18;врач
+gigachat;lemmas;19;выигрыш
+gigachat;lemmas;20;пари
+gigachat;lemmas;21;углеводный
+gigachat;lemmas;22;почка
+gigachat;lemmas;23;химический
+gigachat;lemmas;24;соль
+gigachat;lemmas;25;нагрузка
+gigachat;lemmas;26;медицина
+gigachat;lemmas;27;неорганический
+gigachat;lemmas;28;пациент
+gigachat;lemmas;29;больной
+gigachat;lemmas;30;массаж
+gigachat;lemmas;31;функция
+gigachat;lemmas;32;анамнез
+gigachat;lemmas;33;общий
+gigachat;lemmas;34;лечение
+gigachat;lemmas;35;организм
+gigachat;lemmas;36;здоровье
+gigachat;lemmas;37;обмен
+gigachat;lemmas;38;здесь
+gigachat;lemmas;39;тренированность
+gigachat;lemmas;40;химия
+gigachat;lemmas;41;постоянство
+gigachat;lemmas;42;координационный
+gigachat;lemmas;43;мелкий
+gigachat;lemmas;44;металл
+gigachat;lemmas;45;органический
+gigachat;lemmas;46;теория
+gigachat;lemmas;47;сие
+gigachat;lemmas;48;лабораторный
+gigachat;lemmas;49;глюкоза
+gigachat;lemmas;50;атомный
+Korolev_K5;lemmas;1;режим
+Korolev_K5;lemmas;2;оздоровительный
+Korolev_K5;lemmas;3;питание
+Korolev_K5;lemmas;4;тренировка
+Korolev_K5;lemmas;5;движение
+Korolev_K5;lemmas;6;печень
+Korolev_K5;lemmas;7;спортивный
+Korolev_K5;lemmas;8;спортсмен
+Korolev_K5;lemmas;9;культура
+Korolev_K5;lemmas;10;реабилитация
+Korolev_K5;lemmas;11;ставка
+Korolev_K5;lemmas;12;букмекер
+Korolev_K5;lemmas;13;тотализатор
+Korolev_K5;lemmas;14;рынок
+Korolev_K5;lemmas;15;легальный
+Korolev_K5;lemmas;16;пари
+Korolev_K5;lemmas;17;оперировать
+Korolev_K5;lemmas;18;выигрыш
+Korolev_K5;lemmas;19;физический
+Korolev_K5;lemmas;20;репортаж
+Korolev_K5;lemmas;21;химический
+Korolev_K5;lemmas;22;соль
+Korolev_K5;lemmas;23;периодический
+Korolev_K5;lemmas;24;химия
+Korolev_K5;lemmas;25;врач
+Korolev_K5;lemmas;26;углеводный
+Korolev_K5;lemmas;27;неорганический
+Korolev_K5;lemmas;28;пациент
+Korolev_K5;lemmas;29;функция
+Korolev_K5;lemmas;30;организм
+Korolev_K5;lemmas;31;на
+Korolev_K5;lemmas;32;сила
+Korolev_K5;lemmas;33;больной
+Korolev_K5;lemmas;34;общий
+Korolev_K5;lemmas;35;металл
+Korolev_K5;lemmas;36;постоянство
+Korolev_K5;lemmas;37;ф
+Korolev_K5;lemmas;38;вода
+Korolev_K5;lemmas;39;нагрузка
+Korolev_K5;lemmas;40;медицина
+Korolev_K5;lemmas;41;массаж
+Korolev_K5;lemmas;42;здоровье
+Korolev_K5;lemmas;43;средство
+Korolev_K5;lemmas;44;диабет
+Korolev_K5;lemmas;45;показатель
+Korolev_K5;lemmas;46;комментатор
+Korolev_K5;lemmas;47;матч
+Korolev_K5;lemmas;48;комментировать
+Korolev_K5;lemmas;49;журналист
+Korolev_K5;lemmas;50;речь
+Qwen_3.7_Plus;lemmas;1;режим
+Qwen_3.7_Plus;lemmas;2;оздоровительный
+Qwen_3.7_Plus;lemmas;3;питание
+Qwen_3.7_Plus;lemmas;4;тренировка
+Qwen_3.7_Plus;lemmas;5;движение
+Qwen_3.7_Plus;lemmas;6;печень
+Qwen_3.7_Plus;lemmas;7;спортивный
+Qwen_3.7_Plus;lemmas;8;спортсмен
+Qwen_3.7_Plus;lemmas;9;культура
+Qwen_3.7_Plus;lemmas;10;реабилитация
+Qwen_3.7_Plus;lemmas;11;репортаж
+Qwen_3.7_Plus;lemmas;12;ставка
+Qwen_3.7_Plus;lemmas;13;букмекер
+Qwen_3.7_Plus;lemmas;14;тотализатор
+Qwen_3.7_Plus;lemmas;15;рынок
+Qwen_3.7_Plus;lemmas;16;ставить
+Qwen_3.7_Plus;lemmas;17;физический
+Qwen_3.7_Plus;lemmas;18;врач
+Qwen_3.7_Plus;lemmas;19;выигрыш
+Qwen_3.7_Plus;lemmas;20;пари
+Qwen_3.7_Plus;lemmas;21;углеводный
+Qwen_3.7_Plus;lemmas;22;почка
+Qwen_3.7_Plus;lemmas;23;химический
+Qwen_3.7_Plus;lemmas;24;соль
+Qwen_3.7_Plus;lemmas;25;нагрузка
+Qwen_3.7_Plus;lemmas;26;медицина
+Qwen_3.7_Plus;lemmas;27;неорганический
+Qwen_3.7_Plus;lemmas;28;пациент
+Qwen_3.7_Plus;lemmas;29;больной
+Qwen_3.7_Plus;lemmas;30;массаж
+Qwen_3.7_Plus;lemmas;31;функция
+Qwen_3.7_Plus;lemmas;32;анамнез
+Qwen_3.7_Plus;lemmas;33;общий
+Qwen_3.7_Plus;lemmas;34;лечение
+Qwen_3.7_Plus;lemmas;35;организм
+Qwen_3.7_Plus;lemmas;36;здоровье
+Qwen_3.7_Plus;lemmas;37;обмен
+Qwen_3.7_Plus;lemmas;38;здесь
+Qwen_3.7_Plus;lemmas;39;тренированность
+Qwen_3.7_Plus;lemmas;40;химия
+Qwen_3.7_Plus;lemmas;41;постоянство
+Qwen_3.7_Plus;lemmas;42;координационный
+Qwen_3.7_Plus;lemmas;43;мелкий
+Qwen_3.7_Plus;lemmas;44;металл
+Qwen_3.7_Plus;lemmas;45;органический
+Qwen_3.7_Plus;lemmas;46;теория
+Qwen_3.7_Plus;lemmas;47;сие
+Qwen_3.7_Plus;lemmas;48;лабораторный
+Qwen_3.7_Plus;lemmas;49;глюкоза
+Qwen_3.7_Plus;lemmas;50;атомный
+deepseek;ngrams;1;режим
+deepseek;ngrams;2;физический культура
+deepseek;ngrams;3;лечение
+deepseek;ngrams;4;анамнез
+deepseek;ngrams;5;печень
+deepseek;ngrams;6;питание
+deepseek;ngrams;7;тренировка
+deepseek;ngrams;8;оздоровительный
+deepseek;ngrams;9;движение
+deepseek;ngrams;10;нагрузка
+deepseek;ngrams;11;спортсмен
+deepseek;ngrams;12;спортивный
+deepseek;ngrams;13;пациент
+deepseek;ngrams;14;репортаж
+deepseek;ngrams;15;химия
+deepseek;ngrams;16;физический
+deepseek;ngrams;17;обмен
+deepseek;ngrams;18;реабилитация
+deepseek;ngrams;19;культура
+deepseek;ngrams;20;здоровье
+deepseek;ngrams;21;ставка
+deepseek;ngrams;22;букмекер
+deepseek;ngrams;23;тотализатор
+deepseek;ngrams;24;рынок
+deepseek;ngrams;25;химический
+deepseek;ngrams;26;журналист
+deepseek;ngrams;27;комментировать
+deepseek;ngrams;28;зритель
+deepseek;ngrams;29;разбираться
+deepseek;ngrams;30;вид спорт
+deepseek;ngrams;31;комментатор
+deepseek;ngrams;32;аудитория
+deepseek;ngrams;33;матч
+deepseek;ngrams;34;медицина
+deepseek;ngrams;35;выигрыш
+deepseek;ngrams;36;пари
+deepseek;ngrams;37;легальный
+deepseek;ngrams;38;банк
+deepseek;ngrams;39;почка
+deepseek;ngrams;40;языковой
+deepseek;ngrams;41;речь
+deepseek;ngrams;42;личный
+deepseek;ngrams;43;спортивный комментатор
+deepseek;ngrams;44;углеводный
+deepseek;ngrams;45;соль
+deepseek;ngrams;46;периодический
+deepseek;ngrams;47;неорганический
+deepseek;ngrams;48;теория
+deepseek;ngrams;49;диабет
+deepseek;ngrams;50;игрок
+gigachat;ngrams;1;режим
+gigachat;ngrams;2;физический культура
+gigachat;ngrams;3;лечение
+gigachat;ngrams;4;анамнез
+gigachat;ngrams;5;печень
+gigachat;ngrams;6;диабет
+gigachat;ngrams;7;питание
+gigachat;ngrams;8;тренировка
+gigachat;ngrams;9;оздоровительный
+gigachat;ngrams;10;движение
+gigachat;ngrams;11;нагрузка
+gigachat;ngrams;12;спортсмен
+gigachat;ngrams;13;спортивный
+gigachat;ngrams;14;пациент
+gigachat;ngrams;15;репортаж
+gigachat;ngrams;16;химия
+gigachat;ngrams;17;физический
+gigachat;ngrams;18;обмен
+gigachat;ngrams;19;реабилитация
+gigachat;ngrams;20;культура
+gigachat;ngrams;21;здоровье
+gigachat;ngrams;22;ставка
+gigachat;ngrams;23;букмекер
+gigachat;ngrams;24;тотализатор
+gigachat;ngrams;25;рынок
+gigachat;ngrams;26;химический
+gigachat;ngrams;27;журналист
+gigachat;ngrams;28;комментировать
+gigachat;ngrams;29;зритель
+gigachat;ngrams;30;разбираться
+gigachat;ngrams;31;вид спорт
+gigachat;ngrams;32;комментатор
+gigachat;ngrams;33;аудитория
+gigachat;ngrams;34;матч
+gigachat;ngrams;35;медицина
+gigachat;ngrams;36;выигрыш
+gigachat;ngrams;37;пари
+gigachat;ngrams;38;легальный
+gigachat;ngrams;39;банк
+gigachat;ngrams;40;почка
+gigachat;ngrams;41;языковой
+gigachat;ngrams;42;речь
+gigachat;ngrams;43;личный
+gigachat;ngrams;44;спортивный комментатор
+gigachat;ngrams;45;игрок
+gigachat;ngrams;46;соль
+gigachat;ngrams;47;периодический
+gigachat;ngrams;48;неорганический
+gigachat;ngrams;49;теория
+gigachat;ngrams;50;глюкоза
+Korolev_K5;ngrams;1;режим
+Korolev_K5;ngrams;2;физический культура
+Korolev_K5;ngrams;3;лечение
+Korolev_K5;ngrams;4;анамнез
+Korolev_K5;ngrams;5;печень
+Korolev_K5;ngrams;6;питание
+Korolev_K5;ngrams;7;тренировка
+Korolev_K5;ngrams;8;оздоровительный
+Korolev_K5;ngrams;9;движение
+Korolev_K5;ngrams;10;нагрузка
+Korolev_K5;ngrams;11;спортсмен
+Korolev_K5;ngrams;12;спортивный
+Korolev_K5;ngrams;13;пациент
+Korolev_K5;ngrams;14;репортаж
+Korolev_K5;ngrams;15;химия
+Korolev_K5;ngrams;16;физический
+Korolev_K5;ngrams;17;обмен
+Korolev_K5;ngrams;18;реабилитация
+Korolev_K5;ngrams;19;культура
+Korolev_K5;ngrams;20;здоровье
+Korolev_K5;ngrams;21;ставка
+Korolev_K5;ngrams;22;букмекер
+Korolev_K5;ngrams;23;тотализатор
+Korolev_K5;ngrams;24;рынок
+Korolev_K5;ngrams;25;химический
+Korolev_K5;ngrams;26;почка
+Korolev_K5;ngrams;27;журналист
+Korolev_K5;ngrams;28;комментировать
+Korolev_K5;ngrams;29;зритель
+Korolev_K5;ngrams;30;разбираться
+Korolev_K5;ngrams;31;вид спорт
+Korolev_K5;ngrams;32;комментатор
+Korolev_K5;ngrams;33;аудитория
+Korolev_K5;ngrams;34;матч
+Korolev_K5;ngrams;35;выигрыш
+Korolev_K5;ngrams;36;пари
+Korolev_K5;ngrams;37;легальный
+Korolev_K5;ngrams;38;банк
+Korolev_K5;ngrams;39;медицина
+Korolev_K5;ngrams;40;диабет
+Korolev_K5;ngrams;41;языковой
+Korolev_K5;ngrams;42;речь
+Korolev_K5;ngrams;43;личный
+Korolev_K5;ngrams;44;спортивный комментатор
+Korolev_K5;ngrams;45;игрок
+Korolev_K5;ngrams;46;соль
+Korolev_K5;ngrams;47;периодический
+Korolev_K5;ngrams;48;неорганический
+Korolev_K5;ngrams;49;теория
+Korolev_K5;ngrams;50;глюкоза
+Qwen_3.7_Plus;ngrams;1;режим
+Qwen_3.7_Plus;ngrams;2;физический культура
+Qwen_3.7_Plus;ngrams;3;лечение
+Qwen_3.7_Plus;ngrams;4;анамнез
+Qwen_3.7_Plus;ngrams;5;печень
+Qwen_3.7_Plus;ngrams;6;диабет
+Qwen_3.7_Plus;ngrams;7;питание
+Qwen_3.7_Plus;ngrams;8;тренировка
+Qwen_3.7_Plus;ngrams;9;оздоровительный
+Qwen_3.7_Plus;ngrams;10;движение
+Qwen_3.7_Plus;ngrams;11;нагрузка
+Qwen_3.7_Plus;ngrams;12;спортсмен
+Qwen_3.7_Plus;ngrams;13;спортивный
+Qwen_3.7_Plus;ngrams;14;пациент
+Qwen_3.7_Plus;ngrams;15;репортаж
+Qwen_3.7_Plus;ngrams;16;химия
+Qwen_3.7_Plus;ngrams;17;физический
+Qwen_3.7_Plus;ngrams;18;обмен
+Qwen_3.7_Plus;ngrams;19;реабилитация
+Qwen_3.7_Plus;ngrams;20;культура
+Qwen_3.7_Plus;ngrams;21;здоровье
+Qwen_3.7_Plus;ngrams;22;ставка
+Qwen_3.7_Plus;ngrams;23;букмекер
+Qwen_3.7_Plus;ngrams;24;тотализатор
+Qwen_3.7_Plus;ngrams;25;рынок
+Qwen_3.7_Plus;ngrams;26;химический
+Qwen_3.7_Plus;ngrams;27;журналист
+Qwen_3.7_Plus;ngrams;28;комментировать
+Qwen_3.7_Plus;ngrams;29;зритель
+Qwen_3.7_Plus;ngrams;30;разбираться
+Qwen_3.7_Plus;ngrams;31;вид спорт
+Qwen_3.7_Plus;ngrams;32;комментатор
+Qwen_3.7_Plus;ngrams;33;аудитория
+Qwen_3.7_Plus;ngrams;34;матч
+Qwen_3.7_Plus;ngrams;35;медицина
+Qwen_3.7_Plus;ngrams;36;выигрыш
+Qwen_3.7_Plus;ngrams;37;пари
+Qwen_3.7_Plus;ngrams;38;легальный
+Qwen_3.7_Plus;ngrams;39;банк
+Qwen_3.7_Plus;ngrams;40;почка
+Qwen_3.7_Plus;ngrams;41;языковой
+Qwen_3.7_Plus;ngrams;42;речь
+Qwen_3.7_Plus;ngrams;43;личный
+Qwen_3.7_Plus;ngrams;44;спортивный комментатор
+Qwen_3.7_Plus;ngrams;45;игрок
+Qwen_3.7_Plus;ngrams;46;соль
+Qwen_3.7_Plus;ngrams;47;периодический
+Qwen_3.7_Plus;ngrams;48;неорганический
+Qwen_3.7_Plus;ngrams;49;теория
+Qwen_3.7_Plus;ngrams;50;глюкоза
+deepseek;dependencies;1;химия -> неорганический
+deepseek;dependencies;2;открыть -> изучить
+deepseek;dependencies;3;элемент -> химический
+deepseek;dependencies;4;часть -> химия
+deepseek;dependencies;5;закон -> периодический
+deepseek;dependencies;6;закон -> постоянство
+deepseek;dependencies;7;анализ -> химический
+deepseek;dependencies;8;спортсмен -> у
+deepseek;dependencies;9;воспитание -> о
+deepseek;dependencies;10;режим -> тренировка
+deepseek;dependencies;11;более -> всё
+deepseek;dependencies;12;медицина -> спортивный
+deepseek;dependencies;13;химия -> в
+deepseek;dependencies;14;тренировка -> в
+deepseek;dependencies;15;культура -> физический
+deepseek;dependencies;16;средство -> культура
+deepseek;dependencies;17;химия -> аналитический
+deepseek;dependencies;18;упражнение -> физический
+deepseek;dependencies;19;степень -> и
+deepseek;dependencies;20;соревнование -> и
+deepseek;dependencies;21;здоровье -> развитие
+deepseek;dependencies;22;средство -> основный
+deepseek;dependencies;23;культура -> лечебный
+deepseek;dependencies;24;травма -> спортивный
+deepseek;dependencies;25;возможность -> функциональный
+deepseek;dependencies;26;обладать -> знание
+deepseek;dependencies;27;метод -> другой
+deepseek;dependencies;28;спортсмен -> среди
+deepseek;dependencies;29;специалист -> область
+deepseek;dependencies;30;возможность -> и
+deepseek;dependencies;31;состояние -> функциональный
+deepseek;dependencies;32;обострение -> лечение
+deepseek;dependencies;33;заниматься -> культура
+deepseek;dependencies;34;система -> организм
+deepseek;dependencies;35;спортсмен -> за
+deepseek;dependencies;36;метод -> по
+deepseek;dependencies;37;анализ -> биохимический
+deepseek;dependencies;38;являться -> повышение
+deepseek;dependencies;39;средство -> лечебный
+deepseek;dependencies;40;условие -> проведение
+deepseek;dependencies;41;открыть -> закон
+deepseek;dependencies;42;создание -> материал
+deepseek;dependencies;43;технология -> химический
+deepseek;dependencies;44;соединение -> комплексный
+deepseek;dependencies;45;применять -> метод
+deepseek;dependencies;46;теория -> флогистон
+deepseek;dependencies;47;получить -> развитие
+deepseek;dependencies;48;играть -> химия
+deepseek;dependencies;49;постоянство -> состав
+deepseek;dependencies;50;соединение -> координационный
+gigachat;dependencies;1;химия -> неорганический
+gigachat;dependencies;2;открыть -> изучить
+gigachat;dependencies;3;элемент -> химический
+gigachat;dependencies;4;часть -> химия
+gigachat;dependencies;5;химия -> физический
+gigachat;dependencies;6;спортсмен -> у
+gigachat;dependencies;7;воспитание -> о
+gigachat;dependencies;8;режим -> тренировка
+gigachat;dependencies;9;культура -> физический
+gigachat;dependencies;10;степень -> и
+gigachat;dependencies;11;медицина -> спортивный
+gigachat;dependencies;12;спортсмен -> среди
+gigachat;dependencies;13;вещество -> неорганический
+gigachat;dependencies;14;тренировка -> в
+gigachat;dependencies;15;метод -> другой
+gigachat;dependencies;16;здоровье -> развитие
+gigachat;dependencies;17;анализ -> биохимический
+gigachat;dependencies;18;система -> организм
+gigachat;dependencies;19;упражнение -> физический
+gigachat;dependencies;20;специалист -> область
+gigachat;dependencies;21;возможность -> и
+gigachat;dependencies;22;возможность -> функциональный
+gigachat;dependencies;23;обладать -> знание
+gigachat;dependencies;24;соревнование -> и
+gigachat;dependencies;25;заниматься -> культура
+gigachat;dependencies;26;травма -> спортивный
+gigachat;dependencies;27;являться -> повышение
+gigachat;dependencies;28;состояние -> функциональный
+gigachat;dependencies;29;специфика -> культура
+gigachat;dependencies;30;культура -> лечебный
+gigachat;dependencies;31;стимулятор -> существенный
+gigachat;dependencies;32;средство -> в
+gigachat;dependencies;33;спортсмен -> за
+gigachat;dependencies;34;средство -> основный
+gigachat;dependencies;35;условие -> проведение
+gigachat;dependencies;36;диабет -> сахарный
+gigachat;dependencies;37;средство -> культура
+gigachat;dependencies;38;средство -> лечебный
+gigachat;dependencies;39;вид -> спорт
+gigachat;dependencies;40;комментатор -> спортивный
+gigachat;dependencies;41;комментарий -> спортивный
+gigachat;dependencies;42;вести -> обычно
+gigachat;dependencies;43;репортаж -> в
+gigachat;dependencies;44;событие -> спортивный
+gigachat;dependencies;45;комментатор -> для
+gigachat;dependencies;46;вести -> так
+gigachat;dependencies;47;язык -> иностранный
+gigachat;dependencies;48;тренировка -> и
+gigachat;dependencies;49;химия -> в
+gigachat;dependencies;50;восстановление -> а
+Korolev_K5;dependencies;1;химия -> неорганический
+Korolev_K5;dependencies;2;открыть -> изучить
+Korolev_K5;dependencies;3;элемент -> химический
+Korolev_K5;dependencies;4;применять -> метод
+Korolev_K5;dependencies;5;спортсмен -> у
+Korolev_K5;dependencies;6;воспитание -> о
+Korolev_K5;dependencies;7;режим -> тренировка
+Korolev_K5;dependencies;8;культура -> лечебный
+Korolev_K5;dependencies;9;культура -> физический
+Korolev_K5;dependencies;10;степень -> и
+Korolev_K5;dependencies;11;медицина -> спортивный
+Korolev_K5;dependencies;12;химия -> в
+Korolev_K5;dependencies;13;тренировка -> в
+Korolev_K5;dependencies;14;метод -> другой
+Korolev_K5;dependencies;15;здоровье -> развитие
+Korolev_K5;dependencies;16;упражнение -> физический
+Korolev_K5;dependencies;17;задача -> медицина
+Korolev_K5;dependencies;18;обладать -> знание
+Korolev_K5;dependencies;19;соревнование -> и
+Korolev_K5;dependencies;20;возможность -> функциональный
+Korolev_K5;dependencies;21;специалист -> область
+Korolev_K5;dependencies;22;возможность -> и
+Korolev_K5;dependencies;23;травма -> спортивный
+Korolev_K5;dependencies;24;состояние -> функциональный
+Korolev_K5;dependencies;25;средство -> в
+Korolev_K5;dependencies;26;процесс -> занятие
+Korolev_K5;dependencies;27;спортсмен -> среди
+Korolev_K5;dependencies;28;обострение -> лечение
+Korolev_K5;dependencies;29;система -> организм
+Korolev_K5;dependencies;30;спортсмен -> за
+Korolev_K5;dependencies;31;средство -> основный
+Korolev_K5;dependencies;32;анализ -> биохимический
+Korolev_K5;dependencies;33;являться -> повышение
+Korolev_K5;dependencies;34;закон -> периодический
+Korolev_K5;dependencies;35;технология -> химический
+Korolev_K5;dependencies;36;создание -> материал
+Korolev_K5;dependencies;37;открыть -> закон
+Korolev_K5;dependencies;38;анализ -> химический
+Korolev_K5;dependencies;39;часть -> химия
+Korolev_K5;dependencies;40;закон -> постоянство
+Korolev_K5;dependencies;41;получить -> развитие
+Korolev_K5;dependencies;42;теория -> флогистон
+Korolev_K5;dependencies;43;соединение -> комплексный
+Korolev_K5;dependencies;44;более -> всё
+Korolev_K5;dependencies;45;тренировка -> и
+Korolev_K5;dependencies;46;заболевание -> повреждение
+Korolev_K5;dependencies;47;средство -> культура
+Korolev_K5;dependencies;48;химия -> аналитический
+Korolev_K5;dependencies;49;диабет -> сахарный
+Korolev_K5;dependencies;50;соединение -> координационный
+Qwen_3.7_Plus;dependencies;1;химия -> неорганический
+Qwen_3.7_Plus;dependencies;2;открыть -> изучить
+Qwen_3.7_Plus;dependencies;3;элемент -> химический
+Qwen_3.7_Plus;dependencies;4;направление -> химия
+Qwen_3.7_Plus;dependencies;5;более -> всё
+Qwen_3.7_Plus;dependencies;6;спортсмен -> у
+Qwen_3.7_Plus;dependencies;7;воспитание -> о
+Qwen_3.7_Plus;dependencies;8;режим -> тренировка
+Qwen_3.7_Plus;dependencies;9;культура -> физический
+Qwen_3.7_Plus;dependencies;10;степень -> и
+Qwen_3.7_Plus;dependencies;11;медицина -> спортивный
+Qwen_3.7_Plus;dependencies;12;спортсмен -> среди
+Qwen_3.7_Plus;dependencies;13;химия -> в
+Qwen_3.7_Plus;dependencies;14;тренировка -> в
+Qwen_3.7_Plus;dependencies;15;метод -> другой
+Qwen_3.7_Plus;dependencies;16;здоровье -> развитие
+Qwen_3.7_Plus;dependencies;17;система -> организм
+Qwen_3.7_Plus;dependencies;18;упражнение -> физический
+Qwen_3.7_Plus;dependencies;19;травма -> спортивный
+Qwen_3.7_Plus;dependencies;20;возможность -> функциональный
+Qwen_3.7_Plus;dependencies;21;возможность -> и
+Qwen_3.7_Plus;dependencies;22;обладать -> знание
+Qwen_3.7_Plus;dependencies;23;заболевание -> повреждение
+Qwen_3.7_Plus;dependencies;24;соревнование -> и
+Qwen_3.7_Plus;dependencies;25;заниматься -> культура
+Qwen_3.7_Plus;dependencies;26;средство -> основный
+Qwen_3.7_Plus;dependencies;27;специалист -> область
+Qwen_3.7_Plus;dependencies;28;обострение -> лечение
+Qwen_3.7_Plus;dependencies;29;культура -> лечебный
+Qwen_3.7_Plus;dependencies;30;средство -> лечебный
+Qwen_3.7_Plus;dependencies;31;спортсмен -> за
+Qwen_3.7_Plus;dependencies;32;анализ -> биохимический
+Qwen_3.7_Plus;dependencies;33;являться -> повышение
+Qwen_3.7_Plus;dependencies;34;средство -> культура
+Qwen_3.7_Plus;dependencies;35;тренировка -> и
+Qwen_3.7_Plus;dependencies;36;закон -> периодический
+Qwen_3.7_Plus;dependencies;37;технология -> химический
+Qwen_3.7_Plus;dependencies;38;создание -> материал
+Qwen_3.7_Plus;dependencies;39;открыть -> закон
+Qwen_3.7_Plus;dependencies;40;анализ -> химический
+Qwen_3.7_Plus;dependencies;41;часть -> химия
+Qwen_3.7_Plus;dependencies;42;закон -> постоянство
+Qwen_3.7_Plus;dependencies;43;теория -> флогистон
+Qwen_3.7_Plus;dependencies;44;соединение -> координационный
+Qwen_3.7_Plus;dependencies;45;применять -> метод
+Qwen_3.7_Plus;dependencies;46;строение -> атом
+Qwen_3.7_Plus;dependencies;47;условие -> проведение
+Qwen_3.7_Plus;dependencies;48;соединение -> комплексный
+Qwen_3.7_Plus;dependencies;49;диабет -> сахарный
+Qwen_3.7_Plus;dependencies;50;метод -> по

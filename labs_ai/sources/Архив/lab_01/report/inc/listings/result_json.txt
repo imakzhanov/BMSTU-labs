@@ -1,0 +1,6 @@
+{
+  "word_forms":   {"count": 217, "unique_count": 178, "vector": {"кровь": 10, ...}},
+  "lemmas":       {"count": 217, "unique_count": 159, "vector": {...}},
+  "ngrams":       {"count": 231, "unique_count": 165, "vector": {"забор кровь": 4, ...}},
+  "dependencies": {"count": 198, "unique_count": 189, "vector": {"забор -> кровь": 4, ...}}
+}

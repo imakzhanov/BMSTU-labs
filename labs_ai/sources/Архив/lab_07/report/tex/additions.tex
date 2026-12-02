@@ -1,0 +1,32 @@
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ А}\label{app:code}
+\begin{center}Исходный код программы\end{center}
+\renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
+\renewcommand{\theHlstlisting}{appendix.A.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+\noindent\hspace*{\parindent}Исходные файлы программы приведены в листингах приложения.
+
+\lstfile{Подготовка данных MNIST}{lst:mnist_data}{../code/mnist_data.py}
+
+\lstfile{Перцептрон на NumPy}{lst:mlp_numpy}{../code/mlp_numpy.py}
+
+\lstfile{Перцептрон на PyTorch}{lst:mlp_torch}{../code/mlp_torch.py}
+
+\lstfile[firstline=1,lastline=166]{Подготовка данных, расчеты по эпохам и проверка NumPy}{lst:build_sheet_1}{../code/build_sheet.py}
+
+\lstfile[firstline=167,lastline=292]{Листы с кривой обучения и проверочной выборкой}{lst:build_sheet_2}{../code/build_sheet.py}
+
+\lstfile[firstline=293,lastline=419]{Настройка и сохранение электронной таблицы}{lst:build_sheet_3}{../code/build_sheet.py}
+
+\lstfile{Расчет кривой обучения}{lst:learning_curve}{../code/learning_curve.py}
+
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ Б}\label{app:prompts}
+\renewcommand{\thelstlisting}{Б.\arabic{lstlisting}}
+\renewcommand{\theHlstlisting}{appendix.B.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+\lstfile[language={}]{Промпт для постановки задачи}{lst:prompt_task}{inc/listings/prompt_task.txt}
+
+\lstfile[language={}]{Уточняющий промпт для проверки}{lst:prompt_check}{inc/listings/prompt_check.txt}

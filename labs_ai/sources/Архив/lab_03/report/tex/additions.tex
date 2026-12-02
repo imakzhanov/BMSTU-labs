@@ -1,0 +1,28 @@
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ А}\label{app:code}
+\begin{center}Исходный код программы\end{center}
+\renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
+\renewcommand{\theHlstlisting}{appendix.A.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+\noindent\hspace*{\parindent}Исходные файлы программы приведены в листингах приложения.
+
+\lstfile[firstline=1,lastline=247]{Загрузка данных, метрики и «PCA»}{lst:dim_reduction_1}{../code/dim_reduction.py}
+
+\lstfile[firstline=248,lastline=408]{Отбор признаков «AdDEL» и преобразование «UMAP»}{lst:dim_reduction_2}{../code/dim_reduction.py}
+
+\lstfile[firstline=409,lastline=618]{Построение графиков по темам}{lst:dim_reduction_3}{../code/dim_reduction.py}
+
+\lstfile[firstline=619,lastline=852]{Сравнение методов и формирование таблиц}{lst:dim_reduction_4}{../code/dim_reduction.py}
+
+\lstfile[firstline=853,lastline=998]{Подготовка отчета и запуск программы}{lst:dim_reduction_5}{../code/dim_reduction.py}
+
+\clearpage
+\ssr{ПРИЛОЖЕНИЕ Б}\label{app:prompts}
+\renewcommand{\thelstlisting}{Б.\arabic{lstlisting}}
+\renewcommand{\theHlstlisting}{appendix.B.\arabic{lstlisting}}
+\setcounter{lstlisting}{0}
+
+\lstfile[language={}]{Промпт для постановки задачи}{lst:prompt_task}{inc/listings/prompt_task.txt}
+
+\lstfile[language={}]{Уточняющий промпт для проверки}{lst:prompt_check}{inc/listings/prompt_check.txt}

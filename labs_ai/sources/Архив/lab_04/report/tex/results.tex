@@ -1,0 +1,32 @@
+В таблице~\ref{results:1} приведены результаты шести конфигураций кластеризации векторов лемм «korolev-ai» (Королев-ИИ).
+\begin{table}[H]\centering\small
+\caption{Число кластеров и чистота для лемм «korolev-ai»}\label{results:1}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Алгоритм & Расстояние & $k$ & Чистота \\
+\midrule
+k-средних & Евклидово & 5 & 0,500 \\
+k-средних & Корреляционное & 5 & 0,520 \\
+k-средних & Ассоциативное & 3 & 0,420 \\
+c-средних & Евклидово & 4 & 0,400 \\
+c-средних & Корреляционное & 5 & 0,480 \\
+c-средних & Ассоциативное & 5 & 0,440 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+Обработано 50 документов.
+Максимальная чистота в этом срезе равна 0,520 при числе кластеров 5.
+
+На рисунке~\ref{results:2} показана кривая, по которой выбирается число групп.
+\begin{figure}[H]\centering
+\includegraphics[width=0.70\linewidth]{figures/elbow.png}
+\caption{Кривая критерия для выбранной конфигурации}\label{results:2}
+\end{figure}
+
+
+В проекции каждый документ обозначен точкой, цвет которой соответствует присвоенному кластеру (рисунок~\ref{results:3}).
+\begin{figure}[H]\centering
+\includegraphics[width=0.70\linewidth]{figures/clusters.png}
+\caption{Итоговое разбиение в проекции на две компоненты}\label{results:3}
+\end{figure}
+

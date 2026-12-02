@@ -1,0 +1,490 @@
+{
+  "deepseek": {
+    "word_forms": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 9,
+          "purity": 0.36
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.38
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.3
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.28
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.5
+        }
+      }
+    },
+    "lemmas": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 5,
+          "purity": 0.5
+        },
+        "correlation": {
+          "optimal_k": 7,
+          "purity": 0.7
+        },
+        "associative": {
+          "optimal_k": 6,
+          "purity": 0.6
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.4
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.48
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "ngrams": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.28
+        },
+        "correlation": {
+          "optimal_k": 7,
+          "purity": 0.7
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.4
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.44
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "dependencies": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 7,
+          "purity": 0.26
+        },
+        "correlation": {
+          "optimal_k": 6,
+          "purity": 0.64
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.48
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.44
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.42
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.4
+        }
+      }
+    }
+  },
+  "gigachat": {
+    "word_forms": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 9,
+          "purity": 0.36
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.38
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.3
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.3
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.48
+        }
+      }
+    },
+    "lemmas": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 5,
+          "purity": 0.5
+        },
+        "correlation": {
+          "optimal_k": 7,
+          "purity": 0.7
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.4
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.48
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "ngrams": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.28
+        },
+        "correlation": {
+          "optimal_k": 7,
+          "purity": 0.7
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.4
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.44
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "dependencies": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 7,
+          "purity": 0.38
+        },
+        "correlation": {
+          "optimal_k": 6,
+          "purity": 0.64
+        },
+        "associative": {
+          "optimal_k": 8,
+          "purity": 0.62
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.42
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.44
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.42
+        }
+      }
+    }
+  },
+  "Korolev_K5": {
+    "word_forms": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 9,
+          "purity": 0.36
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.38
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.3
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.3
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.48
+        }
+      }
+    },
+    "lemmas": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 5,
+          "purity": 0.5
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.52
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.4
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.48
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "ngrams": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.28
+        },
+        "correlation": {
+          "optimal_k": 7,
+          "purity": 0.7
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.38
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.44
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "dependencies": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 7,
+          "purity": 0.38
+        },
+        "correlation": {
+          "optimal_k": 6,
+          "purity": 0.64
+        },
+        "associative": {
+          "optimal_k": 8,
+          "purity": 0.62
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.44
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.44
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.42
+        }
+      }
+    }
+  },
+  "Qwen_3.7_Plus": {
+    "word_forms": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 9,
+          "purity": 0.36
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.38
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.3
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.3
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.48
+        }
+      }
+    },
+    "lemmas": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 5,
+          "purity": 0.5
+        },
+        "correlation": {
+          "optimal_k": 7,
+          "purity": 0.7
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.4
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.48
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "ngrams": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.28
+        },
+        "correlation": {
+          "optimal_k": 7,
+          "purity": 0.7
+        },
+        "associative": {
+          "optimal_k": 3,
+          "purity": 0.42
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.4
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.44
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.44
+        }
+      }
+    },
+    "dependencies": {
+      "kmeans": {
+        "metric": {
+          "optimal_k": 7,
+          "purity": 0.36
+        },
+        "correlation": {
+          "optimal_k": 6,
+          "purity": 0.64
+        },
+        "associative": {
+          "optimal_k": 8,
+          "purity": 0.62
+        }
+      },
+      "cmeans": {
+        "metric": {
+          "optimal_k": 4,
+          "purity": 0.42
+        },
+        "correlation": {
+          "optimal_k": 5,
+          "purity": 0.44
+        },
+        "associative": {
+          "optimal_k": 5,
+          "purity": 0.42
+        }
+      }
+    }
+  }
+}

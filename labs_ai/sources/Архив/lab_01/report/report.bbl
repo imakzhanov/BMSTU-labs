@@ -1,0 +1,180 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{freq}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Quanteda. Weight the feature frequencies in a document-feature matrix}
+      \verb{urlraw}
+      \verb https://quanteda.io/reference/dfm_weight.html
+      \endverb
+      \verb{url}
+      \verb https://quanteda.io/reference/dfm_weight.html
+      \endverb
+    \endentry
+    \entry{korobov}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=02359c940fd96a86c95589c624d9ce06}{%
+           family={Korobov},
+           familyi={K\bibinitperiod},
+           given={Mikhail},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{02359c940fd96a86c95589c624d9ce06}
+      \strng{fullhash}{02359c940fd96a86c95589c624d9ce06}
+      \strng{fullhashraw}{02359c940fd96a86c95589c624d9ce06}
+      \strng{bibnamehash}{02359c940fd96a86c95589c624d9ce06}
+      \strng{authorbibnamehash}{02359c940fd96a86c95589c624d9ce06}
+      \strng{authornamehash}{02359c940fd96a86c95589c624d9ce06}
+      \strng{authorfullhash}{02359c940fd96a86c95589c624d9ce06}
+      \strng{authorfullhashraw}{02359c940fd96a86c95589c624d9ce06}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Analysis of Images, Social Networks and Texts}
+      \field{title}{Morphological Analyzer and Generator for Russian and Ukrainian Languages}
+      \field{year}{2015}
+      \field{pages}{320\bibrangedash 332}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1007/978-3-319-26123-2_31
+      \endverb
+    \endentry
+    \entry{windows}{online}{}{}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labeltitlesource}{title}
+      \field{title}{Quanteda. Create n-grams and skip-grams from tokens}
+      \verb{urlraw}
+      \verb https://quanteda.io/reference/tokens_ngrams.html
+      \endverb
+      \verb{url}
+      \verb https://quanteda.io/reference/tokens_ngrams.html
+      \endverb
+    \endentry
+    \entry{church}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=5d1216680e4eb77f96dd788b6d3a03c8}{%
+           family={Church},
+           familyi={C\bibinitperiod},
+           given={Kenneth\bibnamedelima Ward},
+           giveni={K\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=1114530166d28c419ef0cf78a9482c68}{%
+           family={Hanks},
+           familyi={H\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \strng{fullhash}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \strng{fullhashraw}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \strng{bibnamehash}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \strng{authorbibnamehash}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \strng{authornamehash}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \strng{authorfullhash}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \strng{authorfullhashraw}{12adf6edf1ed6a31b6a97c672cae07b9}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{16}
+      \field{journaltitle}{Computational Linguistics}
+      \field{title}{Word Association Norms, Mutual Information, and Lexicography}
+      \field{year}{1990}
+      \field{number}{1}
+      \range{number}{1}
+      \field{pages}{22\bibrangedash 29}
+      \range{pages}{8}
+      \field{volume}{16}
+      \range{volume}{1}
+      \verb{urlraw}
+      \verb https://aclanthology.org/J90-1003/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/J90-1003/
+      \endverb
+    \endentry
+    \entry{nivre}{online}{}{}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labeltitlesource}{title}
+      \field{title}{Nivre J. An Efficient Algorithm for Projective Dependency Parsing. 2003. P. 149--160}
+      \verb{urlraw}
+      \verb https://aclanthology.org/W03-3017/
+      \endverb
+      \verb{url}
+      \verb https://aclanthology.org/W03-3017/
+      \endverb
+    \endentry
+    \entry{rootdep}{online}{}{}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labeltitlesource}{title}
+      \field{title}{Universal Dependencies. Relation root}
+      \verb{urlraw}
+      \verb https://universaldependencies.org/u/dep/root.html
+      \endverb
+      \verb{url}
+      \verb https://universaldependencies.org/u/dep/root.html
+      \endverb
+    \endentry
+    \entry{morph3}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{pymorphy3. Morphological analyzer for Russian and Ukrainian}
+      \verb{urlraw}
+      \verb https://pypi.org/project/pymorphy3/
+      \endverb
+      \verb{url}
+      \verb https://pypi.org/project/pymorphy3/
+      \endverb
+    \endentry
+    \entry{spacyparser}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{spaCy. DependencyParser. Assigned Attributes}
+      \verb{urlraw}
+      \verb https://spacy.io/api/dependencyparser
+      \endverb
+      \verb{url}
+      \verb https://spacy.io/api/dependencyparser
+      \endverb
+    \endentry
+    \entry{similarity}{online}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{title}{Quanteda. Similarity and distance computation between documents or features}
+      \verb{urlraw}
+      \verb https://quanteda.io/reference/textstat_simil.html
+      \endverb
+      \verb{url}
+      \verb https://quanteda.io/reference/textstat_simil.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
